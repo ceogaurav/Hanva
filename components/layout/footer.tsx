@@ -17,7 +17,7 @@ export function Footer() {
             <Logo size="lg" inverted />
           </Link>
           <p className="text-xs text-slate-400 max-w-md">
-            Comprehensive IT solutions, SaaS products (Hanva CRM, Hanva Salon Software, Hanva Restaurant POS), digital marketing, custom software development, and enterprise cloud telephony.
+            Technology, custom software development, website engineering, e-commerce, SEO, digital marketing, flagship SaaS products, and enterprise cloud telephony partner for growing businesses.
           </p>
         </div>
 
@@ -119,13 +119,38 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/digital-marketing/seo-services/" className="hover:text-white transition-colors">
-                  SEO &amp; Google Ads
+                <Link href="/seo-services/" className="hover:text-white transition-colors">
+                  SEO Services India
                 </Link>
               </li>
               <li>
-                <Link href="/software-development/" className="hover:text-white transition-colors">
-                  Software Development
+                <Link href="/google-ads-management/" className="hover:text-white transition-colors">
+                  Google Ads Management
+                </Link>
+              </li>
+              <li>
+                <Link href="/website-development/" className="hover:text-white transition-colors">
+                  Website Development
+                </Link>
+              </li>
+              <li>
+                <Link href="/ecommerce-development/" className="hover:text-white transition-colors">
+                  E-commerce Development
+                </Link>
+              </li>
+              <li>
+                <Link href="/custom-software-development/" className="hover:text-white transition-colors">
+                  Custom Software Dev
+                </Link>
+              </li>
+              <li>
+                <Link href="/crm-development/" className="hover:text-white transition-colors">
+                  CRM Development
+                </Link>
+              </li>
+              <li>
+                <Link href="/saas-product-development/" className="hover:text-white transition-colors">
+                  SaaS Development
                 </Link>
               </li>
               <li>
@@ -300,6 +325,11 @@ export function Footer() {
               Company & Contact
             </div>
             <ul className="space-y-2 text-xs">
+              <li>
+                <Link href="/portfolio/" className="text-blue-400 hover:text-blue-300 font-semibold transition-colors">
+                  Client Portfolio &amp; Case Studies
+                </Link>
+              </li>
               <li>
                 <Link href="/company/about/" className="hover:text-white transition-colors">
                   About Hanva Technologies

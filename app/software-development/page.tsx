@@ -78,15 +78,39 @@ const devSchema = {
 
 const services = [
   {
+    title: "Website Development",
+    badge: "Corporate & Business",
+    description: "Fast, responsive corporate websites and business portals built for trust, speed, SEO, and conversions.",
+    href: "/website-development/",
+  },
+  {
+    title: "Custom Software Development",
+    badge: "Business Automation",
+    description: "Tailored software applications and operational workflows replacing brittle manual spreadsheets.",
+    href: "/custom-software-development/",
+  },
+  {
     title: "Custom CRM & ERP Development",
     badge: "Enterprise Workflows",
     description: "Bespoke CRM, ERP, inventory, and internal operations portals engineered around your exact business rules.",
-    href: "/software-development/custom-crm-development/",
+    href: "/crm-development/",
+  },
+  {
+    title: "E-commerce Development",
+    badge: "Commerce",
+    description: "Custom online storefronts, catalog management, checkout flows, and B2B/D2C ordering platforms.",
+    href: "/ecommerce-development/",
+  },
+  {
+    title: "SaaS Product Development",
+    badge: "SaaS Platforms",
+    description: "Multi-tenant SaaS architecture, role-based access, billing readiness, and MVP-to-scale engineering.",
+    href: "/saas-product-development/",
   },
   {
     title: "Web Application Development",
     badge: "Web & Portals",
-    description: "Business websites, customer portals, and interactive web applications built for speed and maintainability.",
+    description: "Authenticated customer portals, dashboards, and interactive full-stack web applications.",
     href: "/software-development/web-application-development/",
   },
   {
@@ -96,22 +120,10 @@ const services = [
     href: "/software-development/mobile-app-development/",
   },
   {
-    title: "SaaS Product Development",
-    badge: "SaaS Platforms",
-    description: "Multi-tenant SaaS architecture, role-based access, billing readiness, and MVP-to-scale engineering.",
-    href: "/software-development/saas-product-development/",
-  },
-  {
     title: "API Integration & Automation",
     badge: "Integrations & AI",
     description: "Connect telephony, WhatsApp, payments, ERPs, and custom AI-assisted automation workflows.",
     href: "/software-development/api-integration-automation/",
-  },
-  {
-    title: "E-commerce Development",
-    badge: "Commerce",
-    description: "Custom online storefronts, catalog management, checkout flows, and order operations platforms.",
-    href: "/software-development/ecommerce-development/",
   },
 ];
 

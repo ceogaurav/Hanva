@@ -36,8 +36,14 @@ export const SAAS_DEMO_WHATSAPP_MESSAGES = {
 } as const;
 
 export const SERVICE_WHATSAPP_MESSAGES = {
+  websiteDevelopment: "I'm interested in Website Design & Development services from Hanva Technologies.",
+  ecommerceDevelopment: "I'm interested in E-commerce Website Development services from Hanva Technologies.",
   digitalMarketing: "I'm interested in Digital Marketing services from Hanva Technologies.",
+  seoServices: "I'm interested in SEO & Organic Search Growth services from Hanva Technologies.",
+  googleAds: "I'm interested in Google Ads & Lead Generation management from Hanva Technologies.",
   softwareDevelopment: "I'm interested in Custom Software Development services from Hanva Technologies.",
+  crmDevelopment: "I'm interested in Custom CRM & Automation Development from Hanva Technologies.",
+  saasDevelopment: "I'm interested in SaaS Product Development services from Hanva Technologies.",
   telecom: "I'm interested in Telecom and Cloud Telephony services from Hanva Technologies.",
 } as const;
 
@@ -60,6 +66,7 @@ export interface ContactEnquiryPayload {
   workEmail: string;
   phone: string;
   teamSize?: string;
+  estimatedBudget?: string;
   product?: string;
   notes?: string;
 }
@@ -74,6 +81,7 @@ export function buildWhatsAppContactUrl(payload: ContactEnquiryPayload): string 
   const cleanEmail = (payload.workEmail || "").trim();
   const cleanPhone = payload.phone.trim();
   const cleanTeamSize = (payload.teamSize || "").trim();
+  const cleanBudget = (payload.estimatedBudget || "").trim();
   const cleanProduct = (payload.product || "").trim();
   const cleanNotes = (payload.notes || "").trim();
 
@@ -103,12 +111,16 @@ export function buildWhatsAppContactUrl(payload: ContactEnquiryPayload): string 
     lines.push(`Scale / Team: ${cleanTeamSize}`);
   }
 
+  if (cleanBudget) {
+    lines.push(`Estimated Budget: ${cleanBudget}`);
+  }
+
   if (cleanProduct) {
-    lines.push(`Interested Product / Service: ${cleanProduct}`);
+    lines.push(`Required Service / Product: ${cleanProduct}`);
   }
 
   if (cleanNotes) {
-    lines.push("", "Requirements:", cleanNotes);
+    lines.push("", "Project Details:", cleanNotes);
   }
 
   lines.push("", "Please contact me regarding the next steps.", "", "Thank you.");
@@ -186,7 +198,57 @@ export function resolveRouteContext(pathname?: string | null): RouteConversionCo
     };
   }
 
-  // 4. Digital Marketing cluster
+  // 4. Dedicated Website, E-commerce, SEO & Marketing service clusters
+  if (path.startsWith("/website-development")) {
+    return {
+      productSlug: "website-development",
+      whatsappUrl: buildServiceWhatsAppUrl(SERVICE_WHATSAPP_MESSAGES.websiteDevelopment),
+      contactHref: "/company/contact/?product=website-development",
+      subjectLabel: "Website Development",
+      isSaasProduct: false,
+    };
+  }
+
+  if (path.includes("ecommerce-development")) {
+    return {
+      productSlug: "ecommerce-development",
+      whatsappUrl: buildServiceWhatsAppUrl(SERVICE_WHATSAPP_MESSAGES.ecommerceDevelopment),
+      contactHref: "/company/contact/?product=ecommerce-development",
+      subjectLabel: "E-commerce Development",
+      isSaasProduct: false,
+    };
+  }
+
+  if (path.startsWith("/seo-services") || path.includes("/seo-services")) {
+    return {
+      productSlug: "seo-services",
+      whatsappUrl: buildServiceWhatsAppUrl(SERVICE_WHATSAPP_MESSAGES.seoServices),
+      contactHref: "/company/contact/?product=seo-services",
+      subjectLabel: "SEO Services",
+      isSaasProduct: false,
+    };
+  }
+
+  if (path.startsWith("/google-ads-management") || path.includes("performance-marketing")) {
+    return {
+      productSlug: "google-ads-management",
+      whatsappUrl: buildServiceWhatsAppUrl(SERVICE_WHATSAPP_MESSAGES.googleAds),
+      contactHref: "/company/contact/?product=google-ads-management",
+      subjectLabel: "Google Ads Management",
+      isSaasProduct: false,
+    };
+  }
+
+  if (path.startsWith("/social-media-marketing") || path.includes("/social-media-marketing")) {
+    return {
+      productSlug: "social-media-marketing",
+      whatsappUrl: buildServiceWhatsAppUrl(SERVICE_WHATSAPP_MESSAGES.digitalMarketing),
+      contactHref: "/company/contact/?product=social-media-marketing",
+      subjectLabel: "Social Media Marketing",
+      isSaasProduct: false,
+    };
+  }
+
   if (path.startsWith("/digital-marketing") || path.includes("local-seo") || path.includes("seo-vs-google-ads")) {
     return {
       productSlug: "digital-marketing",
@@ -198,17 +260,49 @@ export function resolveRouteContext(pathname?: string | null): RouteConversionCo
   }
 
   // 5. Software Development cluster
+  if (path.startsWith("/crm-development") || path.includes("custom-crm-development")) {
+    return {
+      productSlug: "crm-development",
+      whatsappUrl: buildServiceWhatsAppUrl(SERVICE_WHATSAPP_MESSAGES.crmDevelopment),
+      contactHref: "/company/contact/?product=crm-development",
+      subjectLabel: "Custom CRM & Automation",
+      isSaasProduct: false,
+    };
+  }
+
+  if (path.startsWith("/saas-product-development") || path.includes("saas-product-development")) {
+    return {
+      productSlug: "saas-product-development",
+      whatsappUrl: buildServiceWhatsAppUrl(SERVICE_WHATSAPP_MESSAGES.saasDevelopment),
+      contactHref: "/company/contact/?product=saas-product-development",
+      subjectLabel: "SaaS Product Development",
+      isSaasProduct: false,
+    };
+  }
+
   if (
+    path.startsWith("/custom-software-development") ||
     path.startsWith("/software-development") ||
-    path.includes("custom-crm-development") ||
     path.includes("saas-vs-custom") ||
     path.includes("software-development-cost")
   ) {
     return {
-      productSlug: "software-development",
+      productSlug: "custom-software-development",
       whatsappUrl: buildServiceWhatsAppUrl(SERVICE_WHATSAPP_MESSAGES.softwareDevelopment),
-      contactHref: "/company/contact/?product=software-development",
+      contactHref: "/company/contact/?product=custom-software-development",
       subjectLabel: "Custom Software Development",
+      isSaasProduct: false,
+    };
+  }
+
+  if (path.startsWith("/portfolio")) {
+    return {
+      productSlug: "website-development",
+      whatsappUrl: buildServiceWhatsAppUrl(
+        "Hello Hanva Team, I viewed your client portfolio and would like to start a project."
+      ),
+      contactHref: "/company/contact/?product=website-development",
+      subjectLabel: "Start Your Project",
       isSaasProduct: false,
     };
   }

@@ -74,12 +74,12 @@ export default function AboutPage() {
 
         {/* Hero Section */}
         <div className="text-center space-y-3">
-          <Badge variant="default">Corporate Profile & Telecom Infrastructure</Badge>
+          <Badge variant="default">Technology, Software &amp; Digital Growth Partner</Badge>
           <h1 className="text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
-            Engineering Modern Cloud Voice & CRM for Indian Enterprises
+            Engineering Modern Websites, Software, Search Growth &amp; Cloud Systems
           </h1>
           <p className="text-base text-slate-600 max-w-2xl mx-auto leading-relaxed">
-            Hanva Technologies Private Limited develops enterprise cloud communications, smart multi-level IVRs, progressive auto-dialers, and unified telecalling CRM software designed for high-velocity sales and customer service teams.
+            Hanva Technologies Private Limited delivers custom website design, SaaS platforms, e-commerce storefronts, technical SEO, digital marketing, CRM automation, and carrier-backed cloud telephony from our Bengaluru headquarters.
           </p>
         </div>
 
@@ -156,16 +156,24 @@ export default function AboutPage() {
           <CardHeader className="pb-3">
             <CardTitle as="h2" className="text-xl flex items-center">
               <Users className="h-5 w-5 text-blue-600 mr-2" />
-              Leadership & Engineering Philosophy
+              Leadership &amp; Integrated Delivery Philosophy
             </CardTitle>
           </CardHeader>
-          <CardContent className="space-y-3 text-xs sm:text-sm text-slate-600 leading-relaxed">
+          <CardContent className="space-y-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
             <p>
-              Founded by <strong>Gaurav Kumar</strong> and <strong>Rashineni Somasekhar</strong>, Hanva was created to address a critical market imbalance in Indian business communications: the unnecessary separation between raw telecom dialers and sales CRM pipelines.
+              Founded by <strong>Gaurav Kumar</strong> and <strong>Rashineni Somasekhar</strong>, Hanva Technologies helps modern businesses consolidate disconnected technology vendors under one accountable engineering and digital growth partner.
             </p>
             <p>
-              Rather than forcing businesses to pay for multiple software tools, complex third-party connectors, and opaque 60-second retail voice pulses, Hanva provides an integrated, transparent software and carrier ecosystem that accelerates business revenue.
+              From completed client web platforms across finance, retail, technology, hospitality, and travel to our own SaaS suite (Hanva CRM, Hanva Salon Software, and Hanva Restaurant POS) and cloud telephony infrastructure, we combine software craftsmanship, technical SEO, and measurable execution.
             </p>
+            <div className="pt-1 flex flex-wrap gap-3">
+              <Link href="/portfolio/" className="text-xs font-semibold text-blue-600 hover:underline">
+                Explore Client Portfolio &rarr;
+              </Link>
+              <Link href="/products/" className="text-xs font-semibold text-blue-600 hover:underline">
+                View Software Products &rarr;
+              </Link>
+            </div>
           </CardContent>
         </Card>
 

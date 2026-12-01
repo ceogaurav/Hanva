@@ -18,6 +18,7 @@ import {
   ExternalLink,
   Layers,
   ArrowUpRight,
+  Globe,
 } from "lucide-react";
 
 export interface ServiceDeliverable {
@@ -38,6 +39,15 @@ export interface ServiceCustomerType {
   description: string;
 }
 
+export interface ServicePortfolioExample {
+  slug: string;
+  name: string;
+  industry: string;
+  description: string;
+  image?: string;
+  domain: string;
+}
+
 export interface ServiceLayoutProps {
   categoryBadge: string;
   title: string;
@@ -52,6 +62,7 @@ export interface ServiceLayoutProps {
   stagesTitle?: string;
   stages: EngagementStage[];
   suitableCustomers: ServiceCustomerType[];
+  portfolioExamples?: ServicePortfolioExample[];
   relatedLinks: { title: string; description: string; href: string }[];
   guides?: { title: string; description: string; href: string }[];
   faqs: FAQItem[];
@@ -73,6 +84,7 @@ export function ServiceLayout({
   stagesTitle = "How the Engagement Works",
   stages,
   suitableCustomers,
+  portfolioExamples,
   relatedLinks,
   guides,
   faqs,
@@ -288,6 +300,67 @@ export function ServiceLayout({
           </div>
         </Container>
       </section>
+
+      {/* Relevant Portfolio Examples */}
+      {portfolioExamples && portfolioExamples.length > 0 && (
+        <section className="py-10 bg-slate-50 border-y border-slate-100">
+          <Container className="space-y-6">
+            <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+              <div className="space-y-1">
+                <Badge variant="secondary">Completed Client Work</Badge>
+                <h2 className="text-2xl font-bold text-slate-900 tracking-tight">
+                  Relevant Portfolio Examples
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-600">
+                  Real client implementations built and structured by Hanva Technologies.
+                </p>
+              </div>
+              <Link href="/portfolio/" className="text-xs sm:text-sm font-semibold text-blue-600 hover:underline">
+                View Full Portfolio &rarr;
+              </Link>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {portfolioExamples.map((example) => (
+                <Link
+                  key={example.slug}
+                  href={`/portfolio/${example.slug}/`}
+                  className="group rounded-xl border border-slate-200 bg-white overflow-hidden hover:border-blue-300 hover:shadow-sm transition-all flex flex-col justify-between"
+                >
+                  <div>
+                    {example.image && (
+                      <div className="aspect-[16/10] bg-slate-100 border-b border-slate-200 overflow-hidden">
+                        <img
+                          src={example.image}
+                          alt={`${example.name} website screenshot`}
+                          width={1440}
+                          height={900}
+                          loading="lazy"
+                          className="w-full h-full object-cover object-top transition-transform duration-300 group-hover:scale-[1.02]"
+                        />
+                      </div>
+                    )}
+                    <div className="p-5 space-y-2">
+                      <div className="flex items-center justify-between text-[11px]">
+                        <span className="font-semibold text-blue-700">{example.industry}</span>
+                        <span className="font-mono text-slate-500 flex items-center gap-1">
+                          <Globe className="h-3 w-3" aria-hidden="true" />
+                          {example.domain}
+                        </span>
+                      </div>
+                      <div className="flex items-center justify-between text-base font-bold text-slate-900 group-hover:text-blue-600">
+                        <span>{example.name}</span>
+                        <ArrowUpRight className="h-4 w-4 text-slate-400 group-hover:text-blue-600" aria-hidden="true" />
+                      </div>
+                      <p className="text-xs text-slate-600 leading-relaxed">{example.description}</p>
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </Container>
+        </section>
+      )}
 
       {/* Related Services & Products */}
       <section>

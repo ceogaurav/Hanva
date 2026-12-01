@@ -57,7 +57,7 @@ const faqs = [
   {
     question: "How is custom CRM development different from buying Hanva CRM?",
     answer:
-      "Hanva CRM (/products/crm/) is our ready-to-deploy multi-role SaaS product built for inside sales, telecalling, IVR campaigns, and KYC workflows. Custom CRM & ERP Development (/software-development/custom-crm-development/) is bespoke software engineered around your organization's unique entity relationships, dealer hierarchies, ERP rules, and legacy bridges.",
+      "Hanva CRM (/products/crm/) is our ready-to-deploy multi-role SaaS product built for inside sales, telecalling, IVR campaigns, and KYC workflows. Custom CRM & ERP Development (/crm-development/) is bespoke software engineered around your organization's unique entity relationships, dealer hierarchies, ERP rules, and legacy bridges.",
   },
   {
     question: "What signals show a company genuinely needs bespoke CRM/ERP software instead of SaaS?",
@@ -84,7 +84,7 @@ export default function CustomCrmDevelopmentGuidePage() {
   return (
     <ArticleLayout
       pillarBadge="Cluster E: Software Development"
-      pillarHref="/software-development/custom-crm-development/"
+      pillarHref="/crm-development/"
       title="Custom CRM &amp; ERP Development Guide: Scoping, Modeling &amp; Rollout"
       subtitle="An engineering blueprint for technical buyers designing bespoke CRM/ERP portals—covering domain modeling, territory permissions, API bridges, migration hygiene, and staged QA."
       readTime="11 min read"
@@ -113,7 +113,7 @@ export default function CustomCrmDevelopmentGuidePage() {
         {
           title: "Custom CRM & ERP Development",
           description: "Bespoke internal software engineered around your business rules and permissions.",
-          href: "/software-development/custom-crm-development/",
+          href: "/crm-development/",
         },
         {
           title: "SaaS vs Custom CRM & ERP Guide",
@@ -220,7 +220,7 @@ export default function CustomCrmDevelopmentGuidePage() {
         </div>
         <p className="text-sm text-slate-700">
           Review service scope details on{" "}
-          <Link href="/software-development/custom-crm-development/" className="text-blue-600 font-semibold hover:underline">
+          <Link href="/crm-development/" className="text-blue-600 font-semibold hover:underline">
             Hanva Custom CRM &amp; ERP Development
           </Link>{" "}
           and contact us for pricing tailored to your blueprint.

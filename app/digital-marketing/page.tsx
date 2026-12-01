@@ -7,12 +7,12 @@ import { SchemaOrg, buildBreadcrumbSchema } from "@/components/shared/schema-org
 import { FAQAccordion, type FAQItem } from "@/components/shared/faq-accordion";
 import { TrackedWhatsAppLink } from "@/components/analytics/tracked-links";
 import { CONTACT_CONFIG, buildServiceWhatsAppUrl } from "@/lib/config";
-import { ArrowRight, CheckCircle2, MessageSquare, TrendingUp, ExternalLink } from "lucide-react";
+import { ArrowRight, CheckCircle2, MessageSquare, TrendingUp, ExternalLink, Globe } from "lucide-react";
 
 export const metadata = {
-  title: "Digital Marketing Services — SEO & Google Ads",
+  title: "Digital Marketing Company India — SEO, Google Ads & Social Media",
   description:
-    "Search Engine Optimization (SEO), Google Ads performance marketing, and social media campaigns engineered for qualified enquiries across India and globally.",
+    "Digital marketing company in India offering Search Engine Optimization (SEO), Google Ads management, Social Media Marketing, and conversion-focused lead generation services.",
   alternates: {
     canonical: "https://www.hanva.in/digital-marketing/",
   },
@@ -21,9 +21,9 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in/digital-marketing/",
     siteName: "Hanva Technologies",
-    title: "Digital Marketing Services | Hanva Technologies",
+    title: "Digital Marketing Company India | Hanva Technologies",
     description:
-      "SEO, Google Ads, Social Media Marketing, and full-funnel digital marketing campaigns.",
+      "SEO services, Google Ads management, Social Media Marketing, and full-funnel digital growth connected to your CRM.",
     images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Hanva Digital Marketing Services" }],
   },
 };
@@ -37,17 +37,17 @@ const marketingFaqs: FAQItem[] = [
   {
     question: "Which digital marketing services does Hanva Technologies offer?",
     answer:
-      "Hanva Technologies offers Search Engine Optimization (SEO), Google Ads & Performance Marketing, Social Media Marketing, and coordinated digital marketing campaigns.",
+      "Hanva Technologies provides Technical & Organic SEO (/seo-services/), Google Ads Management (/google-ads-management/), Social Media Marketing (/social-media-marketing/), and conversion-focused landing page optimization.",
   },
   {
-    question: "Do you guarantee specific keyword rankings or lead volumes?",
+    question: "Do you guarantee specific keyword rankings or fixed lead counts?",
     answer:
-      "No ethical agency can guarantee specific search engine rankings or fixed ad conversion volumes. We focus on technical soundess, transparent reporting, search-intent alignment, and continuous campaign optimization.",
+      "No ethical digital marketing agency can guarantee exact Google rankings or fixed cost-per-lead figures. We focus on technical soundness, commercial intent alignment, clean tracking, and transparent reporting.",
   },
   {
     question: "How is digital marketing pricing structured?",
     answer:
-      "Contact us for pricing and a tailored campaign proposal based on your target market (India or international), service scope, and monthly campaign requirements.",
+      "Contact us for pricing and a tailored campaign proposal based on your target market (India or international), service scope, and monthly priorities.",
   },
 ];
 
@@ -57,7 +57,7 @@ const marketingSchema = {
     {
       "@type": "Service",
       name: "Hanva Digital Marketing Services",
-      serviceType: "Digital Marketing, SEO, Google Ads & Social Media Marketing",
+      serviceType: "Digital Marketing Company India, SEO, Google Ads & Social Media Marketing",
       url: "https://www.hanva.in/digital-marketing/",
       provider: {
         "@type": "Organization",
@@ -106,13 +106,13 @@ export default function DigitalMarketingHubPage() {
           <div className="max-w-3xl space-y-4">
             <Badge variant="default">
               <TrendingUp className="mr-1.5 h-3.5 w-3.5" aria-hidden="true" />
-              Digital Marketing Pillar
+              Growth &amp; Lead Generation Partner
             </Badge>
             <h1 className="text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight leading-[1.15]">
               Digital Marketing Services Built for Qualified Business Enquiries
             </h1>
             <p className="text-base sm:text-xl text-slate-600 leading-relaxed">
-              Combine technical SEO, targeted Google Ads, and consistent social media marketing with Hanva&apos;s CRM and lead-handling workflows.
+              Combine technical SEO, high-intent Google Ads, and consistent social media marketing directly with conversion-ready websites and Hanva CRM follow-up workflows.
             </p>
           </div>
 
@@ -122,7 +122,9 @@ export default function DigitalMarketingHubPage() {
                 href={whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                ctaLocation="dm_hub_hero"
+                ctaLocation="hero"
+                productName="digital_marketing"
+                ctaType="service_whatsapp"
                 contextRef="/digital-marketing/"
               >
                 <MessageSquare className="mr-2 h-4 w-4" aria-hidden="true" />
@@ -145,7 +147,7 @@ export default function DigitalMarketingHubPage() {
           <div className="max-w-2xl space-y-2">
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900">Core Digital Marketing Services</h2>
             <p className="text-sm text-slate-600">
-              Select a service area below to review deliverables, workflow stages, and FAQs.
+              Select a specialized discipline below to inspect deliverables, execution steps, portfolio examples, and FAQs.
             </p>
           </div>
 
@@ -155,16 +157,16 @@ export default function DigitalMarketingHubPage() {
                 <Badge variant="secondary" className="w-fit mb-2">Organic Search</Badge>
                 <CardTitle className="text-xl">SEO Services</CardTitle>
                 <CardDescription className="text-sm">
-                  Technical SEO, on-page architecture, local/India search optimization, and content structuring.
+                  Technical SEO, on-page architecture, e-commerce SEO, and Indian regional search optimization.
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-4 text-xs">
                 <ul className="space-y-1.5 text-slate-700">
                   <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Technical site &amp; schema audits</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Service &amp; location page optimization</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Service &amp; catalog intent mapping</li>
                 </ul>
                 <Button asChild variant="primary" size="sm" className="w-full">
-                  <Link href="/digital-marketing/seo-services/">Explore SEO Services &rarr;</Link>
+                  <Link href="/seo-services/">Explore SEO Services &rarr;</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -172,18 +174,18 @@ export default function DigitalMarketingHubPage() {
             <Card className="border-slate-200 flex flex-col justify-between">
               <CardHeader>
                 <Badge variant="secondary" className="w-fit mb-2">Paid Search</Badge>
-                <CardTitle className="text-xl">Google Ads &amp; Performance</CardTitle>
+                <CardTitle className="text-xl">Google Ads Management</CardTitle>
                 <CardDescription className="text-sm">
-                  High-intent Google Search and digital campaigns structured around clear enquiry landing pages.
+                  High-intent Google Search and lead generation campaigns structured around clean landing pages.
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-4 text-xs">
                 <ul className="space-y-1.5 text-slate-700">
-                  <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Search campaign &amp; keyword structuring</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Conversion tracking &amp; landing alignment</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Exact/phrase keyword architecture</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Conversion tracking &amp; negative lists</li>
                 </ul>
                 <Button asChild variant="primary" size="sm" className="w-full">
-                  <Link href="/digital-marketing/performance-marketing/">Explore Google Ads &rarr;</Link>
+                  <Link href="/google-ads-management/">Explore Google Ads &rarr;</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -193,16 +195,16 @@ export default function DigitalMarketingHubPage() {
                 <Badge variant="secondary" className="w-fit mb-2">Brand &amp; Audience</Badge>
                 <CardTitle className="text-xl">Social Media Marketing</CardTitle>
                 <CardDescription className="text-sm">
-                  Consistent brand storytelling, content calendars, and digital campaign support across social channels.
+                  Consistent brand storytelling, content calendars, and Meta campaign support across social channels.
                 </CardDescription>
               </CardHeader>
               <CardContent className="space-y-4 text-xs">
                 <ul className="space-y-1.5 text-slate-700">
                   <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Content calendar &amp; creative direction</li>
-                  <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Audience engagement &amp; reporting</li>
+                  <li className="flex items-center gap-2"><CheckCircle2 className="h-3.5 w-3.5 text-emerald-600 shrink-0" /> Brand consistency &amp; reporting</li>
                 </ul>
                 <Button asChild variant="primary" size="sm" className="w-full">
-                  <Link href="/digital-marketing/social-media-marketing/">Explore Social Media &rarr;</Link>
+                  <Link href="/social-media-marketing/">Explore Social Media &rarr;</Link>
                 </Button>
               </CardContent>
             </Card>
@@ -210,7 +212,48 @@ export default function DigitalMarketingHubPage() {
         </Container>
       </section>
 
+      {/* Portfolio Proof Strip */}
       <section className="py-10 bg-slate-50 border-y border-slate-100">
+        <Container className="space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div className="space-y-1">
+              <Badge variant="secondary">Client Implementations</Badge>
+              <h2 className="text-2xl font-bold text-slate-900">Recent Website &amp; SEO Projects</h2>
+            </div>
+            <Link href="/portfolio/" className="text-xs sm:text-sm font-semibold text-blue-600 hover:underline">
+              Explore All Case Studies &rarr;
+            </Link>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <Link href="/portfolio/bankscart/" className="rounded-xl border border-slate-200 bg-white overflow-hidden hover:border-blue-300 transition-colors">
+              <img src="/images/portfolio/bankscart-desktop.webp" alt="BanksCart website" width={1440} height={900} loading="lazy" className="aspect-[16/10] w-full object-cover object-top border-b border-slate-200" />
+              <div className="p-4 space-y-1">
+                <div className="text-[11px] text-slate-500 font-mono flex items-center gap-1"><Globe className="h-3 w-3" /> bankscart.com</div>
+                <div className="font-bold text-slate-900">BanksCart</div>
+                <p className="text-xs text-slate-600">Loan comparison hub and financial SEO structure.</p>
+              </div>
+            </Link>
+            <Link href="/portfolio/kankoni-finsol/" className="rounded-xl border border-slate-200 bg-white overflow-hidden hover:border-blue-300 transition-colors">
+              <img src="/images/portfolio/kankoni-finsol-desktop.webp" alt="Kankoni FinSol website" width={1440} height={900} loading="lazy" className="aspect-[16/10] w-full object-cover object-top border-b border-slate-200" />
+              <div className="p-4 space-y-1">
+                <div className="text-[11px] text-slate-500 font-mono flex items-center gap-1"><Globe className="h-3 w-3" /> kankonifinsol.com</div>
+                <div className="font-bold text-slate-900">Kankoni FinSol</div>
+                <p className="text-xs text-slate-600">Financial services website and WhatsApp conversion flow.</p>
+              </div>
+            </Link>
+            <Link href="/portfolio/notequal/" className="rounded-xl border border-slate-200 bg-white overflow-hidden hover:border-blue-300 transition-colors">
+              <img src="/images/portfolio/notequal-desktop.webp" alt="Not Equal e-commerce store" width={1440} height={900} loading="lazy" className="aspect-[16/10] w-full object-cover object-top border-b border-slate-200" />
+              <div className="p-4 space-y-1">
+                <div className="text-[11px] text-slate-500 font-mono flex items-center gap-1"><Globe className="h-3 w-3" /> notequal.store</div>
+                <div className="font-bold text-slate-900">Not Equal</div>
+                <p className="text-xs text-slate-600">Heritage menswear e-commerce UX &amp; collection taxonomy.</p>
+              </div>
+            </Link>
+          </div>
+        </Container>
+      </section>
+
+      <section>
         <Container className="space-y-6">
           <div className="max-w-2xl space-y-1.5">
             <h2 className="text-xl sm:text-2xl font-bold text-slate-900">Digital Marketing &amp; Search Strategy Guides</h2>

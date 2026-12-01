@@ -124,7 +124,7 @@ export default function SalonAppointmentManagementGuidePage() {
         {
           title: "SEO Services for Local Visibility",
           description: "Attract local searchers directly to your salon website and booking links.",
-          href: "/digital-marketing/seo-services/",
+          href: "/seo-services/",
         },
       ]}
       faqs={faqs}
@@ -148,7 +148,7 @@ export default function SalonAppointmentManagementGuidePage() {
         <h3 className="text-lg font-semibold text-slate-900">Pairing Online Requests with Walk-In Auto-Creation</h3>
         <p>
           Indian neighborhood salons will always have strong walk-in demand. When walk-ins arrive, fast check-in and automatic profile creation record visit frequency and service duration alongside pre-booked slots so every minute on the floor remains visible in one calendar. Paired with sound{" "}
-          <Link href="/digital-marketing/seo-services/" className="text-blue-600 font-semibold hover:underline">
+          <Link href="/seo-services/" className="text-blue-600 font-semibold hover:underline">
             local SEO structure
           </Link>
           , your booking page becomes a high-intent neighbourhood conversion asset.

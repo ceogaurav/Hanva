@@ -28,6 +28,19 @@ const nextConfig = {
       { source: '/resources/how-does-ivr-work/', destination: '/resources/how-ivr-systems-work/', permanent: true },
       { source: '/resources/whatsapp-business-api-vs-app/', destination: '/resources/whatsapp-business-api-guide/', permanent: true },
       { source: '/resources/cloud-telephony-pricing-guide-india/', destination: '/resources/cloud-telephony-pricing-guide/', permanent: true },
+      // Canonical top-level service URL redirects (SEO consolidation)
+      { source: '/digital-marketing/seo-services', destination: '/seo-services/', permanent: true },
+      { source: '/digital-marketing/seo-services/', destination: '/seo-services/', permanent: true },
+      { source: '/digital-marketing/performance-marketing', destination: '/google-ads-management/', permanent: true },
+      { source: '/digital-marketing/performance-marketing/', destination: '/google-ads-management/', permanent: true },
+      { source: '/digital-marketing/social-media-marketing', destination: '/social-media-marketing/', permanent: true },
+      { source: '/digital-marketing/social-media-marketing/', destination: '/social-media-marketing/', permanent: true },
+      { source: '/software-development/ecommerce-development', destination: '/ecommerce-development/', permanent: true },
+      { source: '/software-development/ecommerce-development/', destination: '/ecommerce-development/', permanent: true },
+      { source: '/software-development/custom-crm-development', destination: '/crm-development/', permanent: true },
+      { source: '/software-development/custom-crm-development/', destination: '/crm-development/', permanent: true },
+      { source: '/software-development/saas-product-development', destination: '/saas-product-development/', permanent: true },
+      { source: '/software-development/saas-product-development/', destination: '/saas-product-development/', permanent: true },
     ];
   },
   async headers() {

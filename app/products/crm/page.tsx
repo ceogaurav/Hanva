@@ -399,7 +399,7 @@ export default function HanvaCrmPage() {
               </div>
               <p className="text-xs text-slate-600">Official WABA templates and customer messaging workflows.</p>
             </Link>
-            <Link href="/software-development/custom-crm-development/" className="rounded-xl border border-slate-200 bg-white p-5 hover:border-blue-300 space-y-1.5">
+            <Link href="/crm-development/" className="rounded-xl border border-slate-200 bg-white p-5 hover:border-blue-300 space-y-1.5">
               <div className="flex items-center justify-between text-sm font-bold text-slate-900">
                 <span>Custom CRM Development</span>
                 <ArrowUpRight className="h-4 w-4 text-blue-600" aria-hidden="true" />

@@ -177,7 +177,7 @@ export default function ChennaiLocationPage() {
       remoteEngagementNote="Businesses across Chennai, OMR, Guindy, and Sriperumbudur are onboarded remotely by our Bengaluru team—covering cloud SaaS software, bespoke CRM/ERP development, digital marketing campaigns, and 044 virtual telephony."
       solutionsPortfolio={[
         { category: "SaaS Product", title: "Hanva CRM", description: "Multi-channel CRM, C2C calling & IVR workflows for Chennai inside-sales & SaaS teams.", href: "/products/crm/" },
-        { category: "IT Service", title: "Custom CRM & ERP Development", description: "Tailored dealer portals, manufacturing ERP & internal approval workflows.", href: "/software-development/custom-crm-development/" },
+        { category: "IT Service", title: "Custom CRM & ERP Development", description: "Tailored dealer portals, manufacturing ERP & internal approval workflows.", href: "/crm-development/" },
         { category: "SaaS Product", title: "Hanva Salon Software", description: "GST billing, appointment calendar & staff commissions for single-outlet beauty studios.", href: "/products/salon-software/" },
         { category: "SaaS Product", title: "Hanva Restaurant POS", description: "KOT/KDS, India CGST/SGST billing, UPI QR & recipe BOM stock for eateries.", href: "/products/restaurant-pos/" },
         { category: "IT Service", title: "SEO & Google Ads", description: "Search marketing services for B2B engineering, healthcare & commercial businesses.", href: "/digital-marketing/" },

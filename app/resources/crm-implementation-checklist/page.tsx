@@ -108,7 +108,7 @@ export default function CrmImplementationChecklistPage() {
         {
           title: "Custom CRM Development",
           description: "Bespoke engineering for enterprises requiring proprietary ERP workflows and complex data models.",
-          href: "/software-development/custom-crm-development/",
+          href: "/crm-development/",
         },
       ]}
       relatedIndustries={[

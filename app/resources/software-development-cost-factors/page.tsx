@@ -220,7 +220,7 @@ export default function SoftwareDevelopmentCostFactorsPage() {
         </div>
         <p className="text-sm text-slate-700">
           Explore custom{" "}
-          <Link href="/software-development/custom-crm-development/" className="text-blue-600 font-semibold hover:underline">
+          <Link href="/crm-development/" className="text-blue-600 font-semibold hover:underline">
             CRM &amp; ERP engineering
           </Link>{" "}
           or our full{" "}

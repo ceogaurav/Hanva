@@ -107,7 +107,7 @@ export default function SaasVsCustomGuidePage() {
         {
           title: "Custom CRM & ERP Development",
           description: "Engineer bespoke pipelines, approval flows, and internal portals around your exact logic.",
-          href: "/software-development/custom-crm-development/",
+          href: "/crm-development/",
         },
         {
           title: "Software Development Hub",
@@ -185,7 +185,7 @@ export default function SaasVsCustomGuidePage() {
           <strong>Common mistakes:</strong> Building a custom app from scratch for problems an existing SaaS already solves cleanly; or conversely, purchasing five separate SaaS subscriptions and spending endless effort trying to glue them together with brittle spreadsheets.
         </p>
         <p>
-          At Hanva Technologies, pricing is scoped transparently to your exact requirements (contact us for pricing). Explore <Link href="/products/crm/" className="text-blue-600 font-semibold hover:underline">Hanva CRM</Link> if you want ready-to-deploy SaaS, or <Link href="/software-development/custom-crm-development/" className="text-blue-600 font-semibold hover:underline">Custom CRM &amp; ERP Development</Link> and <Link href="/software-development/" className="text-blue-600 font-semibold hover:underline">Software Development Services</Link> for bespoke engineering.
+          At Hanva Technologies, pricing is scoped transparently to your exact requirements (contact us for pricing). Explore <Link href="/products/crm/" className="text-blue-600 font-semibold hover:underline">Hanva CRM</Link> if you want ready-to-deploy SaaS, or <Link href="/crm-development/" className="text-blue-600 font-semibold hover:underline">Custom CRM &amp; ERP Development</Link> and <Link href="/software-development/" className="text-blue-600 font-semibold hover:underline">Software Development Services</Link> for bespoke engineering.
         </p>
       </section>
     </ArticleLayout>

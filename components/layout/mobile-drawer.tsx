@@ -140,6 +140,21 @@ export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
               </a>
             </div>
 
+            {/* Portfolio Showcase */}
+            <div className="space-y-1 border-t border-slate-100 pt-3">
+              <div className="text-[11px] font-semibold text-slate-600 uppercase tracking-wider px-2 py-1">
+                Client Work
+              </div>
+              <Link
+                href="/portfolio/"
+                className="flex items-center justify-between p-2.5 rounded-lg text-sm font-semibold text-slate-900 bg-slate-100/70 hover:bg-slate-100 touch-target"
+                onClick={onClose}
+              >
+                <span>Client Portfolio &amp; Case Studies</span>
+                <ChevronRight className="h-4 w-4 text-slate-600" />
+              </Link>
+            </div>
+
             {/* SaaS Products Section */}
             <div className="space-y-1 border-t border-slate-100 pt-3">
               <div className="text-[11px] font-semibold text-slate-600 uppercase tracking-wider px-2 py-1">
@@ -185,7 +200,7 @@ export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
                 <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
               </Link>
               <Link
-                href="/digital-marketing/seo-services/"
+                href="/seo-services/"
                 className="flex items-center justify-between p-2 rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-50 touch-target"
                 onClick={onClose}
               >
@@ -193,15 +208,15 @@ export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
                 <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
               </Link>
               <Link
-                href="/digital-marketing/performance-marketing/"
+                href="/google-ads-management/"
                 className="flex items-center justify-between p-2 rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-50 touch-target"
                 onClick={onClose}
               >
-                <span>Google Ads &amp; Performance</span>
+                <span>Google Ads Management</span>
                 <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
               </Link>
               <Link
-                href="/digital-marketing/social-media-marketing/"
+                href="/social-media-marketing/"
                 className="flex items-center justify-between p-2 rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-50 touch-target"
                 onClick={onClose}
               >
@@ -209,27 +224,43 @@ export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
                 <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
               </Link>
               <Link
-                href="/software-development/"
+                href="/website-development/"
                 className="flex items-center justify-between p-2 rounded-lg text-xs font-semibold text-slate-900 hover:bg-slate-50 touch-target"
                 onClick={onClose}
               >
-                <span>Software Development Hub</span>
+                <span>Website Development</span>
                 <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
               </Link>
               <Link
-                href="/software-development/custom-crm-development/"
-                className="flex items-center justify-between p-2 rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-50 touch-target"
+                href="/custom-software-development/"
+                className="flex items-center justify-between p-2 rounded-lg text-xs font-semibold text-slate-900 hover:bg-slate-50 touch-target"
                 onClick={onClose}
               >
-                <span>Custom CRM / ERP Development</span>
+                <span>Custom Software Development</span>
                 <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
               </Link>
               <Link
-                href="/software-development/web-application-development/"
+                href="/ecommerce-development/"
                 className="flex items-center justify-between p-2 rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-50 touch-target"
                 onClick={onClose}
               >
-                <span>Web &amp; Mobile App Development</span>
+                <span>E-commerce Development</span>
+                <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
+              </Link>
+              <Link
+                href="/crm-development/"
+                className="flex items-center justify-between p-2 rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-50 touch-target"
+                onClick={onClose}
+              >
+                <span>CRM Software Development</span>
+                <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
+              </Link>
+              <Link
+                href="/saas-product-development/"
+                className="flex items-center justify-between p-2 rounded-lg text-xs font-medium text-slate-700 hover:bg-slate-50 touch-target"
+                onClick={onClose}
+              >
+                <span>SaaS Product Development</span>
                 <ChevronRight className="h-3.5 w-3.5 text-slate-400" />
               </Link>
             </div>

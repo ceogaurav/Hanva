@@ -89,7 +89,7 @@ export default function LocalSeoGuideForBusinessesPage() {
   return (
     <ArticleLayout
       pillarBadge="Cluster D: Digital Marketing & SEO"
-      pillarHref="/digital-marketing/seo-services/"
+      pillarHref="/seo-services/"
       title="Local SEO Guide for Indian Businesses: GBP Hygiene &amp; Regional Architecture"
       subtitle="Build sustainable city and regional search visibility across India without triggering Google Business Profile suspensions or Search Essentials doorway penalties."
       readTime="10 min read"
@@ -118,7 +118,7 @@ export default function LocalSeoGuideForBusinessesPage() {
         {
           title: "Hanva SEO Services",
           description: "Technical audits, keyword-to-URL mapping, JSON-LD schema & India-first organic structure.",
-          href: "/digital-marketing/seo-services/",
+          href: "/seo-services/",
         },
         {
           title: "SEO vs Google Ads for SMBs",
@@ -231,7 +231,7 @@ export default function LocalSeoGuideForBusinessesPage() {
         </div>
         <p className="text-sm text-slate-700">
           Explore deliverables on{" "}
-          <Link href="/digital-marketing/seo-services/" className="text-blue-600 font-semibold hover:underline">
+          <Link href="/seo-services/" className="text-blue-600 font-semibold hover:underline">
             Hanva SEO Services
           </Link>{" "}
           or our full{" "}

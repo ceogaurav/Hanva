@@ -189,7 +189,7 @@ export default function DelhiNcrLocationPage() {
         { category: "SaaS Product", title: "Hanva Restaurant POS", description: "Offline-resilient POS, KDS, QR ordering & recipe stock for Delhi/Gurugram eateries.", href: "/products/restaurant-pos/" },
         { category: "SaaS Product", title: "Hanva Salon Software", description: "GST billing, online booking & loyalty tools for independent beauty & wellness brands.", href: "/products/salon-software/" },
         { category: "IT Service", title: "Google Ads & SEO Services", description: "Capture pan-India and NCR commercial search demand across Web & Google Ads.", href: "/digital-marketing/" },
-        { category: "IT Service", title: "E-commerce & Web Apps", description: "Custom D2C/B2B ordering portals, mobile apps & API automation.", href: "/software-development/ecommerce-development/" },
+        { category: "IT Service", title: "E-commerce & Web Apps", description: "Custom D2C/B2B ordering portals, mobile apps & API automation.", href: "/ecommerce-development/" },
         { category: "Buyer Guide", title: "Restaurant POS & KOT Guide", description: "Learn how offline POS, KDS, and recipe BOM controls protect dining margins.", href: "/resources/restaurant-pos-kot-inventory-guide/" },
       ]}
       relatedIndustries={[

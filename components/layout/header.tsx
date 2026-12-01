@@ -101,9 +101,9 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
       <div className="bg-slate-900 text-slate-300 text-xs py-1.5 px-4 hidden lg:block">
         <Container className="flex items-center justify-between">
           <div className="flex items-center space-x-4">
-            <span className="text-slate-300 font-medium">IT Solutions, SaaS Products, Digital Marketing &amp; Cloud Telephony</span>
+            <span className="text-slate-300 font-medium">Websites · Custom Software · SaaS · SEO &amp; Digital Growth · Cloud Telephony</span>
             <span className="text-slate-600" aria-hidden="true">|</span>
-            <span className="text-slate-400">India &amp; International Delivery</span>
+            <span className="text-slate-400">Bengaluru, India &amp; Global Delivery</span>
           </div>
           <div className="flex items-center space-x-5">
             <a
@@ -229,14 +229,14 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
                       </div>
                       <div className="space-y-1">
                         <Link
-                          href="/products/cloud-telephony/"
+                          href="/cloud-telephony/"
                           className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
                           onClick={closeDropdown}
                         >
                           <Server className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
                           <div>
-                            <div className="text-sm font-semibold text-slate-900">Cloud Telephony</div>
-                            <div className="text-xs text-slate-500">Virtual PBX &amp; DIDs</div>
+                            <div className="text-sm font-semibold text-slate-900">Cloud Telephony Solutions</div>
+                            <div className="text-xs text-slate-500">Calling automation &amp; DIDs</div>
                           </div>
                         </Link>
                         <Link
@@ -336,7 +336,7 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
                       </div>
                     </Link>
                     <Link
-                      href="/digital-marketing/seo-services/"
+                      href="/seo-services/"
                       className="block rounded-lg p-2.5 hover:bg-slate-50 transition-colors"
                       onClick={closeDropdown}
                     >
@@ -344,15 +344,15 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
                       <div className="text-xs text-slate-500">Technical, local &amp; organic SEO</div>
                     </Link>
                     <Link
-                      href="/digital-marketing/performance-marketing/"
+                      href="/google-ads-management/"
                       className="block rounded-lg p-2.5 hover:bg-slate-50 transition-colors"
                       onClick={closeDropdown}
                     >
-                      <div className="text-sm font-semibold text-slate-900">Google Ads &amp; Performance</div>
+                      <div className="text-sm font-semibold text-slate-900">Google Ads Management</div>
                       <div className="text-xs text-slate-500">Search &amp; lead generation ads</div>
                     </Link>
                     <Link
-                      href="/digital-marketing/social-media-marketing/"
+                      href="/social-media-marketing/"
                       className="block rounded-lg p-2.5 hover:bg-slate-50 transition-colors"
                       onClick={closeDropdown}
                     >
@@ -371,14 +371,20 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
                 aria-haspopup="true"
                 aria-expanded={activeDropdown === "software"}
                 className={`flex items-center space-x-1 px-2.5 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap ${
-                  activeDropdown === "software" || pathname.startsWith("/software-development")
+                  activeDropdown === "software" ||
+                  pathname.startsWith("/software-development") ||
+                  pathname.startsWith("/website-development") ||
+                  pathname.startsWith("/custom-software-development") ||
+                  pathname.startsWith("/ecommerce-development") ||
+                  pathname.startsWith("/crm-development") ||
+                  pathname.startsWith("/saas-product-development")
                     ? "text-blue-600 bg-blue-50/60"
                     : "text-slate-700 hover:text-slate-900 hover:bg-slate-100"
                 }`}
                 onClick={() => toggleDropdown("software")}
                 onMouseEnter={() => openDropdownOnHover("software")}
               >
-                <span>Software Dev</span>
+                <span>Services &amp; Dev</span>
                 <ChevronDown className="h-4 w-4" />
               </button>
 
@@ -389,25 +395,58 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
                 >
                   <div className="space-y-1">
                     <Link
-                      href="/software-development/"
+                      href="/website-development/"
+                      className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
+                      onClick={closeDropdown}
+                    >
+                      <Globe className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
+                      <div>
+                        <div className="text-sm font-semibold text-slate-900">Website Development</div>
+                        <div className="text-xs text-slate-500">Corporate, business &amp; SEO websites</div>
+                      </div>
+                    </Link>
+                    <Link
+                      href="/custom-software-development/"
                       className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
                       onClick={closeDropdown}
                     >
                       <Code2 className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
                       <div>
-                        <div className="text-sm font-semibold text-slate-900">Software Development Hub</div>
-                        <div className="text-xs text-slate-500">Custom engineering &amp; AI solutions</div>
+                        <div className="text-sm font-semibold text-slate-900">Custom Software Development</div>
+                        <div className="text-xs text-slate-500">Automation, systems &amp; enterprise apps</div>
                       </div>
                     </Link>
                     <Link
-                      href="/software-development/custom-crm-development/"
+                      href="/ecommerce-development/"
+                      className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
+                      onClick={closeDropdown}
+                    >
+                      <ShoppingBag className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
+                      <div>
+                        <div className="text-sm font-semibold text-slate-900">E-commerce Development</div>
+                        <div className="text-xs text-slate-500">Online storefronts &amp; wholesale catalogs</div>
+                      </div>
+                    </Link>
+                    <Link
+                      href="/crm-development/"
                       className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
                       onClick={closeDropdown}
                     >
                       <Layers className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
                       <div>
-                        <div className="text-sm font-semibold text-slate-900">Custom CRM &amp; ERP</div>
-                        <div className="text-xs text-slate-500">Bespoke workflows &amp; portals</div>
+                        <div className="text-sm font-semibold text-slate-900">CRM Software Development</div>
+                        <div className="text-xs text-slate-500">Bespoke workflows &amp; internal ERPs</div>
+                      </div>
+                    </Link>
+                    <Link
+                      href="/saas-product-development/"
+                      className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
+                      onClick={closeDropdown}
+                    >
+                      <Server className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
+                      <div>
+                        <div className="text-sm font-semibold text-slate-900">SaaS Product Development</div>
+                        <div className="text-xs text-slate-500">Multi-tenant platforms &amp; MVPs</div>
                       </div>
                     </Link>
                     <Link
@@ -415,10 +454,10 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
                       className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
                       onClick={closeDropdown}
                     >
-                      <Globe className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
+                      <Layers className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
                       <div>
-                        <div className="text-sm font-semibold text-slate-900">Web Application Development</div>
-                        <div className="text-xs text-slate-500">Business websites &amp; web apps</div>
+                        <div className="text-sm font-semibold text-slate-900">Web App &amp; Portals</div>
+                        <div className="text-xs text-slate-500">Dashboards &amp; customer portals</div>
                       </div>
                     </Link>
                     <Link
@@ -433,17 +472,6 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
                       </div>
                     </Link>
                     <Link
-                      href="/software-development/saas-product-development/"
-                      className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
-                      onClick={closeDropdown}
-                    >
-                      <Server className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
-                      <div>
-                        <div className="text-sm font-semibold text-slate-900">SaaS Product Development</div>
-                        <div className="text-xs text-slate-500">Multi-tenant platforms &amp; MVPs</div>
-                      </div>
-                    </Link>
-                    <Link
                       href="/software-development/api-integration-automation/"
                       className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
                       onClick={closeDropdown}
@@ -452,17 +480,6 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
                       <div>
                         <div className="text-sm font-semibold text-slate-900">API Integration &amp; Automation</div>
                         <div className="text-xs text-slate-500">System bridges &amp; AI workflows</div>
-                      </div>
-                    </Link>
-                    <Link
-                      href="/software-development/ecommerce-development/"
-                      className="flex items-start space-x-2.5 rounded-lg p-2 hover:bg-slate-50 transition-colors"
-                      onClick={closeDropdown}
-                    >
-                      <ShoppingBag className="h-4 w-4 text-blue-600 mt-0.5 shrink-0" />
-                      <div>
-                        <div className="text-sm font-semibold text-slate-900">E-commerce Development</div>
-                        <div className="text-xs text-slate-500">Online storefronts &amp; ordering</div>
                       </div>
                     </Link>
                   </div>
@@ -573,6 +590,18 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
             </div>
 
             {/* Direct Links */}
+            <Link
+              href="/portfolio/"
+              className={`px-2.5 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap ${
+                pathname.startsWith("/portfolio")
+                  ? "text-blue-600 bg-blue-50/60"
+                  : "text-slate-700 hover:text-slate-900 hover:bg-slate-100"
+              }`}
+              onClick={closeDropdown}
+            >
+              Portfolio
+            </Link>
+
             <Link
               href="/pricing/"
               className={`px-2.5 py-2 text-sm font-medium rounded-md transition-colors whitespace-nowrap ${

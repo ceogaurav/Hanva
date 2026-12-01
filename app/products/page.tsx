@@ -504,18 +504,24 @@ export default function ProductsPage() {
             <div className="flex items-start gap-3">
               <ShieldCheck className="h-6 w-6 text-blue-600 shrink-0 mt-0.5" aria-hidden="true" />
               <div>
-                <div className="text-base font-bold text-slate-900">Need a Custom Software or Digital Marketing Solution?</div>
+                <div className="text-base font-bold text-slate-900">Need Website Development, Custom Software, or Digital Marketing?</div>
                 <div className="text-xs sm:text-sm text-slate-600">
-                  Explore our Custom Software Development and Digital Marketing services alongside our ready-made SaaS platforms.
+                  Clearly separate from our packaged SaaS platforms, Hanva builds bespoke client websites, e-commerce storefronts, and search growth campaigns.
                 </div>
               </div>
             </div>
             <div className="flex flex-wrap gap-3">
               <Button asChild variant="outline" size="sm">
-                <Link href="/software-development/">Software Development</Link>
+                <Link href="/portfolio/">View Client Portfolio</Link>
               </Button>
               <Button asChild variant="outline" size="sm">
-                <Link href="/digital-marketing/">Digital Marketing</Link>
+                <Link href="/website-development/">Website Development</Link>
+              </Button>
+              <Button asChild variant="outline" size="sm">
+                <Link href="/custom-software-development/">Custom Software Dev</Link>
+              </Button>
+              <Button asChild variant="outline" size="sm">
+                <Link href="/seo-services/">SEO Services</Link>
               </Button>
             </div>
           </div>

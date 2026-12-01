@@ -42,8 +42,16 @@ const PRODUCT_OPTION_MAP: Record<string, string> = {
   crm: "Hanva CRM",
   "salon-software": "Hanva Salon Software",
   "restaurant-pos": "Hanva Restaurant POS",
+  "website-development": "Website Design & Development",
+  "ecommerce-development": "E-commerce Website Development",
+  "seo-services": "SEO & Organic Growth Services",
   "digital-marketing": "Digital Marketing Services (SEO, Google Ads & Social)",
+  "google-ads-management": "Google Ads & Performance Marketing",
+  "social-media-marketing": "Social Media Marketing Services",
+  "custom-software-development": "Custom Software & Automation Development",
   "software-development": "Custom Software, CRM/ERP & AI Development",
+  "crm-development": "Custom CRM & ERP Development",
+  "saas-product-development": "SaaS Product Development",
   "cloud-telephony": "Smart IVR & Cloud Telephony",
   "ivr-system": "Smart IVR & Cloud Telephony",
   "smart-ivr": "Smart IVR & Cloud Telephony",
@@ -153,7 +161,8 @@ function ContactPageContent() {
     workEmail: "",
     phone: "",
     teamSize: initialContext.updates.teamSize || "Single Outlet / 1-5 Staff",
-    product: initialContext.updates.product || "Hanva CRM",
+    estimatedBudget: "Not decided / Request estimate",
+    product: initialContext.updates.product || "Website Design & Development",
     notes: initialContext.updates.notes || "",
     honeypot: "",
   }));
@@ -209,8 +218,9 @@ function ContactPageContent() {
       formData.workEmail?.trim() ? `Email: ${formData.workEmail.trim()}` : null,
       `Mobile: ${formData.phone.trim()}`,
       formData.teamSize ? `Scale / Team: ${formData.teamSize}` : null,
-      `Interested Product / Service: ${formData.product}`,
-      formData.notes?.trim() ? `Requirements:\n${formData.notes.trim()}` : null,
+      formData.estimatedBudget ? `Estimated Budget: ${formData.estimatedBudget}` : null,
+      `Required Service / Product: ${formData.product}`,
+      formData.notes?.trim() ? `Project Details:\n${formData.notes.trim()}` : null,
     ].filter(Boolean);
     return lines.join("\n");
   };
@@ -239,6 +249,7 @@ function ContactPageContent() {
         workEmail: formData.workEmail,
         phone: formData.phone,
         teamSize: formData.teamSize,
+        estimatedBudget: formData.estimatedBudget,
         product: formData.product,
         notes: formData.notes,
       });
@@ -738,7 +749,7 @@ function ContactPageContent() {
 
                       <div className="space-y-1.5">
                         <label htmlFor="product-interest" className="block text-xs font-medium text-slate-700">
-                          Product or Service Interest
+                          Required Service or Product
                         </label>
                         <select
                           id="product-interest"
@@ -750,16 +761,26 @@ function ContactPageContent() {
                             setFormData({ ...formData, product: e.target.value });
                           }}
                         >
-                          <optgroup label="Flagship SaaS Software">
+                          <optgroup label="Websites, E-commerce &amp; Software Dev">
+                            <option value="Website Design & Development">Website Design &amp; Development</option>
+                            <option value="E-commerce Website Development">E-commerce Website Development</option>
+                            <option value="Custom Software & Automation Development">Custom Software &amp; Automation</option>
+                            <option value="Custom CRM & ERP Development">Custom CRM &amp; ERP Development</option>
+                            <option value="SaaS Product Development">SaaS Product Development</option>
+                            <option value="Custom Software, CRM/ERP & AI Development">Web, Mobile &amp; AI Engineering</option>
+                          </optgroup>
+                          <optgroup label="SEO &amp; Digital Marketing">
+                            <option value="SEO & Organic Growth Services">SEO &amp; Organic Growth Services</option>
+                            <option value="Google Ads & Performance Marketing">Google Ads &amp; Lead Generation</option>
+                            <option value="Social Media Marketing Services">Social Media Marketing</option>
+                            <option value="Digital Marketing Services (SEO, Google Ads & Social)">Full Digital Marketing Suite</option>
+                          </optgroup>
+                          <optgroup label="Hanva Flagship SaaS Software">
                             <option value="Hanva CRM">Hanva CRM (Sales, IVR &amp; WhatsApp)</option>
                             <option value="Hanva Salon Software">Hanva Salon Software</option>
                             <option value="Hanva Restaurant POS">Hanva Restaurant POS</option>
                           </optgroup>
-                          <optgroup label="Services &amp; Custom Engineering">
-                            <option value="Digital Marketing Services (SEO, Google Ads & Social)">Digital Marketing (SEO, Ads &amp; Social)</option>
-                            <option value="Custom Software, CRM/ERP & AI Development">Custom Software, CRM/ERP &amp; AI</option>
-                          </optgroup>
-                          <optgroup label="Telecom &amp; Cloud Telephony">
+                          <optgroup label="Cloud Telephony &amp; Voice">
                             <option value="Smart IVR & Cloud Telephony">Smart IVR &amp; Cloud Telephony</option>
                             <option value="Auto & Predictive Dialers">Auto &amp; Predictive Dialers</option>
                             <option value="Telecalling & Sales CRM">Telecalling CRM</option>
@@ -769,6 +790,28 @@ function ContactPageContent() {
                           </optgroup>
                         </select>
                       </div>
+                    </div>
+
+                    <div className="space-y-1.5">
+                      <label htmlFor="estimated-budget" className="block text-xs font-medium text-slate-700">
+                        Estimated Project Budget (Optional)
+                      </label>
+                      <select
+                        id="estimated-budget"
+                        className="flex h-11 w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20"
+                        value={formData.estimatedBudget}
+                        onFocus={() => markFormStarted("estimatedBudget")}
+                        onChange={(e) => {
+                          markFormStarted("estimatedBudget");
+                          setFormData({ ...formData, estimatedBudget: e.target.value });
+                        }}
+                      >
+                        <option value="Not decided / Request estimate">Not decided yet — request custom scope &amp; estimate</option>
+                        <option value="Under ₹50,000">Under ₹50,000</option>
+                        <option value="₹50,000 – ₹1,50,000">₹50,000 – ₹1,50,000</option>
+                        <option value="₹1,50,000 – ₹5,00,000">₹1,50,000 – ₹5,00,000</option>
+                        <option value="₹5,00,000+ / Enterprise Scope">₹5,00,000+ / Multi-Phase Enterprise</option>
+                      </select>
                     </div>
 
                     <div className="space-y-1.5">

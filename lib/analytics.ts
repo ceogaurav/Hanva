@@ -50,6 +50,7 @@ export type WhatsAppCtaType =
 
 export type PageCategory =
   | "home"
+  | "portfolio"
   | "product"
   | "solution"
   | "industry"
@@ -268,6 +269,7 @@ export function normalizePathname(pathname?: string): string {
 
 export function inferPageCategory(pathname: string): PageCategory {
   if (!pathname || pathname === "/") return "home";
+  if (pathname.startsWith("/portfolio")) return "portfolio";
   if (pathname.startsWith("/products")) return "product";
   if (pathname.startsWith("/solutions")) return "solution";
   if (pathname.startsWith("/industry")) return "industry";
@@ -278,8 +280,25 @@ export function inferPageCategory(pathname: string): PageCategory {
   if (pathname.startsWith("/pricing")) return "pricing";
   if (pathname.startsWith("/company/contact")) return "contact";
   if (pathname.startsWith("/company")) return "company";
-  if (pathname.startsWith("/digital-marketing")) return "digital_marketing";
-  if (pathname.startsWith("/software-development")) return "software_development";
+  if (
+    pathname.startsWith("/digital-marketing") ||
+    pathname.startsWith("/seo-services") ||
+    pathname.startsWith("/google-ads-management") ||
+    pathname.startsWith("/social-media-marketing")
+  ) {
+    return "digital_marketing";
+  }
+  if (
+    pathname.startsWith("/software-development") ||
+    pathname.startsWith("/website-development") ||
+    pathname.startsWith("/custom-software-development") ||
+    pathname.startsWith("/ecommerce-development") ||
+    pathname.startsWith("/crm-development") ||
+    pathname.startsWith("/saas-product-development")
+  ) {
+    return "software_development";
+  }
+  if (pathname.startsWith("/cloud-telephony")) return "product";
   return "other";
 }
 
@@ -375,8 +394,12 @@ export function inferSubjectFromContext(pathOrRef?: string): TrackedSubjectName 
   }
   if (
     ref.includes("software-development") ||
+    ref.includes("website-development") ||
+    ref.includes("ecommerce-development") ||
+    ref.includes("saas-product-development") ||
     ref.includes("saas-vs-custom") ||
     ref.includes("custom-crm") ||
+    ref.includes("crm-development") ||
     ref.includes("cost-factors")
   ) {
     return "software_development";

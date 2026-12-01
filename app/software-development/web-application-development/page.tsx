@@ -55,9 +55,9 @@ export default function WebApplicationDevelopmentPage() {
         { audience: "Enterprises", title: "Internal Web Tools", description: "Browser-based operational tools replacing manual spreadsheets." },
       ]}
       relatedLinks={[
-        { title: "SEO Services", description: "Maximize organic visibility for your new website.", href: "/digital-marketing/seo-services/" },
+        { title: "SEO Services", description: "Maximize organic visibility for your new website.", href: "/seo-services/" },
         { title: "Mobile App Development", description: "Extend your web platform to Android and mobile users.", href: "/software-development/mobile-app-development/" },
-        { title: "E-commerce Development", description: "Build custom online ordering and storefront experiences.", href: "/software-development/ecommerce-development/" },
+        { title: "E-commerce Development", description: "Build custom online ordering and storefront experiences.", href: "/ecommerce-development/" },
       ]}
       faqs={[
         {

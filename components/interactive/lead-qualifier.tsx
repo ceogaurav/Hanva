@@ -21,6 +21,7 @@ import {
 } from "lucide-react";
 
 export type QualificationProduct =
+  | "website"
   | "crm"
   | "salon"
   | "pos"
@@ -48,6 +49,16 @@ const PRODUCT_CONFIGS: Record<
     scaleOptions: string[];
   }
 > = {
+  website: {
+    name: "Website & E-commerce",
+    badge: "Web & Storefronts",
+    accent: "text-blue-600",
+    border: "border-blue-200",
+    waMessage: SERVICE_WHATSAPP_MESSAGES.websiteDevelopment,
+    subtypes: ["Corporate / Business Website", "E-commerce Online Store", "Website Redesign + SEO", "Real Estate / Portfolio Site"],
+    scaleLabel: "Project Scope & Pages",
+    scaleOptions: ["5-10 Page Business Site", "10-25 Page Multi-Service Site", "Full E-commerce Catalog", "Custom Portal / Web App"],
+  },
   crm: {
     name: "Hanva CRM & Telecalling",
     badge: "Sales & Calling CRM",
@@ -84,7 +95,7 @@ const PRODUCT_CONFIGS: Record<
     accent: "text-emerald-700",
     border: "border-emerald-200",
     waMessage: SERVICE_WHATSAPP_MESSAGES.digitalMarketing,
-    subtypes: ["SEO Services (Organic Growth)", "Google Ads (High-Intent Search)", "Social Media Marketing", "Full-Funnel Lead Generation"],
+    subtypes: ["SEO Services (Organic Growth)", "Google Ads Management", "Social Media & Meta Ads", "Full-Funnel Lead Generation"],
     scaleLabel: "Monthly Growth Goal",
     scaleOptions: ["Local City Visibility", "State / Regional Expansion", "Pan-India Acquisition", "International Export"],
   },
@@ -171,9 +182,18 @@ export function LeadQualifier({
         <label className="text-xs font-bold text-slate-800 uppercase tracking-wider block">
           1. Choose Product or Service Area:
         </label>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2">
+        <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-2">
           {(Object.keys(PRODUCT_CONFIGS) as QualificationProduct[]).map((prod) => {
             const isSelected = prod === selectedProduct;
+            const shortLabels: Record<QualificationProduct, string> = {
+              website: "Websites",
+              crm: "Hanva CRM",
+              salon: "Salon",
+              pos: "Restaurant POS",
+              "digital-marketing": "SEO & Ads",
+              "software-development": "Custom Dev",
+              telecom: "Telecom",
+            };
             return (
               <button
                 key={prod}
@@ -185,7 +205,7 @@ export function LeadQualifier({
                     : "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100"
                 }`}
               >
-                {PRODUCT_CONFIGS[prod].name.split(" ")[1] || PRODUCT_CONFIGS[prod].name.split(" ")[0]}
+                {shortLabels[prod]}
               </button>
             );
           })}

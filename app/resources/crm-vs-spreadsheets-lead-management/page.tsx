@@ -108,7 +108,7 @@ export default function CrmVsSpreadsheetsPage() {
         {
           title: "Custom CRM Development",
           description: "Bespoke engineering for enterprises with custom ERP architectures and proprietary portals.",
-          href: "/software-development/custom-crm-development/",
+          href: "/crm-development/",
         },
       ]}
       relatedIndustries={[

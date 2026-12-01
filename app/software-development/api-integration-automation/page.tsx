@@ -55,7 +55,7 @@ export default function ApiIntegrationAutomationPage() {
         { audience: "Forward-Looking Teams", title: "Practical AI Adoption", description: "Implementing targeted AI automation with clear human oversight." },
       ]}
       relatedLinks={[
-        { title: "Custom CRM & ERP Development", description: "Build a unified core system when integrations aren't enough.", href: "/software-development/custom-crm-development/" },
+        { title: "Custom CRM & ERP Development", description: "Build a unified core system when integrations aren't enough.", href: "/crm-development/" },
         { title: "Hanva Restaurant POS", description: "Includes a scoped Partner REST API and signed webhooks.", href: "/products/restaurant-pos/" },
         { title: "Web Application Development", description: "Build custom dashboards around your automated workflows.", href: "/software-development/web-application-development/" },
       ]}

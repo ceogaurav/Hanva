@@ -6,19 +6,20 @@ import { Footer } from "@/components/layout/footer";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.hanva.in"),
   title: {
-    default: "Hanva Technologies — Cloud Telephony, Smart IVR & Telecalling CRM",
+    default: "Hanva Technologies — Website Development, Software, SEO & SaaS Partner",
     template: "%s | Hanva Technologies",
   },
   description:
-    "Enterprise cloud telephony, multi-level smart IVR, automated dialers, and sales telecalling CRM for Indian businesses. Transparent pulse billing with carrier gateway delivery.",
+    "Hanva Technologies is a technology, custom software development, website design, SEO, digital marketing, SaaS, and cloud telephony partner for businesses in India.",
   keywords: [
-    "cloud telephony india",
-    "ivr service provider",
-    "smart ivr system",
-    "telecalling crm software",
-    "auto dialer software",
-    "whatsapp crm",
-    "virtual number india",
+    "website development company India",
+    "custom software development company India",
+    "SEO services India",
+    "digital marketing company India",
+    "cloud telephony provider India",
+    "Hanva CRM",
+    "Hanva Salon Software",
+    "Hanva Restaurant POS",
   ],
   authors: [{ name: "Hanva Technologies Private Limited" }],
   creator: "Hanva Technologies",
@@ -48,9 +49,9 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in",
     siteName: "Hanva Technologies",
-    title: "Hanva Technologies — Cloud Telephony, Smart IVR & Telecalling CRM",
+    title: "Hanva Technologies — Technology, Software & Digital Growth Partner",
     description:
-      "Enterprise cloud telephony, multi-level smart IVR, automated dialers, and sales telecalling CRM for Indian businesses.",
+      "Websites, custom software & SaaS, e-commerce, SEO, digital marketing, CRM automation, and cloud telephony built for growing businesses.",
     images: [
       {
         url: "https://www.hanva.in/og-image.png",
@@ -62,9 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hanva Technologies — Cloud Telephony, Smart IVR & Telecalling CRM",
+    title: "Hanva Technologies — Technology, Software & Digital Growth Partner",
     description:
-      "Enterprise cloud telephony, multi-level smart IVR, automated dialers, and sales telecalling CRM for Indian businesses.",
+      "Websites, custom software, SEO, digital marketing, SaaS platforms, and cloud telephony.",
     images: ["https://www.hanva.in/og-image.png"],
   },
 };

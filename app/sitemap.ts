@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://www.hanva.in";
+  const RELEASE_DATE_ENHANCEMENT = new Date("2026-12-01T00:00:00.000Z");
   const RELEASE_DATE_PHASE25 = new Date("2026-11-27T00:00:00.000Z");
   const RELEASE_DATE_PHASE21 = new Date("2026-11-26T00:00:00.000Z");
   const RELEASE_DATE_PHASE14 = new Date("2026-11-26T00:00:00.000Z");
@@ -9,13 +10,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const RELEASE_DATE_PHASE10 = new Date("2026-11-25T00:00:00.000Z");
   const RELEASE_DATE_CORE = new Date("2026-11-24T00:00:00.000Z");
 
-  // All 79 canonical routes for Hanva Technologies (Phase 21)
+  // All canonical indexable routes for Hanva Technologies
   const routes = [
-    // 1. Core Homepage & Commercial Gateways (4)
+    // 1. Core Homepage, Portfolio Hub & Commercial Gateways
     "/",
+    "/portfolio/",
     "/pricing/",
     "/pricing/calculator/",
     "/company/contact/",
+
+    // 1.5. Individual Client Case Studies (7)
+    "/portfolio/bankscart/",
+    "/portfolio/kankoni-finsol/",
+    "/portfolio/notequal/",
+    "/portfolio/vertex-it-technologies/",
+    "/portfolio/bhramis/",
+    "/portfolio/g7-hotels/",
+    "/portfolio/g7-travels/",
 
     // 2. Product Category Directory Hub (1)
     "/products/",
@@ -39,20 +50,23 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/products/telecalling-crm/",
     "/products/whatsapp-crm/",
 
-    // 5.5. Digital Marketing Services (4)
+    // 5.5. Core Dedicated Service Pages (10)
+    "/website-development/",
+    "/custom-software-development/",
+    "/ecommerce-development/",
+    "/seo-services/",
     "/digital-marketing/",
-    "/digital-marketing/seo-services/",
-    "/digital-marketing/performance-marketing/",
-    "/digital-marketing/social-media-marketing/",
+    "/google-ads-management/",
+    "/social-media-marketing/",
+    "/cloud-telephony/",
+    "/crm-development/",
+    "/saas-product-development/",
 
-    // 5.6. Software Development Services (7)
+    // 5.6. Specialized Software Engineering Capabilities (4)
     "/software-development/",
-    "/software-development/custom-crm-development/",
     "/software-development/web-application-development/",
     "/software-development/mobile-app-development/",
-    "/software-development/saas-product-development/",
     "/software-development/api-integration-automation/",
-    "/software-development/ecommerce-development/",
 
     // 6. Solutions Suite (4)
     "/solutions/",
@@ -132,13 +146,28 @@ export default function sitemap(): MetadataRoute.Sitemap {
     if (route === "/" || route === "") {
       priority = 1.0;
       changeFrequency = "daily";
-    } else if (route === "/pricing/" || route === "/pricing/calculator/" || route === "/company/contact/") {
+    } else if (
+      route === "/portfolio/" ||
+      route === "/pricing/" ||
+      route === "/pricing/calculator/" ||
+      route === "/company/contact/"
+    ) {
       priority = 0.95;
       changeFrequency = "daily";
     } else if (
       route.startsWith("/products/") ||
-      route.startsWith("/digital-marketing/") ||
-      route.startsWith("/software-development/")
+      route === "/website-development/" ||
+      route === "/custom-software-development/" ||
+      route === "/ecommerce-development/" ||
+      route === "/seo-services/" ||
+      route === "/digital-marketing/" ||
+      route === "/google-ads-management/" ||
+      route === "/social-media-marketing/" ||
+      route === "/cloud-telephony/" ||
+      route === "/crm-development/" ||
+      route === "/saas-product-development/" ||
+      route.startsWith("/software-development/") ||
+      route.startsWith("/portfolio/")
     ) {
       priority = 0.9;
       changeFrequency = "weekly";
@@ -161,6 +190,25 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     let lastModified = RELEASE_DATE_PHASE12;
     if (
+      route === "/" ||
+      route.startsWith("/portfolio") ||
+      route === "/website-development/" ||
+      route === "/custom-software-development/" ||
+      route === "/ecommerce-development/" ||
+      route === "/seo-services/" ||
+      route === "/digital-marketing/" ||
+      route === "/google-ads-management/" ||
+      route === "/social-media-marketing/" ||
+      route === "/cloud-telephony/" ||
+      route === "/crm-development/" ||
+      route === "/saas-product-development/" ||
+      route === "/software-development/" ||
+      route === "/company/about/" ||
+      route === "/company/contact/" ||
+      route === "/products/"
+    ) {
+      lastModified = RELEASE_DATE_ENHANCEMENT;
+    } else if (
       route === "/industry/salons-and-spas/" ||
       route === "/industry/restaurants-and-cafes/" ||
       route === "/industry/telecalling-and-bpo/" ||
@@ -169,12 +217,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       route === "/resources/restaurant-pos-implementation-checklist/" ||
       route === "/resources/crm-vs-spreadsheets-lead-management/" ||
       route === "/resources/cloud-telephony-vs-traditional-pbx/" ||
-      route === "/" ||
       route === "/products/crm/" ||
       route === "/products/salon-software/" ||
-      route === "/products/restaurant-pos/" ||
-      route === "/digital-marketing/" ||
-      route === "/software-development/"
+      route === "/products/restaurant-pos/"
     ) {
       lastModified = RELEASE_DATE_PHASE25;
     } else if (

@@ -89,7 +89,7 @@ export default function SeoVsGoogleAdsForSmbsPage() {
   return (
     <ArticleLayout
       pillarBadge="Cluster D: Digital Marketing"
-      pillarHref="/digital-marketing/performance-marketing/"
+      pillarHref="/google-ads-management/"
       title="SEO vs Google Ads for Indian SMBs: When to Deploy Organic vs Paid Search"
       subtitle="An honest decision framework comparing Search Engine Optimization against Google Search Ads across time-to-enquiries, keyword hygiene, landing-page readiness, and conversion tracking."
       readTime="10 min read"
@@ -118,12 +118,12 @@ export default function SeoVsGoogleAdsForSmbsPage() {
         {
           title: "Google Ads & Performance Marketing",
           description: "Tightly themed Search campaigns, negative keyword hygiene & conversion attribution.",
-          href: "/digital-marketing/performance-marketing/",
+          href: "/google-ads-management/",
         },
         {
           title: "Hanva SEO Services",
           description: "Technical SEO audits, schema markup, keyword-to-URL intent mapping & guides.",
-          href: "/digital-marketing/seo-services/",
+          href: "/seo-services/",
         },
         {
           title: "Local SEO Guide for Businesses",
@@ -160,7 +160,7 @@ export default function SeoVsGoogleAdsForSmbsPage() {
         </ul>
         <p>
           Review technical deliverables on{" "}
-          <Link href="/digital-marketing/seo-services/" className="text-blue-600 font-semibold hover:underline">
+          <Link href="/seo-services/" className="text-blue-600 font-semibold hover:underline">
             Hanva SEO Services
           </Link>
           .
@@ -230,7 +230,7 @@ export default function SeoVsGoogleAdsForSmbsPage() {
         </div>
         <p className="text-sm text-slate-700">
           Compare services cleanly across{" "}
-          <Link href="/digital-marketing/performance-marketing/" className="text-blue-600 font-semibold hover:underline">
+          <Link href="/google-ads-management/" className="text-blue-600 font-semibold hover:underline">
             Hanva Performance Marketing
           </Link>{" "}
           and{" "}

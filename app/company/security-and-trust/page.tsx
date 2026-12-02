@@ -183,7 +183,7 @@ export default function SecurityAndTrustPage() {
             <Button asChild variant="primary" size="lg">
               <Link href="/company/contact/">Contact Security Team</Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="border-slate-700 text-slate-200 hover:text-white">
+            <Button asChild variant="outline" size="lg" className="bg-transparent border-slate-700 text-slate-200 hover:bg-slate-800 hover:text-white">
               <Link href="/company/privacy-policy/">
                 Read Privacy Policy
               </Link>

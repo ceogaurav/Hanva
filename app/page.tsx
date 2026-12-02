@@ -630,7 +630,7 @@ export default function HomePage() {
                 Distinct from our bespoke client engineering services, these ready-to-deploy software products power sales teams, salons, restaurants, and cloud voice desks. Contact us for pricing.
               </p>
             </div>
-            <Button asChild variant="outline" className="border-slate-600 text-white hover:bg-slate-800">
+            <Button asChild variant="outline" className="bg-transparent border-slate-600 text-white hover:bg-slate-800 hover:text-white">
               <Link href="/products/">Compare All Products</Link>
             </Button>
           </div>
@@ -671,7 +671,7 @@ export default function HomePage() {
                       Explore Hanva CRM
                     </TrackedProductLink>
                   </Button>
-                  <Button asChild variant="outline" className="w-full border-slate-600 text-white hover:bg-slate-700">
+                  <Button asChild variant="outline" className="w-full bg-transparent border-slate-600 text-white hover:bg-slate-700 hover:text-white">
                     <TrackedWhatsAppLink
                       href={buildSaasDemoWhatsAppUrl("crm")}
                       target="_blank"
@@ -724,7 +724,7 @@ export default function HomePage() {
                       Explore Salon Software
                     </TrackedProductLink>
                   </Button>
-                  <Button asChild variant="outline" className="w-full border-slate-600 text-white hover:bg-slate-700">
+                  <Button asChild variant="outline" className="w-full bg-transparent border-slate-600 text-white hover:bg-slate-700 hover:text-white">
                     <TrackedWhatsAppLink
                       href={buildSaasDemoWhatsAppUrl("salon")}
                       target="_blank"
@@ -777,7 +777,7 @@ export default function HomePage() {
                       Explore Restaurant POS
                     </TrackedProductLink>
                   </Button>
-                  <Button asChild variant="outline" className="w-full border-slate-600 text-white hover:bg-slate-700">
+                  <Button asChild variant="outline" className="w-full bg-transparent border-slate-600 text-white hover:bg-slate-700 hover:text-white">
                     <TrackedWhatsAppLink
                       href={buildSaasDemoWhatsAppUrl("pos")}
                       target="_blank"
@@ -957,7 +957,7 @@ export default function HomePage() {
                   <span>WhatsApp Enquiry</span>
                 </TrackedWhatsAppLink>
               </Button>
-              <Button asChild variant="outline" size="lg" className="border-slate-600 text-white hover:bg-slate-800">
+              <Button asChild variant="outline" size="lg" className="bg-transparent border-slate-600 text-white hover:bg-slate-800 hover:text-white">
                 <TrackedDemoLink href="/company/contact/?product=website-development" ctaLocation="footer" ctaLabelKey="start_your_project" productSlug="website-development">
                   <span>Request Consultation</span>
                 </TrackedDemoLink>

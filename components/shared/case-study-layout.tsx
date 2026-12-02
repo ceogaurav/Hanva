@@ -493,7 +493,7 @@ export function CaseStudyLayout({ project }: CaseStudyLayoutProps) {
                   <span>WhatsApp Enquiry</span>
                 </TrackedWhatsAppLink>
               </Button>
-              <Button asChild variant="outline" size="lg" className="border-slate-600 text-white hover:bg-slate-800">
+              <Button asChild variant="outline" size="lg" className="bg-transparent border-slate-600 text-white hover:bg-slate-800 hover:text-white">
                 <TrackedDemoLink
                   href="/company/contact/?product=website-development"
                   ctaLocation="footer"

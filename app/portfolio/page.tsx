@@ -190,7 +190,7 @@ export default function PortfolioPage() {
                   <span>WhatsApp Enquiry</span>
                 </TrackedWhatsAppLink>
               </Button>
-              <Button asChild variant="outline" size="lg" className="border-slate-600 text-white hover:bg-slate-800">
+              <Button asChild variant="outline" size="lg" className="bg-transparent border-slate-600 text-white hover:bg-slate-800 hover:text-white">
                 <Link href="/website-development/">
                   <span>Website Dev Services</span>
                 </Link>

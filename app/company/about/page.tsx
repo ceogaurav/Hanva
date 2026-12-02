@@ -187,7 +187,7 @@ export default function AboutPage() {
             <Button asChild variant="primary" size="lg">
               <Link href="/company/contact/">Contact Our Executive Team</Link>
             </Button>
-            <Button asChild variant="outline" size="lg" className="border-slate-700 text-slate-200 hover:text-white">
+            <Button asChild variant="outline" size="lg" className="bg-transparent border-slate-700 text-slate-200 hover:bg-slate-800 hover:text-white">
               <a href="tel:+918423711043">
                 <Phone className="mr-2 h-4 w-4 text-blue-400" />
                 Call +91 8423711043

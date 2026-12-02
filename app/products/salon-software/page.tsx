@@ -495,7 +495,7 @@ export default function HanvaSalonSoftwarePage() {
                   <span>WhatsApp Demo Enquiry</span>
                 </TrackedWhatsAppLink>
               </Button>
-              <Button asChild variant="outline" size="lg" className="border-slate-600 text-white hover:bg-slate-800">
+              <Button asChild variant="outline" size="lg" className="bg-transparent border-slate-600 text-white hover:bg-slate-800 hover:text-white">
                 <TrackedPhoneLink href={`tel:${CONTACT_CONFIG.phoneTel}`} ctaLocation="salon_bottom">
                   <Phone className="mr-2 h-4 w-4 text-blue-400" aria-hidden="true" />
                   <span>{CONTACT_CONFIG.phoneDisplay}</span>

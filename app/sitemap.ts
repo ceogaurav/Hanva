@@ -132,6 +132,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/whatsapp-business-api-guide/",
     "/resources/cloud-telephony-pricing-guide/",
     "/resources/dlt-compliance-guide/",
+    "/resources/restaurant-kot-software-guide/",
+    "/resources/hair-salon-billing-and-gst-software/",
+    "/resources/ivr-call-flow-mapping-guide/",
 
     // 10. Corporate Governance, Careers & Trust (5)
     "/company/about/",

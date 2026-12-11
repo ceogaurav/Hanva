@@ -85,6 +85,11 @@ const faqs = [
     answer:
       "When an inbound call arrives at your cloud virtual number (Leg A), the telephony server identifies the target agent and dials their mobile or PSTN phone (Leg B). Once the agent answers, the cloud PBX bridges Leg A and Leg B together. In cloud telephony, both legs consume call capacity, which is why transparent pulse billing and WebRTC softphones are vital to controlling operational costs.",
   },
+  {
+    question: "How does cloud telephony work with Indian mobile and 1800 toll-free numbers?",
+    answer:
+      "Businesses can map 10-digit virtual mobile/landline DIDs or 1800 toll-free numbers provisioned via licensed Indian carriers (such as Vodafone Idea and Tata Teleservices) directly to a cloud IVR. Incoming calls hit the carrier trunk, play your IVR greeting, and route simultaneously or sequentially to WebRTC browser softphones, Android apps, or agent mobile numbers while logging recordings in CRM.",
+  },
 ];
 
 export default function WhatIsCloudTelephonyPage() {

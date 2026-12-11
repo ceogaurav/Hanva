@@ -422,6 +422,10 @@ export default function HanvaRestaurantPosPage() {
                 <span>POS, KOT &amp; Inventory Guide</span>
                 <ArrowRight className="ml-1 h-3.5 w-3.5" aria-hidden="true" />
               </Link>
+              <Link href="/resources/restaurant-kot-software-guide/" className="inline-flex items-center text-amber-800 hover:underline">
+                <span>Restaurant KOT Software Guide</span>
+                <ArrowRight className="ml-1 h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
               <Link href="/resources/restaurant-billing-software-guide/" className="inline-flex items-center text-amber-800 hover:underline">
                 <span>India GST &amp; Offline Billing Guide</span>
                 <ArrowRight className="ml-1 h-3.5 w-3.5" aria-hidden="true" />

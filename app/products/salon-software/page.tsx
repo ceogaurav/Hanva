@@ -422,6 +422,10 @@ export default function HanvaSalonSoftwarePage() {
                 <span>Salon GST Billing Guide</span>
                 <ArrowRight className="ml-1 h-3.5 w-3.5" aria-hidden="true" />
               </Link>
+              <Link href="/resources/hair-salon-billing-and-gst-software/" className="inline-flex items-center text-rose-700 hover:underline">
+                <span>Hair Salon Billing &amp; GST Guide</span>
+                <ArrowRight className="ml-1 h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
               <Link href="/resources/salon-appointment-management-guide/" className="inline-flex items-center text-rose-700 hover:underline">
                 <span>Appointments &amp; Online Booking Guide</span>
                 <ArrowRight className="ml-1 h-3.5 w-3.5" aria-hidden="true" />

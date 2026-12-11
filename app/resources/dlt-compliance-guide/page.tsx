@@ -154,6 +154,11 @@ const faqs: FAQItem[] = [
     answer:
       "Under recent TRAI and DoT directives, commercial outbound marketing calls are allocated dedicated 140 series numbering, while transactional and service calls (such as bank alerts and customer support callbacks) are transitioned to dedicated 160 series numbering blocks. Hanva assists in correctly categorizing outbound calling trunks, subject to licensed telecom service provider numbering inventory, allocation timelines, and carrier trunk availability.",
   },
+  {
+    question: "How do DoT and TRAI rules apply to enterprise voice and centralized call recording storage?",
+    answer:
+      "Enterprise cloud telephony providers in India must route domestic calls through licensed telecom service providers (such as Vodafone Idea and Tata Teleservices), maintain DoT KYC records, and prevent PSTN-to-international VoIP toll bypass. Centralized call recordings are stored encrypted against CRM lead records so authorized supervisors can audit quality and compliance.",
+  },
 ];
 
 export default function DltComplianceGuidePage() {

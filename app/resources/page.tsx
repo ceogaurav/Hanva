@@ -94,6 +94,36 @@ const pillars = [
 
 const articles = [
   {
+    slug: "/resources/restaurant-kot-software-guide/",
+    pillar: "Restaurant POS",
+    title: "Restaurant KOT Software Guide: Kitchen Order Tickets & KDS Routing",
+    description:
+      "How restaurant KOT software works in Indian restaurants, cafes, and QSRs: station-split KOT printing, Kitchen Display Systems (KDS), duplicate-print locks, and billing sync.",
+    readTime: "8 min read",
+    date: "December 2026",
+    keyTopics: ["Station-Split KOT", "KDS Prep Timers", "Duplicate-Print Lock", "GST Billing Sync"],
+  },
+  {
+    slug: "/resources/hair-salon-billing-and-gst-software/",
+    pillar: "Salon Software",
+    title: "Hair Salon Billing & GST Software Guide for Indian Salons",
+    description:
+      "How hair salon management and billing software simplifies GST invoicing, stylist commission tracking, appointment scheduling, and product auto-consumption in India.",
+    readTime: "8 min read",
+    date: "December 2026",
+    keyTopics: ["Salon GST Billing", "Stylist Commissions", "Back-Bar Consumption", "Online Booking"],
+  },
+  {
+    slug: "/resources/ivr-call-flow-mapping-guide/",
+    pillar: "Cloud Telephony & IVR",
+    title: "IVR Call Flow Mapping Guide: Multi-Level IVR Design for Businesses",
+    description:
+      "How to design and map a multi-level IVR call flow for Indian sales and support teams: DTMF menus, business-hour routing, failover numbers, and CRM logging.",
+    readTime: "8 min read",
+    date: "December 2026",
+    keyTopics: ["Multi-Level IVR", "DTMF Mapping", "Business-Hour Rules", "CRM Call Logging"],
+  },
+  {
     slug: "/resources/crm-implementation-checklist/",
     pillar: "CRM & Sales",
     title: "CRM Implementation Checklist: Complete Setup & Rollout Guide",

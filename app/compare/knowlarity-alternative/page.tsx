@@ -149,6 +149,10 @@ export default function KnowlarityAlternativePage() {
           question: "Do we need hardware or PRI physical cards in our office?",
           answer: "No. Hanva is fully cloud-hosted. You do not need any servers, physical EPABX hardware, or PRI cables in your office. All you need is an internet connection and laptops with headsets for your calling agents.",
         },
+        {
+          question: "How does Hanva compare to Knowlarity on unified calls and WhatsApp workflows?",
+          answer: "Hanva combines cloud telephony, multi-level IVR, and a built-in telecalling CRM with authorized WhatsApp Business Solution Provider (BSP) triggers—allowing teams to send product brochures, booking confirmations, and follow-up templates immediately after call dispositions from one workspace.",
+        },
       ]}
       schemaData={knowlarityCompareSchema}
     />

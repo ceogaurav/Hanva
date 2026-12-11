@@ -63,6 +63,11 @@ const faqs = [
     answer:
       "Contact us for pricing and a personalized setup walkthrough via WhatsApp (+91 8423711043).",
   },
+  {
+    question: "How do you onboard a new stylist into salon client management software?",
+    answer:
+      "Create a dedicated staff profile with their role and login PIN, assign their eligible service categories and commission slabs, configure their shift hours on the appointment calendar, and run a test checkout so line-item stylist attribution and commission tracking work from day one.",
+  },
 ];
 
 export default function SalonSoftwareSetupChecklistPage() {

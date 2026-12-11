@@ -54,6 +54,8 @@ Disallow: /
    - `https://www.hanva.in/compare/kaleyra-alternative/`
    - `https://www.hanva.in/compare/servertel-alternative/`
    - `https://www.hanva.in/compare/sparktg-alternative/`
+   - `https://www.hanva.in/compare/telecrm-alternative/`
+   - `https://www.hanva.in/compare/`
    - `https://www.hanva.in/resources/restaurant-kot-software-guide/`
    - `https://www.hanva.in/resources/hair-salon-billing-and-gst-software/`
    - `https://www.hanva.in/resources/ivr-call-flow-mapping-guide/`

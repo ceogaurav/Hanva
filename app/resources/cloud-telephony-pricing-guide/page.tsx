@@ -86,6 +86,11 @@ const faqs = [
     answer:
       "Telecommunication and cloud software services in India are taxed under Service Accounting Code (SAC) 998419 at an 18% GST rate. Registered businesses can claim 100% Input Tax Credit (ITC) on these invoices by providing their active GSTIN during onboarding.",
   },
+  {
+    question: "How much does cloud telephony cost for a small business in India?",
+    answer:
+      "Cloud telephony costs in India depend on four variables: virtual DID or 1800 toll-free number rental, agent software seats, outbound/forwarding call pulse usage (60-second vs 15-second OBD pulse), and 18% GST. Contact us for pricing tailored to your team size and call volume.",
+  },
 ];
 
 export default function CloudTelephonyPricingGuidePage() {

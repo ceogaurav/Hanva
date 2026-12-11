@@ -63,6 +63,11 @@ const faqs = [
     answer:
       "Contact us for pricing and an infrastructure assessment via WhatsApp (+91 8423711043).",
   },
+  {
+    question: "Is cloud telephony better than a traditional EPABX system?",
+    answer:
+      "Yes, for most growing Indian businesses. Cloud telephony eliminates physical PBX hardware, copper PRI cards, and AMC costs while adding remote WebRTC browser calling, automatic failover routing, multi-level IVR, and CRM call recording playback.",
+  },
 ];
 
 export default function CloudTelephonyVsTraditionalPbxPage() {

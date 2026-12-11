@@ -302,6 +302,11 @@ export function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/compare/telecrm-alternative/" className="hover:text-white transition-colors">
+                  TeleCRM Alternative
+                </Link>
+              </li>
+              <li>
                 <Link href="/compare/" className="text-blue-400 hover:text-blue-300 font-semibold">
                   All Comparisons &rarr;
                 </Link>

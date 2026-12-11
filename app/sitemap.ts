@@ -97,7 +97,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/locations/pune/",
     "/locations/chennai/",
 
-    // 8. Competitor Alternative Comparisons (11)
+    // 8. Competitor Alternative Comparisons (12)
     "/compare/",
     "/compare/exotel-alternative/",
     "/compare/interakt-alternative/",
@@ -109,6 +109,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/compare/servertel-alternative/",
     "/compare/sparktg-alternative/",
     "/compare/telecmi-alternative/",
+    "/compare/telecrm-alternative/",
 
     // 9. Knowledge Hub & Topical Resource Guides (27)
     "/resources/",

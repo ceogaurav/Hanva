@@ -106,6 +106,12 @@ const comparisons = [
     focus: "Call Center Suite vs. Integrated Telecalling CRM",
     summary: "Compare virtual numbers, progressive dialing, 15s OBD pulse options, and supervisor call playback.",
   },
+  {
+    name: "Hanva vs. TeleCRM",
+    href: "/compare/telecrm-alternative/",
+    focus: "Mobile SIM Dialer vs. Unified Cloud Telephony & CRM",
+    summary: "Compare SIM-only mobile dialers against Hanva's 1800 toll-free routing, multi-level IVR, WebRTC softphones, and CRM.",
+  },
 ];
 
 export default function CompareHubPage() {

@@ -7,7 +7,7 @@ import { SchemaOrg } from "@/components/shared/schema-org";
 import { ShieldCheck, Server, Users, MapPin, CheckCircle2, ArrowRight, Building, Phone } from "lucide-react";
 
 export const metadata = {
-  title: "About Hanva Technologies — Corporate Profile & Telecom Infrastructure",
+  title: "About Hanva Technologies Pvt. Ltd. — Corporate Profile & Telecom Infrastructure",
   description:
     "Learn about Hanva Technologies Private Limited, an Indian enterprise cloud telephony and CRM software company incorporated in Bengaluru (CIN: U78100KA2025PTC205168).",
   alternates: {
@@ -17,14 +17,14 @@ export const metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://www.hanva.in/company/about/",
-    siteName: "Hanva Technologies",
-    title: "About Hanva Technologies — Corporate Profile & Telecom Infrastructure | Hanva Technologies",
+    siteName: "Hanva Technologies Pvt. Ltd.",
+    title: "About Hanva Technologies Pvt. Ltd. — Corporate Profile & Telecom Infrastructure",
     description: "Learn about Hanva Technologies Private Limited, an Indian enterprise cloud telephony and CRM software company incorporated in Bengaluru (CIN: U78100KA2025PTC205168).",
     images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "About Hanva Technologies — Corporate Profile & Telecom Infrastructure" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "About Hanva Technologies — Corporate Profile & Telecom Infrastructure | Hanva Technologies",
+    title: "About Hanva Technologies Pvt. Ltd. — Corporate Profile & Telecom Infrastructure",
     description: "Learn about Hanva Technologies Private Limited, an Indian enterprise cloud telephony and CRM software company incorporated in Bengaluru (CIN: U78100KA2025PTC205168).",
     images: ["https://www.hanva.in/og-image.png"],
   },
@@ -179,7 +179,7 @@ export default function AboutPage() {
 
         {/* CTA */}
         <div className="p-8 rounded-2xl bg-slate-900 text-white text-center space-y-4">
-          <h2 className="text-2xl font-bold">Partner with Hanva Technologies</h2>
+          <h2 className="text-2xl font-bold">Partner with Hanva Technologies Pvt. Ltd.</h2>
           <p className="text-sm text-slate-300 max-w-lg mx-auto">
             Upgrade your call center and sales team with transparent voice billing, compliant DLT routing, and unified CRM software.
           </p>

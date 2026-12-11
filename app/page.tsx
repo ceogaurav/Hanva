@@ -33,7 +33,7 @@ import {
 export const metadata = {
   title: "Technology, Website Development, Software, SEO & SaaS Partner",
   description:
-    "Hanva Technologies builds corporate websites, custom software & SaaS, e-commerce storefronts, technical SEO, Google Ads, CRM automation, and cloud telephony in India.",
+    "Hanva Technologies Pvt. Ltd. builds corporate websites, custom software & SaaS, e-commerce storefronts, technical SEO, Google Ads, CRM automation, and cloud telephony in India.",
   alternates: {
     canonical: "https://www.hanva.in/",
   },
@@ -41,15 +41,15 @@ export const metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://www.hanva.in/",
-    siteName: "Hanva Technologies",
-    title: "We Build Digital Experiences That Move Businesses Forward | Hanva Technologies",
+    siteName: "Hanva Technologies Pvt. Ltd.",
+    title: "We Build Digital Experiences That Move Businesses Forward | Hanva Technologies Pvt. Ltd.",
     description:
       "Websites, custom software development, e-commerce, SEO, digital marketing, flagship SaaS platforms, and cloud telephony for modern businesses.",
-    images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Hanva Technologies — Websites, Software, SEO & SaaS" }],
+    images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Hanva Technologies Pvt. Ltd. — Websites, Software, SEO & SaaS" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hanva Technologies — Websites, Software, SEO & SaaS Partner",
+    title: "Hanva Technologies Pvt. Ltd. — Websites, Software, SEO & SaaS Partner",
     description:
       "Custom websites, software & SaaS development, e-commerce, SEO, digital marketing, and cloud telephony in India.",
     images: ["https://www.hanva.in/og-image.png"],

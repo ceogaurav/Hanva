@@ -87,7 +87,7 @@ export function MobileDrawer({ isOpen, onClose }: MobileDrawerProps) {
         <div>
           {/* Header */}
           <div className="flex items-center justify-between p-4 border-b border-slate-200">
-            <Link href="/" onClick={onClose} aria-label="Hanva Technologies Home">
+            <Link href="/" onClick={onClose} aria-label="Hanva Technologies Pvt. Ltd. Home">
               <Logo size="sm" />
             </Link>
             <button

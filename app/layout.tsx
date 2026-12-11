@@ -6,11 +6,11 @@ import { Footer } from "@/components/layout/footer";
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.hanva.in"),
   title: {
-    default: "Hanva Technologies — Website Development, Software, SEO & SaaS Partner",
-    template: "%s | Hanva Technologies",
+    default: "Hanva Technologies Pvt. Ltd. — Website Development, Software, SEO & SaaS Partner",
+    template: "%s | Hanva Technologies Pvt. Ltd.",
   },
   description:
-    "Hanva Technologies is a technology, custom software development, website design, SEO, digital marketing, SaaS, and cloud telephony partner for businesses in India.",
+    "Hanva Technologies Pvt. Ltd. is a technology, custom software development, website design, SEO, digital marketing, SaaS, and cloud telephony partner for businesses in India.",
   keywords: [
     "website development company India",
     "custom software development company India",
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     "Hanva Restaurant POS",
   ],
   authors: [{ name: "Hanva Technologies Private Limited" }],
-  creator: "Hanva Technologies",
-  publisher: "Hanva Technologies",
+  creator: "Hanva Technologies Pvt. Ltd.",
+  publisher: "Hanva Technologies Pvt. Ltd.",
   robots: {
     index: true,
     follow: true,
@@ -48,8 +48,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_IN",
     url: "https://www.hanva.in",
-    siteName: "Hanva Technologies",
-    title: "Hanva Technologies — Technology, Software & Digital Growth Partner",
+    siteName: "Hanva Technologies Pvt. Ltd.",
+    title: "Hanva Technologies Pvt. Ltd. — Technology, Software & Digital Growth Partner",
     description:
       "Websites, custom software & SaaS, e-commerce, SEO, digital marketing, CRM automation, and cloud telephony built for growing businesses.",
     images: [
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hanva Technologies — Technology, Software & Digital Growth Partner",
+    title: "Hanva Technologies Pvt. Ltd. — Technology, Software & Digital Growth Partner",
     description:
       "Websites, custom software, SEO, digital marketing, SaaS platforms, and cloud telephony.",
     images: ["https://www.hanva.in/og-image.png"],

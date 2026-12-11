@@ -152,7 +152,7 @@ export function Header({ onMobileMenuOpen }: { onMobileMenuOpen: () => void }) {
             href="/"
             className="flex items-center focus:outline-none focus:ring-2 focus:ring-blue-600 rounded-lg p-1"
             onClick={closeDropdown}
-            aria-label="Hanva Technologies Home"
+            aria-label="Hanva Technologies Pvt. Ltd. Home"
           >
             <Logo size="md" priority />
           </Link>

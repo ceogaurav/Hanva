@@ -31,7 +31,7 @@ export function Logo({
       <div className={cn("relative shrink-0 rounded-full overflow-hidden bg-white shadow-xs flex items-center justify-center border border-slate-100", dimensions.imgClass, imageClassName)}>
         <Image
           src="/logo.png"
-          alt="Hanva Technologies Logo"
+          alt="Hanva Technologies Pvt. Ltd. Logo"
           width={dimensions.px}
           height={dimensions.px}
           className="h-full w-full object-contain"
@@ -54,7 +54,7 @@ export function Logo({
               inverted ? "text-slate-400" : "text-blue-600"
             )}
           >
-            Technologies
+            Technologies Pvt. Ltd.
           </span>
         </div>
       )}

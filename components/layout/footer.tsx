@@ -13,7 +13,7 @@ export function Footer() {
       <Container>
         {/* Brand Header */}
         <div className="pb-10 border-b border-slate-800 flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <Link href="/" className="inline-block" aria-label="Hanva Technologies Home">
+          <Link href="/" className="inline-block" aria-label="Hanva Technologies Pvt. Ltd. Home">
             <Logo size="lg" inverted />
           </Link>
           <p className="text-xs text-slate-400 max-w-md">
@@ -357,7 +357,7 @@ export function Footer() {
               </li>
               <li>
                 <Link href="/company/about/" className="hover:text-white transition-colors">
-                  About Hanva Technologies
+                  About Hanva Technologies Pvt. Ltd.
                 </Link>
               </li>
               <li>

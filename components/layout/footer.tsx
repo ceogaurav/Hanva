@@ -301,6 +301,11 @@ export function Footer() {
                   SparkTG Alternative
                 </Link>
               </li>
+              <li>
+                <Link href="/compare/" className="text-blue-400 hover:text-blue-300 font-semibold">
+                  All Comparisons &rarr;
+                </Link>
+              </li>
               <li className="pt-2">
                 <div className="text-[11px] font-semibold text-white uppercase tracking-wider">
                   Knowledge Hub & Guides

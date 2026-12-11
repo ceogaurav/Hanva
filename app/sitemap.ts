@@ -97,7 +97,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/locations/pune/",
     "/locations/chennai/",
 
-    // 8. Competitor Alternative Comparisons (10)
+    // 8. Competitor Alternative Comparisons (11)
+    "/compare/",
     "/compare/exotel-alternative/",
     "/compare/interakt-alternative/",
     "/compare/kaleyra-alternative/",

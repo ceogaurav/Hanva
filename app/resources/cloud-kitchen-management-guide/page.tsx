@@ -225,6 +225,35 @@ export default function CloudKitchenManagementGuidePage() {
             </tbody>
           </table>
         </div>
+        <h3 className="text-lg font-bold text-slate-900 pt-2">Cloud Kitchen POS vs. Traditional Dine-In POS</h3>
+        <div className="overflow-x-auto rounded-xl border border-slate-200">
+          <table className="w-full text-left text-xs sm:text-sm border-collapse">
+            <thead>
+              <tr className="bg-slate-50 border-b border-slate-200 text-slate-900">
+                <th className="p-3.5 font-bold">Operational Requirement</th>
+                <th className="p-3.5 font-bold">Cloud Kitchen Workflow</th>
+                <th className="p-3.5 font-bold">Traditional Dine-In Restaurant</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-slate-100 text-slate-700">
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-900">Primary Screen</td>
+                <td className="p-3.5">Station-split Kitchen Display System (KDS) &amp; prep timers</td>
+                <td className="p-3.5">Floor table map, captain KOT &amp; QR table ordering</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-900">Menu Architecture</td>
+                <td className="p-3.5">Multi-brand virtual menus sharing one kitchen inventory</td>
+                <td className="p-3.5">Single brand dine-in, takeaway &amp; bar/kitchen routing</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-slate-900">Dispatch &amp; Delivery</td>
+                <td className="p-3.5">Pincode delivery zones &amp; rider dispatch tracking</td>
+                <td className="p-3.5">Table-side billing, UPI QR &amp; counter settlement</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
         <p className="text-sm text-slate-700">
           Review complete modules on the{" "}
           <Link href="/products/restaurant-pos/" className="text-blue-600 font-semibold hover:underline">

@@ -2,9 +2,9 @@ import * as React from "react";
 import { SolutionLayout } from "@/components/shared/solution-layout";
 
 export const metadata = {
-  title: "Staffing & Recruitment Telecalling CRM Software",
+  title: "Virtual Hiring Solution & Recruitment Telecalling CRM | Hanva",
   description:
-    "Pre-screen candidates faster with progressive auto-dialers, dispatch interview slots via WhatsApp, track recruiter talk-time KPIs, and record phone screens.",
+    "Virtual hiring solution for staffing agencies and HR teams. Pre-screen candidates faster with progressive auto-dialers, WhatsApp interview reminders, and talk-time KPIs.",
   alternates: {
     canonical: "https://www.hanva.in/industry/recruitment/",
   },
@@ -143,6 +143,10 @@ export default function RecruitmentIndustryPage() {
         {
           question: "Can interview reminder messages include Google Maps links for physical interviews?",
           answer: "Yes. Automated WhatsApp confirmation templates can dynamically include client interview venue addresses, Google Maps navigation links, and interview coordinator contact details to minimize interview-day confusion.",
+        },
+        {
+          question: "How does Hanva support remote and virtual hiring teams?",
+          answer: "As a cloud-based virtual hiring solution, Hanva lets distributed recruiters pre-screen candidates from browsers or Android phones, log standardized screening dispositions, trigger WhatsApp interview schedules, and give hiring managers centralized call recordings.",
         },
       ]}
       schemaData={recruitmentSchema}

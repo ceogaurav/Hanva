@@ -2,9 +2,9 @@ import * as React from "react";
 import { SolutionLayout } from "@/components/shared/solution-layout";
 
 export const metadata = {
-  title: "Education & EdTech Telephony CRM Solutions",
+  title: "Calling Software for Education & EdTech Admissions CRM | Hanva",
   description:
-    "Scale student admission counseling with progressive auto-dialers, lead campaign tracking, automated fee structure drops on WhatsApp, and call audits.",
+    "Calling software for education institutes, universities, and EdTech teams. Automate student admission counseling, track counselor talk time, and share brochures on WhatsApp.",
   alternates: {
     canonical: "https://www.hanva.in/industry/education/",
   },
@@ -143,6 +143,10 @@ export default function EducationIndustryPage() {
         {
           question: "Can counselors place calls through mobile SIM cards or laptops?",
           answer: "Yes. Counselors can use our browser-based WebRTC softphone on desktop computers with headsets (with centralized cloud recording), or log outbound mobile SIM calls and dispositions to the CRM via our companion Android app.",
+        },
+        {
+          question: "What makes Hanva effective calling software for education institutes?",
+          answer: "Hanva unifies inbound admission helpline IVR, progressive outbound dialing for inquiry lists, automated WhatsApp syllabus/fee delivery, and supervisor talk-time reporting in one workflow.",
         },
       ]}
       schemaData={educationSchema}

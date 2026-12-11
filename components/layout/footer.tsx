@@ -266,6 +266,16 @@ export function Footer() {
                   TeleCMI Alternative
                 </Link>
               </li>
+              <li>
+                <Link href="/compare/interakt-alternative/" className="hover:text-white transition-colors">
+                  Interakt Alternative
+                </Link>
+              </li>
+              <li>
+                <Link href="/compare/myoperator-alternative/" className="hover:text-white transition-colors">
+                  MyOperator Alternative
+                </Link>
+              </li>
               <li className="pt-2">
                 <div className="text-[11px] font-semibold text-white uppercase tracking-wider">
                   Knowledge Hub & Guides

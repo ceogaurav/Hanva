@@ -891,9 +891,56 @@ function ContactPageContent() {
   );
 }
 
+function ContactFallbackShell() {
+  return (
+    <div className="pt-8 pb-28 lg:py-16 bg-slate-50 min-h-screen">
+      <Container>
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div className="lg:col-span-5 space-y-6">
+            <div>
+              <span className="text-xs font-semibold text-blue-600 uppercase tracking-wider">
+                Sales &amp; Engineering Desk
+              </span>
+              <h1 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight mt-1">
+                Request a Demo, Consultation &amp; Custom Pricing
+              </h1>
+              <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
+                Speak directly with our Bengaluru team for demos and custom pricing across Hanva CRM, Salon Software, Restaurant POS, Website Development, Digital Marketing, Software Development, and Cloud Telephony.
+              </p>
+            </div>
+            <div className="space-y-3 text-xs text-slate-700">
+              <div className="p-3.5 rounded-xl bg-white border border-slate-200">
+                <div className="text-[11px] font-medium text-slate-600">Direct Voice &amp; WhatsApp</div>
+                <div className="text-sm font-semibold text-slate-900">{CONTACT_CONFIG.phoneDisplay}</div>
+              </div>
+              <div className="p-3.5 rounded-xl bg-white border border-slate-200">
+                <div className="text-[11px] font-medium text-slate-600">Email Sales Desk</div>
+                <div className="text-sm font-semibold text-slate-900">{CONTACT_CONFIG.email}</div>
+              </div>
+              <div className="p-3.5 rounded-xl bg-white border border-slate-200">
+                <div className="text-[11px] font-medium text-slate-600">Bengaluru Office</div>
+                <div className="font-semibold text-slate-900">{CONTACT_CONFIG.companyLegalName}</div>
+                <div className="text-slate-600 mt-1">{CONTACT_CONFIG.address}</div>
+              </div>
+            </div>
+          </div>
+          <div className="lg:col-span-7">
+            <Card className="border-slate-200 shadow-md bg-white p-6 space-y-3">
+              <CardTitle as="h2" className="text-lg">Request Demo &amp; Custom Quotation</CardTitle>
+              <CardDescription className="text-sm text-slate-600">
+                Loading interactive enquiry form for WhatsApp &amp; Email handoff...
+              </CardDescription>
+            </Card>
+          </div>
+        </div>
+      </Container>
+    </div>
+  );
+}
+
 export default function ContactPage() {
   return (
-    <React.Suspense fallback={<div className="pt-8 pb-28 lg:py-16 bg-slate-50 min-h-screen" />}>
+    <React.Suspense fallback={<ContactFallbackShell />}>
       <ContactPageContent />
     </React.Suspense>
   );

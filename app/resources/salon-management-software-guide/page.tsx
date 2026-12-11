@@ -3,9 +3,9 @@ import { ArticleLayout } from "@/components/shared/article-layout";
 import { buildSaasDemoWhatsAppUrl } from "@/lib/config";
 
 export const metadata = {
-  title: "How to Choose Salon Management Software in India",
+  title: "Salon Management & Billing Software Guide (India): GST, Booking & Staff",
   description:
-    "Complete Indian buying guide for salon management and GST billing software: appointments, online booking, staff commissions, inventory auto-consumption, loyalty, and buying checklists.",
+    "How to evaluate salon management and GST billing software in India: appointment calendars, online booking mini-sites, staff commissions, back-bar auto-consumption, and loyalty.",
   alternates: {
     canonical: "https://www.hanva.in/resources/salon-management-software-guide/",
   },

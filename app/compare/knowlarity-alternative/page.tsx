@@ -2,9 +2,9 @@ import * as React from "react";
 import { CompareLayout } from "@/components/shared/compare-layout";
 
 export const metadata = {
-  title: "Knowlarity Alternative in India — Modern IVR & Sales CRM",
+  title: "Knowlarity Alternative in India — Smart IVR, Auto Dialer & CRM",
   description:
-    "Seeking a Knowlarity SuperReceptionist alternative? Compare Hanva's modern cloud telephony, progressive auto-dialer, and transparent pulse billing.",
+    "Looking for a Knowlarity SuperReceptionist alternative? Compare Hanva's cloud telephony, progressive auto-dialer, and built-in CRM in one Bengaluru-supported platform.",
   alternates: {
     canonical: "https://www.hanva.in/compare/knowlarity-alternative/",
   },
@@ -13,14 +13,14 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in/compare/knowlarity-alternative/",
     siteName: "Hanva Technologies",
-    title: "Knowlarity Alternative in India — Modern IVR & Sales CRM | Hanva | Hanva Technologies",
-    description: "Seeking a Knowlarity SuperReceptionist alternative? Compare Hanva's modern cloud telephony, progressive auto-dialer, and transparent pulse billing.",
-    images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Knowlarity Alternative in India — Modern IVR & Sales CRM | Hanva" }],
+    title: "Knowlarity Alternative in India — Smart IVR, Auto Dialer & CRM | Hanva Technologies",
+    description: "Compare Hanva's modern cloud telephony, progressive auto-dialer, and built-in sales CRM against Knowlarity SuperReceptionist.",
+    images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Knowlarity Alternative in India — Hanva Technologies" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Knowlarity Alternative in India — Modern IVR & Sales CRM | Hanva | Hanva Technologies",
-    description: "Seeking a Knowlarity SuperReceptionist alternative? Compare Hanva's modern cloud telephony, progressive auto-dialer, and transparent pulse billing.",
+    title: "Knowlarity Alternative in India — Smart IVR, Auto Dialer & CRM | Hanva Technologies",
+    description: "Compare Hanva's modern cloud telephony, progressive auto-dialer, and built-in sales CRM.",
     images: ["https://www.hanva.in/og-image.png"],
   },
 };

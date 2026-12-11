@@ -3,9 +3,9 @@ import { ArticleLayout } from "@/components/shared/article-layout";
 import { buildSaasDemoWhatsAppUrl } from "@/lib/config";
 
 export const metadata = {
-  title: "Cloud Kitchen Management Guide: KDS, BOM & APIs",
+  title: "Cloud Kitchen & Kitchen Management System (KDS) Guide — India",
   description:
-    "How Indian cloud kitchens control dispatch speed and food margins: station KDS boards, duplicate-KOT guards, FIFO/WAC recipe BOM inventory, Delivery Zones & Partner APIs.",
+    "Run delivery-first kitchens efficiently with a Kitchen Management System (KDS): station KOT routing, duplicate-print guards, FIFO/WAC recipe BOM inventory, and Partner APIs.",
   alternates: {
     canonical: "https://www.hanva.in/resources/cloud-kitchen-management-guide/",
   },

@@ -89,12 +89,16 @@ export default function RootLayout({
                     var hash = window.location.hash.toLowerCase();
                     var mapping = {
                       '#pricing': '/pricing/',
+                      '#billing': '/pricing/',
                       '#contact': '/company/contact/',
                       '#services': '/products/',
+                      '#products': '/products/',
+                      '#portfolio': '/portfolio/',
                       '#features': '/products/cloud-telephony/',
                       '#about': '/company/about/',
                       '#ivr': '/products/ivr-system/',
-                      '#crm': '/products/crm/'
+                      '#crm': '/products/crm/',
+                      '#ai-sandbox': '/software-development/api-integration-automation/'
                     };
                     if (mapping[hash]) {
                       window.location.replace(mapping[hash]);

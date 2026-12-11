@@ -3,9 +3,9 @@ import { ArticleLayout } from "@/components/shared/article-layout";
 import { buildServiceWhatsAppUrl } from "@/lib/config";
 
 export const metadata = {
-  title: "Cloud Telephony vs Traditional PBX: Enterprise Architecture Comparison",
+  title: "Cloud Telephony vs Traditional EPABX: Cost, Failover & India Guide",
   description:
-    "Evaluate on-premise EPABX/PRI hardware vs virtual cloud telephony: Capex vs Opex, remote telecalling, call recording storage, CRM integration, and scalability in India.",
+    "Compare on-premise EPABX/PRI hardware against cloud telephony in India: hardware capex vs SaaS opex, remote agent calling, call recording, and carrier failover.",
   alternates: {
     canonical: "https://www.hanva.in/resources/cloud-telephony-vs-traditional-pbx/",
   },

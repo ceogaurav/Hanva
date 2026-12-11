@@ -2,9 +2,9 @@ import * as React from "react";
 import { CompareLayout } from "@/components/shared/compare-layout";
 
 export const metadata = {
-  title: "TeleCMI Alternative in India — Cloud Telephony & Built-in CRM",
+  title: "TeleCMI Alternative in India — Cloud Telephony, IVR & Sales CRM",
   description:
-    "Comparing TeleCMI alternatives? Discover Hanva's unified sales CRM, progressive dialer, 15-second OBD pulse billing option, and local Bengaluru support.",
+    "Comparing TeleCMI alternatives? Explore Hanva's integrated sales CRM, progressive dialer, multi-level IVR, and dedicated Bengaluru support.",
   alternates: {
     canonical: "https://www.hanva.in/compare/telecmi-alternative/",
   },
@@ -13,14 +13,14 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in/compare/telecmi-alternative/",
     siteName: "Hanva Technologies",
-    title: "TeleCMI Alternative in India — Cloud Telephony & Built-in CRM | Hanva | Hanva Technologies",
-    description: "Comparing TeleCMI alternatives? Discover Hanva's unified sales CRM, progressive dialer, 15-second OBD pulse billing option, and local Bengaluru support.",
-    images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "TeleCMI Alternative in India — Cloud Telephony & Built-in CRM | Hanva" }],
+    title: "TeleCMI Alternative in India — Cloud Telephony, IVR & Sales CRM | Hanva Technologies",
+    description: "Compare Hanva's unified sales CRM, progressive dialer, and local Bengaluru engineering support.",
+    images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "TeleCMI Alternative in India — Hanva Technologies" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "TeleCMI Alternative in India — Cloud Telephony & Built-in CRM | Hanva | Hanva Technologies",
-    description: "Comparing TeleCMI alternatives? Discover Hanva's unified sales CRM, progressive dialer, 15-second OBD pulse billing option, and local Bengaluru support.",
+    title: "TeleCMI Alternative in India — Cloud Telephony, IVR & Sales CRM | Hanva Technologies",
+    description: "Compare Hanva's unified sales CRM, progressive dialer, and local Bengaluru engineering support.",
     images: ["https://www.hanva.in/og-image.png"],
   },
 };

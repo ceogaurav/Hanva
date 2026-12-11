@@ -7,9 +7,9 @@ import { Badge } from "@/components/ui/badge";
 import { CheckCircle2, Server, ArrowRight, ShieldCheck, PhoneCall, Network, AlertCircle, HelpCircle } from "lucide-react";
 
 export const metadata = {
-  title: "What Is Cloud Telephony? The Complete Indian Business Guide",
+  title: "What Is Cloud Telephony? India Setup, Virtual PBX & SIP Guide",
   description:
-    "Explore cloud telephony architecture, virtual PBX systems, SIP trunking, and how Indian businesses replace legacy on-premise EPABX hardware without capital expense.",
+    "How cloud telephony works for Indian businesses: virtual PBX routing, Vi & Tata DID numbers, WebRTC softphones, two-legged forwarding, and DoT/TRAI compliance.",
   alternates: {
     canonical: "https://www.hanva.in/resources/what-is-cloud-telephony/",
   },

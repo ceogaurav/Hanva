@@ -8,9 +8,9 @@ import { Badge } from "@/components/ui/badge";
 import { Calculator, Coins, ShieldCheck, CheckCircle2, ArrowRight, AlertCircle, HelpCircle, Layers, TrendingDown } from "lucide-react";
 
 export const metadata = {
-  title: "Cloud Telephony Pricing Guide in India (2026)",
+  title: "Cloud Telephony Pricing in India (2026): 15s Pulse vs 60s & DID Costs",
   description:
-    "A transparent breakdown of cloud telephony costs in India: 15-second vs. 60-second pulse math, virtual DID rentals, two-legged forwarding, and total cost of ownership.",
+    "Transparent cloud telephony pricing breakdown for India: 15-second vs 60-second pulse rounding math, virtual DID rentals, two-legged forwarding costs, and 18% GST ITC.",
   alternates: {
     canonical: "https://www.hanva.in/resources/cloud-telephony-pricing-guide/",
   },

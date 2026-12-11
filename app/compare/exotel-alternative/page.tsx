@@ -2,9 +2,9 @@ import * as React from "react";
 import { CompareLayout } from "@/components/shared/compare-layout";
 
 export const metadata = {
-  title: "Exotel Alternative in India — Unified Telephony & CRM",
+  title: "Exotel Alternative in India — Built-in CRM, IVR & 15s Pulse Option",
   description:
-    "Evaluating an Exotel alternative? Compare Hanva's native telecalling CRM, 15-second OBD pulse billing option, and transparent commercial models.",
+    "Comparing Exotel alternatives in India? Evaluate Hanva's unified telecalling CRM, multi-level IVR, progressive dialer, and transparent contact-based pricing.",
   alternates: {
     canonical: "https://www.hanva.in/compare/exotel-alternative/",
   },

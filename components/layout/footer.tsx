@@ -281,6 +281,16 @@ export function Footer() {
                   Ozonetel Alternative
                 </Link>
               </li>
+              <li>
+                <Link href="/compare/mcube-alternative/" className="hover:text-white transition-colors">
+                  MCUBE Alternative
+                </Link>
+              </li>
+              <li>
+                <Link href="/compare/kaleyra-alternative/" className="hover:text-white transition-colors">
+                  Kaleyra Alternative
+                </Link>
+              </li>
               <li className="pt-2">
                 <div className="text-[11px] font-semibold text-white uppercase tracking-wider">
                   Knowledge Hub & Guides

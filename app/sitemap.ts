@@ -141,6 +141,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/salon-staff-commission-and-payroll-guide/",
     "/resources/qr-ordering-for-cafes-and-qsr/",
     "/resources/progressive-dialer-for-outbound-sales/",
+    "/resources/1800-toll-free-number-setup-india/",
+    "/resources/virtual-mobile-number-vs-landline-did/",
+    "/resources/whatsapp-business-api-pricing-india/",
+    "/resources/crm-lead-assignment-and-attendance-guide/",
+    "/resources/ecommerce-seo-checklist-india/",
 
     // 10. Corporate Governance, Careers & Trust (5)
     "/company/about/",

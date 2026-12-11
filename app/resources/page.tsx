@@ -94,6 +94,56 @@ const pillars = [
 
 const articles = [
   {
+    slug: "/resources/1800-toll-free-number-setup-india/",
+    pillar: "Cloud Telephony & Toll-Free",
+    title: "1800 Toll-Free Number Setup & Cost Guide in India",
+    description:
+      "How 1800 toll-free numbers work in India: DoT KYC documentation, multi-level IVR routing, concurrent call channels, and transparent commercial scoping.",
+    readTime: "7 min read",
+    date: "December 2026",
+    keyTopics: ["1800 Toll-Free", "DoT KYC", "IVR Routing", "CRM Call Logging"],
+  },
+  {
+    slug: "/resources/virtual-mobile-number-vs-landline-did/",
+    pillar: "Virtual Numbers & DID",
+    title: "Virtual Mobile Number vs Landline DID in India: Business Guide",
+    description:
+      "Compare 10-digit virtual mobile numbers vs city STD landline DIDs (080, 022, 011, 040) for Indian sales teams, WhatsApp visibility, and cloud IVR.",
+    readTime: "7 min read",
+    date: "December 2026",
+    keyTopics: ["10-Digit Virtual DID", "City STD Prefixes", "Campaign Tracking", "Carrier Trunks"],
+  },
+  {
+    slug: "/resources/whatsapp-business-api-pricing-india/",
+    pillar: "WhatsApp CRM & Automation",
+    title: "WhatsApp Business API Pricing & Automation Guide in India",
+    description:
+      "How WhatsApp Business API (WABA) works in India: Meta conversation billing categories, authorized BSP templates, and CRM post-call WhatsApp automation.",
+    readTime: "8 min read",
+    date: "December 2026",
+    keyTopics: ["Meta WABA", "Authorized BSP", "Template Categories", "Post-Call Drops"],
+  },
+  {
+    slug: "/resources/crm-lead-assignment-and-attendance-guide/",
+    pillar: "CRM & Sales Operations",
+    title: "CRM Lead Assignment, Call Reporting & Team Attendance Guide",
+    description:
+      "How Indian sales teams structure CRM lead assignment, role-based portals, call recording audits, and telecaller attendance tracking.",
+    readTime: "7 min read",
+    date: "December 2026",
+    keyTopics: ["Lead Assignment", "Call Audits", "Role Portals", "Team Attendance"],
+  },
+  {
+    slug: "/resources/ecommerce-seo-checklist-india/",
+    pillar: "E-Commerce & SEO",
+    title: "E-Commerce SEO Checklist for Indian Online Stores",
+    description:
+      "Practical e-commerce SEO checklist for Indian brands: category architecture, product schema, canonical URLs, Core Web Vitals, and mobile checkout UX.",
+    readTime: "8 min read",
+    date: "December 2026",
+    keyTopics: ["Category SEO", "Faceted Canonicals", "Product Schema", "Mobile Speed"],
+  },
+  {
     slug: "/resources/salon-staff-commission-and-payroll-guide/",
     pillar: "Salon Software",
     title: "Salon Staff Commission & Payroll Software Guide for Indian Salons",

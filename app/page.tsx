@@ -58,9 +58,9 @@ export const metadata = {
 
 const homeFaqs: FAQItem[] = [
   {
-    question: "What services and software solutions does Hanva Technologies provide?",
+    question: "What services and software solutions does Hanva Technologies Pvt. Ltd. provide?",
     answer:
-      "Hanva Technologies partners with businesses across website design and development, custom software and SaaS engineering, e-commerce storefronts, technical SEO and Google Ads, CRM automation, cloud telephony/IVR/auto-dialer infrastructure, and our own flagship SaaS products (Hanva CRM, Hanva Salon Software, and Hanva Restaurant POS).",
+      "Hanva Technologies Pvt. Ltd. partners with businesses across website design and development, custom software and SaaS engineering, e-commerce storefronts, technical SEO and Google Ads, CRM automation, cloud telephony/IVR/auto-dialer infrastructure, and our own flagship SaaS products (Hanva CRM, Hanva Salon Software, and Hanva Restaurant POS).",
   },
   {
     question: "Can we engage Hanva for both website development and SEO together?",
@@ -85,7 +85,7 @@ const homeSchema = {
     {
       "@type": "Organization",
       "@id": "https://www.hanva.in/#organization",
-      name: "Hanva Technologies",
+      name: "Hanva Technologies Pvt. Ltd.",
       legalName: CONTACT_CONFIG.companyLegalName,
       identifier: CONTACT_CONFIG.cin,
       taxID: CONTACT_CONFIG.gstin,
@@ -108,7 +108,7 @@ const homeSchema = {
       "@type": "WebSite",
       "@id": "https://www.hanva.in/#website",
       url: "https://www.hanva.in/",
-      name: "Hanva Technologies",
+      name: "Hanva Technologies Pvt. Ltd.",
       publisher: { "@id": "https://www.hanva.in/#organization" },
     },
     {
@@ -265,7 +265,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl">
-                From high-performing websites and custom software to SEO, digital marketing and intelligent business automation, Hanva Technologies helps businesses build, grow and scale.
+                From high-performing websites and custom software to SEO, digital marketing and intelligent business automation, Hanva Technologies Pvt. Ltd. helps businesses build, grow and scale.
               </p>
 
               <TrackedCtaObserver ctaLocation="hero" ctaType="homepage_hero_cta">
@@ -529,7 +529,7 @@ export default function HomePage() {
                 Our Work Speaks Through the Businesses We&apos;ve Helped Build.
               </h2>
               <p className="text-sm sm:text-base text-slate-600">
-                From financial services and e-commerce to hospitality, travel and technology, Hanva Technologies has delivered website development and SEO work across different business sectors.
+                From financial services and e-commerce to hospitality, travel and technology, Hanva Technologies Pvt. Ltd. has delivered website development and SEO work across different business sectors.
               </p>
             </div>
             <Button asChild variant="outline" className="shrink-0">
@@ -828,7 +828,7 @@ export default function HomePage() {
           <div className="max-w-3xl space-y-2">
             <Badge variant="outline">Authority &amp; Credibility</Badge>
             <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
-              Why Businesses Choose Hanva Technologies
+              Why Businesses Choose Hanva Technologies Pvt. Ltd.
             </h2>
             <p className="text-sm sm:text-base text-slate-600">
               Built on technical capability, authentic delivery across sectors, and transparent collaboration—with zero fabricated metrics or exaggerated claims.
@@ -855,7 +855,7 @@ export default function HomePage() {
                 <span>Client Testimonials (Awaiting Formal Client Sign-Off)</span>
               </div>
               <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                Hanva Technologies publishes stakeholder testimonials only after written client authorization. In the meantime, inspect our live client websites directly inside the{" "}
+                Hanva Technologies Pvt. Ltd. publishes stakeholder testimonials only after written client authorization. In the meantime, inspect our live client websites directly inside the{" "}
                 <Link href="/portfolio/" className="text-blue-600 font-semibold hover:underline">
                   Completed Project Portfolio
                 </Link>

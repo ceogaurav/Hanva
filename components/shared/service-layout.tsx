@@ -312,7 +312,7 @@ export function ServiceLayout({
                   Relevant Portfolio Examples
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600">
-                  Real client implementations built and structured by Hanva Technologies.
+                  Real client implementations built and structured by Hanva Technologies Pvt. Ltd.
                 </p>
               </div>
               <Link href="/portfolio/" className="text-xs sm:text-sm font-semibold text-blue-600 hover:underline">
@@ -427,7 +427,7 @@ export function ServiceLayout({
           <div className="rounded-2xl bg-slate-900 text-white p-8 sm:p-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="space-y-2 max-w-2xl">
               <h2 className="text-2xl sm:text-3xl font-bold tracking-tight">
-                Discuss Your Project Scope with Hanva Technologies
+                Discuss Your Project Scope with Hanva Technologies Pvt. Ltd.
               </h2>
               <p className="text-sm sm:text-base text-slate-300">
                 Contact us for custom scoping, timeline estimation, and pricing tailored to your requirements.

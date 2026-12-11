@@ -142,6 +142,14 @@ export default function CustomerSupportPage() {
           question: "What audio formats are supported for custom IVR greetings?",
           answer: "Hanva supports standard high-fidelity audio files (WAV and MP3 in 8kHz/16-bit mono or stereo formats) in any Indian regional language. Our onboarding engineers assist with uploading and testing audio quality.",
         },
+        {
+          question: "Can support teams track missed calls and callback queues in CRM?",
+          answer: "Yes. Every unanswered or after-hours call is automatically logged in Hanva CRM with caller ID and timestamp so support coordinators can return missed calls promptly.",
+        },
+        {
+          question: "How is Hanva Customer Support Telephony priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) based on your support agent seats, virtual/1800 numbers, and IVR routing scope.",
+        },
       ]}
       schemaData={customerSupportSchema}
     />

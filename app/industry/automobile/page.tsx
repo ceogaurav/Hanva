@@ -144,6 +144,14 @@ export default function AutomobileIndustryPage() {
           question: "How does the workshop service booking workflow operate?",
           answer: "Customer service history and due dates are uploaded into calling campaigns. Telecallers dial owners approaching service milestones, offer available workshop pickup slots, and trigger automated WhatsApp confirmation messages with service advisor contact details.",
         },
+        {
+          question: "Does Hanva support automotive call center services for multi-team dealerships?",
+          answer: "Yes. Route inbound dealership calls via multi-level IVR (New Car Sales, Pre-Owned, Workshop Service, Insurance Renewal) and track consultant call activity in Hanva CRM.",
+        },
+        {
+          question: "How is Hanva Automobile CRM & Telephony priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) based on your dealership seats and calling channels.",
+        },
       ]}
       schemaData={automobileSchema}
     />

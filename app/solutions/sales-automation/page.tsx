@@ -142,6 +142,14 @@ export default function SalesAutomationPage() {
           question: "Does the system prevent telecallers from stealing customer phone numbers?",
           answer: "Yes. In cloud telephony mode, phone number masking hides customer contact numbers from telecaller screens while enabling seamless click-to-call, protecting your proprietary database.",
         },
+        {
+          question: "How does Hanva help supervisors monitor sales team activity?",
+          answer: "Managers get daily talk-time scorecards, connected call counts, disposition breakdowns, browser audio recording playback, and team attendance tracking inside Hanva CRM.",
+        },
+        {
+          question: "How is Hanva Sales Automation priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) based on your sales team size, auto-dialer channels, and WhatsApp BSP needs.",
+        },
       ]}
       schemaData={salesAutomationSchema}
     />

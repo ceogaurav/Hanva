@@ -142,6 +142,14 @@ export default function EnterpriseSolutionPage() {
           question: "Where is customer audio and call data stored?",
           answer: "Customer call records and audio recordings are stored in secure cloud infrastructure protected with encryption at rest and role-based access controls, with data management aligned with applicable telecommunications and data privacy regulations.",
         },
+        {
+          question: "Does Hanva support role-based access controls and multi-department routing?",
+          answer: "Yes. Enterprise setups support role-based portals for admins, team leaders, and callers alongside multi-level IVR routing across regional offices or departments.",
+        },
+        {
+          question: "How is Enterprise Cloud Telephony priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) for a custom proposal covering concurrent channels, DIDs, and API/CRM integrations.",
+        },
       ]}
       schemaData={enterpriseSolutionSchema}
     />

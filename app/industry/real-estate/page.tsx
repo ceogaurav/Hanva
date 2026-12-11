@@ -144,6 +144,14 @@ export default function RealEstateIndustryPage() {
           question: "Can we send automated reminders before scheduled site visits?",
           answer: "Yes. You can configure automated WhatsApp and SMS reminders sent 24 hours and 2 hours prior to the scheduled site visit time, confirming the location and site manager contact.",
         },
+        {
+          question: "Can we assign different virtual numbers to each real estate project or portal campaign?",
+          answer: "Yes. Provision dedicated 10-digit virtual numbers per residential project, hoarding, or Google Ads campaign so your CRM attributes every inbound buyer call accurately.",
+        },
+        {
+          question: "How is Hanva Real Estate CRM & Telephony priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) based on your sales team seats, virtual numbers, and calling volume.",
+        },
       ]}
       schemaData={realEstateSchema}
     />

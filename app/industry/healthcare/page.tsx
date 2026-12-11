@@ -144,6 +144,14 @@ export default function HealthcareIndustryPage() {
           question: "Can emergency or priority patient calls bypass standard IVR queues?",
           answer: "Yes. You can configure high-priority IVR options (e.g., 'For Medical Emergencies, Press 9') that directly route past standard agent queues and ring emergency casualty extensions or doctor mobile numbers.",
         },
+        {
+          question: "What makes Hanva effective healthcare call center software for clinics and hospitals?",
+          answer: "Hanva unifies 1800 toll-free and virtual helpline numbers, department-wise IVR routing (OPD, diagnostics, billing), CRM missed-call tracking, and WhatsApp appointment confirmations in one workspace.",
+        },
+        {
+          question: "How is Hanva Healthcare Telephony priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) based on your reception seats, helpline numbers, and WhatsApp template volume.",
+        },
       ]}
       schemaData={healthcareSchema}
     />

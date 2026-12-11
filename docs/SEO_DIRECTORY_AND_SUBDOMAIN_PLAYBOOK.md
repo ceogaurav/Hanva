@@ -58,6 +58,11 @@ Disallow: /
    - `https://www.hanva.in/resources/salon-staff-commission-and-payroll-guide/`
    - `https://www.hanva.in/resources/qr-ordering-for-cafes-and-qsr/`
    - `https://www.hanva.in/resources/progressive-dialer-for-outbound-sales/`
+   - `https://www.hanva.in/resources/1800-toll-free-number-setup-india/`
+   - `https://www.hanva.in/resources/virtual-mobile-number-vs-landline-did/`
+   - `https://www.hanva.in/resources/whatsapp-business-api-pricing-india/`
+   - `https://www.hanva.in/resources/crm-lead-assignment-and-attendance-guide/`
+   - `https://www.hanva.in/resources/ecommerce-seo-checklist-india/`
 
 ---
 

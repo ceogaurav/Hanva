@@ -65,6 +65,18 @@ export default function MobileAppDevelopmentPage() {
           answer: "Yes. We can connect mobile apps to existing REST APIs or design a clean backend layer alongside the app.",
         },
         {
+          question: "What types of mobile applications does Hanva Technologies Pvt. Ltd. build?",
+          answer: "We build companion field-team and telecaller apps, customer booking and service apps, and operational mobile extensions connected to web admin dashboards.",
+        },
+        {
+          question: "How do you handle mobile authentication and API security?",
+          answer: "We implement token-based authentication, encrypted transport, and server-side role authorization so mobile clients never expose privileged database keys.",
+        },
+        {
+          question: "Do you help with Play Store / deployment readiness and testing?",
+          answer: "Yes. We verify device compatibility, permissions, release signing preparation, and end-to-end API behavior before rollout.",
+        },
+        {
           question: "How is mobile app development priced?",
           answer: "Contact us for pricing based on platform scope, screen complexity, and backend integration requirements.",
         },

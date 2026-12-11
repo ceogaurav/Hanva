@@ -84,6 +84,18 @@ export default function EcommerceDevelopmentPage() {
           answer: "Yes. Whether you need full D2C cart/checkout functionality or curated B2B/boutique wholesale enquiry catalogs, we architect the ordering flow around how your customers actually buy.",
         },
         {
+          question: "Are your e-commerce websites optimized for Google SEO and mobile speed?",
+          answer: "Yes. We structure clean category URLs, canonical tags, compressed WebP product imagery, and mobile-first layouts so product and category pages rank well organically.",
+        },
+        {
+          question: "Can customers also enquire or order via WhatsApp?",
+          answer: "Yes. For high-consideration retail, custom apparel, or wholesale orders, we can pair standard cart checkout with product-specific WhatsApp enquiry workflows.",
+        },
+        {
+          question: "Do you support Indian payment gateways and GST-ready invoicing?",
+          answer: "Yes. We integrate standard Indian payment gateways (UPI, cards, netbanking) and configure GST tax calculations and order notifications as scoped.",
+        },
+        {
           question: "How is e-commerce website development priced?",
           answer: "Contact us for pricing tailored to catalog size, custom design complexity, payment/shipping integrations, and SEO scope.",
         },

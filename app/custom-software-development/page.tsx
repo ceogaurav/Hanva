@@ -128,6 +128,18 @@ export default function CustomSoftwareDevelopmentPage() {
           answer: "If your requirements fit our ready-to-deploy Hanva CRM, Salon Software, or Restaurant POS workflows, SaaS is faster to adopt. If you need proprietary business logic, specialized industry compliance, or deep ERP integrations, Custom Software Development is the right fit.",
         },
         {
+          question: "What types of custom software does Hanva Technologies Pvt. Ltd. build?",
+          answer: "We engineer internal operations portals, custom CRM and ERP modules, client/partner web portals, workflow automation bridges, and database-driven business applications.",
+        },
+        {
+          question: "Can custom software connect to our existing accounting, ERP, or website forms?",
+          answer: "Yes. Our engineering team designs REST APIs, webhooks, and data synchronization layers to connect website lead forms, telephony systems, and accounting or inventory tools.",
+        },
+        {
+          question: "Do you provide post-launch support and maintenance?",
+          answer: "Yes. Every delivery includes production handover, administrator training, and optional ongoing maintenance and feature iteration support.",
+        },
+        {
           question: "How is custom software development priced?",
           answer: "Contact us for pricing. Every custom project is scoped cleanly after a discovery discussion based on module complexity and integration requirements.",
         },

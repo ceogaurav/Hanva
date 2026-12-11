@@ -65,6 +65,18 @@ export default function WebApplicationDevelopmentPage() {
           answer: "Yes. We handle corporate websites as well as authenticated web portals and operational dashboards.",
         },
         {
+          question: "Are your web applications responsive across desktop, tablet, and mobile?",
+          answer: "Yes. Every interface is engineered mobile-first and tested across standard desktop, tablet, and smartphone viewports for readability and fast interaction.",
+        },
+        {
+          question: "Can web portals integrate with our existing CRM, database, or payment gateway?",
+          answer: "Yes. We build typed REST API layers and webhook integrations to connect web portals cleanly with your CRM, ERP, WhatsApp, or payment systems.",
+        },
+        {
+          question: "Do you include technical SEO and metadata setup on public web pages?",
+          answer: "Yes. Public-facing pages ship with clean semantic headings, canonical URLs, OpenGraph metadata, XML sitemaps, and structured data.",
+        },
+        {
           question: "How is web development priced?",
           answer: "Contact us for pricing based on page count, custom functionality, and integration scope.",
         },

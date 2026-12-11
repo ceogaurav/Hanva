@@ -91,6 +91,18 @@ export default function SocialMediaMarketingPage() {
           answer: "Yes. All content calendars, visual assets, and copy are submitted for your team's approval before any post is scheduled.",
         },
         {
+          question: "Which social platforms do you manage for Indian businesses?",
+          answer: "We manage business presence and paid campaigns across Instagram, Facebook (Meta), and LinkedIn, tailored to whether your audience is B2C or B2B.",
+        },
+        {
+          question: "Can social campaigns send enquiries directly to WhatsApp or CRM?",
+          answer: "Yes. We configure click-to-WhatsApp ads and UTM-tagged landing pages so enquiries flow cleanly to your sales desk.",
+        },
+        {
+          question: "How do you measure social media campaign performance?",
+          answer: "We report on actual platform metrics—impressions, reach, engagement, ad clicks, and enquiry handoffs—without fabricating vanity projections.",
+        },
+        {
           question: "Can Social Media Marketing be bundled with SEO or Google Ads?",
           answer: "Yes. Many businesses combine Social Media Marketing with SEO and Google Ads under one digital growth scope. Contact us for pricing.",
         },

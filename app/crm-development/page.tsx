@@ -95,6 +95,18 @@ export default function CrmDevelopmentPage() {
           answer: "Choose Hanva CRM (/products/crm/) when you want rapid deployment for inside sales, telecalling, IVR, and WhatsApp follow-ups. Choose Custom CRM Development when your business relies on bespoke underwriting stages, multi-company ERP workflows, or proprietary data models.",
         },
         {
+          question: "Can custom CRM platforms integrate with cloud telephony, IVR, and WhatsApp?",
+          answer: "Yes. We build custom webhook and API connectors for cloud telephony C2C calling, IVR event logging, and authorized WhatsApp Business Solution Provider (BSP) templates.",
+        },
+        {
+          question: "Do you migrate our existing Excel or Google Sheets lead data?",
+          answer: "Yes. We audit existing spreadsheets, normalize phone numbers and status columns, remove duplicates, and import baseline records cleanly into the new database.",
+        },
+        {
+          question: "Who owns the source code and database of a custom CRM?",
+          answer: "Custom CRM engineering projects include clean production handover, administrator training, and full documentation as defined in your project agreement.",
+        },
+        {
           question: "How is CRM software development priced?",
           answer: "Contact us for pricing after a short scoping discussion covering user roles, custom modules, and third-party API integrations.",
         },

@@ -65,6 +65,18 @@ export default function ApiIntegrationAutomationPage() {
           answer: "AI solutions under Software Development are custom-scoped and engineered for your specific workflow and data requirements, rather than overstated as universal plug-and-play products.",
         },
         {
+          question: "What systems can you connect via APIs and webhooks?",
+          answer: "We integrate website enquiry forms, CRM platforms, cloud telephony/IVR webhooks, authorized WhatsApp Business APIs, POS partner endpoints, and accounting or reporting tools.",
+        },
+        {
+          question: "How do you prevent duplicate records and failed webhook syncs?",
+          answer: "We implement idempotency keys, payload schema validation, retry queues, and structured error logging so transient network issues do not duplicate or drop business records.",
+        },
+        {
+          question: "Can you automate manual CSV or spreadsheet reporting workflows?",
+          answer: "Yes. We replace repetitive CSV exports and manual copy-pasting with scheduled or event-driven data pipelines and clean dashboard summaries.",
+        },
+        {
           question: "How are integration projects priced?",
           answer: "Contact us for pricing based on the number of systems, API complexity, and automation rules.",
         },

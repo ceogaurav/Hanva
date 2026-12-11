@@ -83,6 +83,18 @@ export default function SaasProductDevelopmentPage() {
           answer: "Yes. We frequently begin with a concise discovery sprint to finalize data models, tenant boundaries, and milestone estimates before full-scale engineering.",
         },
         {
+          question: "How do you handle multi-tenant data isolation and role-based access?",
+          answer: "We design explicit tenant ownership models, server-side role-based access controls (RBAC), and verified authentication boundaries so customer organizations stay strictly isolated.",
+        },
+        {
+          question: "Can you build subscription billing, admin portals, and customer dashboards?",
+          answer: "Yes. We engineer end-to-end SaaS interfaces including tenant onboarding, super-admin consoles, usage reporting, and payment or webhook integrations as scoped.",
+        },
+        {
+          question: "Do you support post-MVP iteration after launch?",
+          answer: "Yes. After launching your core MVP, we can continue with iterative feature sprints, security hardening, and performance optimization.",
+        },
+        {
           question: "How is SaaS development priced?",
           answer: "Contact us for pricing tailored to MVP complexity, multi-tenancy depth, and third-party integration requirements.",
         },

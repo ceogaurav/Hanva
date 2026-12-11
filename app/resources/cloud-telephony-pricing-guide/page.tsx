@@ -153,6 +153,16 @@ export default function CloudTelephonyPricingGuidePage() {
     >
       {/* SECTION 1 */}
       <section id="cost-anatomy" className="space-y-4">
+        <div className="rounded-xl border border-blue-200 bg-blue-50/60 p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm">
+          <div>
+            <strong className="text-slate-900">Quick Cost Estimate:</strong>{" "}
+            <span className="text-slate-700">Model 15-second vs. 60-second pulse rounding and agent seats in 10 seconds.</span>
+          </div>
+          <Link href="/pricing/calculator/" className="font-semibold text-blue-600 hover:underline shrink-0">
+            Open Voice Pulse Calculator &rarr;
+          </Link>
+        </div>
+
         <h2 className="text-2xl font-bold text-slate-900 flex items-center gap-2">
           <Coins className="h-6 w-6 text-blue-600" />
           1. The Anatomy of a Cloud Telephony Invoice

@@ -3,9 +3,9 @@ import { LocationLayout } from "@/components/shared/location-layout";
 import { CONTACT_CONFIG } from "@/lib/config";
 
 export const metadata = {
-  title: "IT Solutions & 080 Cloud CRM Bengaluru",
+  title: "Website Development, SaaS & 080 Cloud Telephony Bengaluru",
   description:
-    "Hanva Technologies Bengaluru HQ: Hanva CRM, Salon Software, Restaurant POS, custom software, digital marketing, and 080 cloud telephony from our Garvebhavi Palya office.",
+    "Hanva Technologies Bengaluru HQ: custom website development, SEO, Hanva CRM, Salon Software, Restaurant POS, and 080 cloud telephony from our Garvebhavi Palya office.",
   alternates: {
     canonical: "https://www.hanva.in/locations/bengaluru/",
   },
@@ -14,16 +14,16 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in/locations/bengaluru/",
     siteName: "Hanva Technologies",
-    title: "IT Solutions & 080 Cloud CRM Bengaluru",
+    title: "Website Development, SaaS & 080 Cloud Telephony Bengaluru | Hanva Technologies",
     description:
-      "Hanva Technologies Bengaluru HQ offering SaaS products, custom engineering, digital marketing, and 080 cloud telephony.",
+      "Hanva Technologies Bengaluru HQ offering custom websites, SaaS products, SEO & digital marketing, and 080 cloud telephony.",
     images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Hanva Bengaluru Headquarters" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "IT Solutions & 080 Cloud CRM Bengaluru",
+    title: "Website Development, SaaS & 080 Cloud Telephony Bengaluru | Hanva Technologies",
     description:
-      "Hanva Technologies Bengaluru HQ: SaaS software, IT services, and 080 cloud telephony.",
+      "Hanva Technologies Bengaluru HQ: website engineering, SaaS software, SEO, and 080 cloud telephony.",
     images: ["https://www.hanva.in/og-image.png"],
   },
 };

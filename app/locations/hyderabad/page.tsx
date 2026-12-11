@@ -2,9 +2,9 @@ import * as React from "react";
 import { LocationLayout } from "@/components/shared/location-layout";
 
 export const metadata = {
-  title: "SaaS, IT Services & 040 Voice Hyderabad",
+  title: "Cloud Telephony Services, IP PBX & SaaS in Hyderabad (040)",
   description:
-    "Remote onboarding for Hyderabad businesses: Restaurant POS, Hanva CRM, Salon Software, custom software, digital marketing, and 040 virtual cloud telephony.",
+    "Cloud telephony services, 040 virtual IP PBX numbers, Hanva CRM, Salon Software, Restaurant POS, and custom software delivery for Hyderabad businesses.",
   alternates: {
     canonical: "https://www.hanva.in/locations/hyderabad/",
   },
@@ -13,16 +13,16 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in/locations/hyderabad/",
     siteName: "Hanva Technologies",
-    title: "SaaS, IT Services & 040 Voice Hyderabad",
+    title: "Cloud Telephony Services, IP PBX & SaaS in Hyderabad (040) | Hanva Technologies",
     description:
-      "Remote cloud SaaS, IT services, and 040 virtual telephony coverage for Hyderabad healthcare, hospitality, and tech businesses.",
+      "Remote cloud telephony, 040 virtual IP PBX, SaaS products, and custom engineering for Hyderabad healthcare, hospitality, and tech businesses.",
     images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Hanva Hyderabad Remote Coverage" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SaaS, IT Services & 040 Voice Hyderabad",
+    title: "Cloud Telephony Services, IP PBX & SaaS in Hyderabad (040) | Hanva Technologies",
     description:
-      "Remote SaaS software, IT engineering, and 040 cloud telephony delivery for Hyderabad businesses.",
+      "Cloud telephony, 040 IP PBX virtual numbers, SaaS software, and IT engineering for Hyderabad businesses.",
     images: ["https://www.hanva.in/og-image.png"],
   },
 };

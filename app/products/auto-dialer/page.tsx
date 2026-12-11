@@ -1,9 +1,9 @@
 import { ProductLayout } from "@/components/shared/product-layout";
 
 export const metadata = {
-  title: "Auto Dialer Software for Sales Teams in India — Progressive Dialing",
+  title: "Auto Dialer Software India — Progressive Outbound Dialing | Hanva",
   description:
-    "Automate outbound telecalling. Connect sales agents only when a live human answers, skipping busy tones and manual dialing. Supports 15s pulse billing.",
+    "Auto dialer software for Indian sales and telecalling teams. Connect agents only when a live human answers, skip busy tones, and track 15s pulse billing.",
   alternates: {
     canonical: "https://www.hanva.in/products/auto-dialer/",
   },

@@ -115,19 +115,19 @@ export default function WhatIsCloudTelephonyPage() {
       ]}
       relatedProducts={[
         {
-          title: "Cloud Telephony",
-          description: "Enterprise voice infrastructure with virtual numbers, call distribution, and analytics.",
-          href: "/products/cloud-telephony/",
+          title: "Cloud Telephony Solutions",
+          description: "Enterprise voice infrastructure, virtual PBX, DIDs, and call automation in India.",
+          href: "/cloud-telephony/",
         },
         {
-          title: "Smart IVR Systems",
-          description: "Multi-level DTMF routing, dynamic audio menus, and CRM screen-pop webhooks.",
-          href: "/products/smart-ivr/",
+          title: "Auto Dialer Software",
+          description: "Progressive outbound dialing queues paired with native telecalling CRM.",
+          href: "/products/auto-dialer/",
         },
         {
-          title: "Virtual Phone Numbers",
-          description: "STD landline and mobile DIDs with instant inbound routing across Indian cities.",
-          href: "/products/virtual-numbers/",
+          title: "Voice Pulse Cost Calculator",
+          description: "Compare 15-second vs 60-second pulse billing costs for your calling volume.",
+          href: "/pricing/calculator/",
         },
       ]}
       relatedIndustries={[
@@ -372,6 +372,21 @@ export default function WhatIsCloudTelephonyPage() {
             <strong>Conduct Pilot Test Calls:</strong> Verify multi-level DTMF IVR audio quality, simulate simultaneous inbound call bursts, and validate call recording playback before full team cutover.
           </li>
         </ol>
+        <div className="p-4 rounded-xl border border-blue-200 bg-blue-50/50 text-xs sm:text-sm text-slate-700">
+          Ready to evaluate deployment? Explore{" "}
+          <Link href="/cloud-telephony/" className="font-semibold text-blue-600 hover:underline">
+            Hanva Cloud Telephony &amp; Calling Automation
+          </Link>
+          ,{" "}
+          <Link href="/products/ivr-system/" className="font-semibold text-blue-600 hover:underline">
+            Smart Multi-Level IVR
+          </Link>
+          , or estimate monthly volume with the{" "}
+          <Link href="/pricing/calculator/" className="font-semibold text-blue-600 hover:underline">
+            Voice Pulse Calculator
+          </Link>
+          .
+        </div>
       </section>
     </ArticleLayout>
   );

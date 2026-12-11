@@ -135,12 +135,18 @@ export default function CloudKitchenManagementGuidePage() {
           In high-density delivery kitchens running overlapping brands or combos out of compact bays, paper KOT strips create immediate bottlenecks—faded thermal ink from steam, dropped tickets during rider handoff, and missed allergen modifiers.
         </p>
         <p>
-          Replacing chaotic counter shouting with a **Kitchen Display System (KDS)** routes appetizers, curries, bakery items, and beverages automatically to their matching preparation station, tracks status progression (`NEW` through `SERVED` or `REJECTED`), exposes live kitchen timing performance, and enforces duplicate-print locks so a hurried cashier clicking print twice cannot trigger double prep waste. For dine-in vs KOT architecture comparisons, review our{" "}
+          Replacing chaotic counter shouting with a <strong>Kitchen Display System (KDS)</strong> routes appetizers, curries, bakery items, and beverages automatically to their matching preparation station, tracks status progression (<code>NEW</code> through <code>SERVED</code> or <code>REJECTED</code>), exposes live kitchen timing performance, and enforces duplicate-print locks so a hurried cashier clicking print twice cannot trigger double prep waste. For dine-in vs KOT architecture comparisons, review our{" "}
           <Link href="/resources/restaurant-pos-kot-inventory-guide/" className="text-blue-600 font-semibold hover:underline">
             Restaurant POS, KOT &amp; Inventory Guide
           </Link>
           .
         </p>
+        <div className="rounded-xl border border-slate-200 bg-slate-50 p-4 space-y-2 text-xs sm:text-sm">
+          <h3 className="text-base font-bold text-slate-900">Central Kitchen &amp; Multi-Station Kitchen Management System</h3>
+          <p className="text-slate-700 leading-relaxed">
+            For centralized prep kitchens or multi-brand delivery bays operating out of one facility, a unified <strong>Kitchen Management System (KDS)</strong> separates incoming tickets by prep station (hot line, tandoor, cold bar, packing/dispatch) on one centralized order queue while logging preparation timestamps and ingredient consumption against a single outlet ledger.
+          </p>
+        </div>
       </section>
 
       <section id="bom-inventory-fifo" className="space-y-4">

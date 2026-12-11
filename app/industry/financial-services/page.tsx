@@ -121,14 +121,14 @@ export default function FinancialServicesIndustryPage() {
           href: "/products/telecalling-crm/",
         },
         {
-          title: "Progressive Auto-Dialer",
-          description: "Maximize borrower connection rates and eliminate manual dialing fatigue during peak calling shifts.",
-          href: "/products/auto-dialer/",
+          title: "FinTech Case Study: BanksCart",
+          description: "See how Hanva built a multi-bank loan comparison platform and financial SEO architecture.",
+          href: "/portfolio/bankscart/",
         },
         {
-          title: "WhatsApp Business CRM",
-          description: "Automate loan status updates, document checklists, and sanction notifications via authorized BSP gateways.",
-          href: "/products/whatsapp-crm/",
+          title: "Financial Services Case Study: Kankoni FinSol",
+          description: "Explore the loan eligibility and WhatsApp enquiry platform built for Kankoni FinSol.",
+          href: "/portfolio/kankoni-finsol/",
         },
       ]}
       faqs={[

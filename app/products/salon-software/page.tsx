@@ -20,9 +20,9 @@ import {
 } from "lucide-react";
 
 export const metadata = {
-  title: "Hanva Salon Software — Billing, Booking & Staff",
+  title: "Salon Billing & Management Software India — Booking, GST & Staff | Hanva",
   description:
-    "Salon billing and management software for Indian salons & spas: GST invoicing, online booking mini-site, staff commissions, auto-consumption, and loyalty.",
+    "Salon billing and management software for Indian salons & spas: GST invoicing, online booking mini-site, staff commissions, inventory auto-consumption, and loyalty.",
   alternates: {
     canonical: "https://www.hanva.in/products/salon-software/",
   },

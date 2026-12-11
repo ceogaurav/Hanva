@@ -94,6 +94,36 @@ const pillars = [
 
 const articles = [
   {
+    slug: "/resources/salon-staff-commission-and-payroll-guide/",
+    pillar: "Salon Software",
+    title: "Salon Staff Commission & Payroll Software Guide for Indian Salons",
+    description:
+      "How salon management software tracks stylist commissions, service splits, retail incentives, and monthly payroll summaries for Indian salons and spas.",
+    readTime: "7 min read",
+    date: "December 2026",
+    keyTopics: ["Stylist Commissions", "Line-Item Attribution", "Payroll Summaries", "Salon Billing"],
+  },
+  {
+    slug: "/resources/qr-ordering-for-cafes-and-qsr/",
+    pillar: "Restaurant POS",
+    title: "QR Ordering for Cafes, QSRs & Restaurants: POS & KOT Guide",
+    description:
+      "How QR table ordering connects directly to restaurant POS billing, station-split KOT/KDS kitchen queues, and UPI QR payments for Indian cafes and restaurants.",
+    readTime: "7 min read",
+    date: "December 2026",
+    keyTopics: ["QR Table Ordering", "KOT & KDS Sync", "UPI QR Settlement", "GST Billing"],
+  },
+  {
+    slug: "/resources/progressive-dialer-for-outbound-sales/",
+    pillar: "Cloud Telephony & Dialers",
+    title: "Progressive Dialer for Outbound Sales Teams in India",
+    description:
+      "How progressive auto-dialers boost outbound sales talk time in India by skipping busy tones, enforcing TRAI DND/DLT compliance, and logging every call into CRM.",
+    readTime: "7 min read",
+    date: "December 2026",
+    keyTopics: ["1:1 Pacing", "2-Click Dispositions", "WhatsApp Drops", "TRAI Compliance"],
+  },
+  {
     slug: "/resources/restaurant-kot-software-guide/",
     pillar: "Restaurant POS",
     title: "Restaurant KOT Software Guide: Kitchen Order Tickets & KDS Routing",

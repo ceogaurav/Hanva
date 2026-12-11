@@ -136,6 +136,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/restaurant-kot-software-guide/",
     "/resources/hair-salon-billing-and-gst-software/",
     "/resources/ivr-call-flow-mapping-guide/",
+    "/resources/salon-staff-commission-and-payroll-guide/",
+    "/resources/qr-ordering-for-cafes-and-qsr/",
+    "/resources/progressive-dialer-for-outbound-sales/",
 
     // 10. Corporate Governance, Careers & Trust (5)
     "/company/about/",

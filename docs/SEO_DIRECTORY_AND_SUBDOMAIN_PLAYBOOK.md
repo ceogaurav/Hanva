@@ -52,6 +52,8 @@ Disallow: /
    - `https://www.hanva.in/compare/ozonetel-alternative/`
    - `https://www.hanva.in/compare/mcube-alternative/`
    - `https://www.hanva.in/compare/kaleyra-alternative/`
+   - `https://www.hanva.in/compare/servertel-alternative/`
+   - `https://www.hanva.in/compare/sparktg-alternative/`
    - `https://www.hanva.in/resources/restaurant-kot-software-guide/`
    - `https://www.hanva.in/resources/hair-salon-billing-and-gst-software/`
    - `https://www.hanva.in/resources/ivr-call-flow-mapping-guide/`
@@ -63,6 +65,9 @@ Disallow: /
    - `https://www.hanva.in/resources/whatsapp-business-api-pricing-india/`
    - `https://www.hanva.in/resources/crm-lead-assignment-and-attendance-guide/`
    - `https://www.hanva.in/resources/ecommerce-seo-checklist-india/`
+   - `https://www.hanva.in/resources/custom-website-vs-template-for-indian-smbs/`
+   - `https://www.hanva.in/resources/seo-checklist-for-indian-service-businesses/`
+   - `https://www.hanva.in/resources/clinic-and-hospital-ivr-appointment-guide/`
 
 ---
 

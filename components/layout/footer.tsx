@@ -296,6 +296,11 @@ export function Footer() {
                   Servertel Alternative
                 </Link>
               </li>
+              <li>
+                <Link href="/compare/sparktg-alternative/" className="hover:text-white transition-colors">
+                  SparkTG Alternative
+                </Link>
+              </li>
               <li className="pt-2">
                 <div className="text-[11px] font-semibold text-white uppercase tracking-wider">
                   Knowledge Hub & Guides

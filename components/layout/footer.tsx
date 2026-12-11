@@ -291,6 +291,11 @@ export function Footer() {
                   Kaleyra Alternative
                 </Link>
               </li>
+              <li>
+                <Link href="/compare/servertel-alternative/" className="hover:text-white transition-colors">
+                  Servertel Alternative
+                </Link>
+              </li>
               <li className="pt-2">
                 <div className="text-[11px] font-semibold text-white uppercase tracking-wider">
                   Knowledge Hub & Guides

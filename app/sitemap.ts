@@ -97,15 +97,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/locations/pune/",
     "/locations/chennai/",
 
-    // 8. Competitor Alternative Comparisons (8)
+    // 8. Competitor Alternative Comparisons (9)
     "/compare/exotel-alternative/",
-    "/compare/knowlarity-alternative/",
-    "/compare/telecmi-alternative/",
     "/compare/interakt-alternative/",
+    "/compare/kaleyra-alternative/",
+    "/compare/knowlarity-alternative/",
+    "/compare/mcube-alternative/",
     "/compare/myoperator-alternative/",
     "/compare/ozonetel-alternative/",
-    "/compare/mcube-alternative/",
-    "/compare/kaleyra-alternative/",
+    "/compare/servertel-alternative/",
+    "/compare/telecmi-alternative/",
 
     // 9. Knowledge Hub & Topical Resource Guides (27)
     "/resources/",
@@ -146,6 +147,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/resources/whatsapp-business-api-pricing-india/",
     "/resources/crm-lead-assignment-and-attendance-guide/",
     "/resources/ecommerce-seo-checklist-india/",
+    "/resources/custom-website-vs-template-for-indian-smbs/",
+    "/resources/seo-checklist-for-indian-service-businesses/",
+    "/resources/clinic-and-hospital-ivr-appointment-guide/",
 
     // 10. Corporate Governance, Careers & Trust (5)
     "/company/about/",

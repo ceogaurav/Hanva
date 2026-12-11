@@ -94,6 +94,36 @@ const pillars = [
 
 const articles = [
   {
+    slug: "/resources/custom-website-vs-template-for-indian-smbs/",
+    pillar: "Website Development",
+    title: "Custom Website vs Template Website for Indian SMBs",
+    description:
+      "Compare custom-engineered business websites against pre-built templates in India across Core Web Vitals, technical SEO, CRM lead capture, and long-term scalability.",
+    readTime: "7 min read",
+    date: "December 2026",
+    keyTopics: ["Core Web Vitals", "Technical SEO", "CRM Lead Forms", "Custom Engineering"],
+  },
+  {
+    slug: "/resources/seo-checklist-for-indian-service-businesses/",
+    pillar: "SEO & Organic Growth",
+    title: "SEO Checklist for Indian Service Businesses",
+    description:
+      "Step-by-step SEO checklist for Indian service companies: service landing pages, city SEO, Google Business Profile, structured data, and Search Console workflows.",
+    readTime: "8 min read",
+    date: "December 2026",
+    keyTopics: ["Service Page SEO", "Schema Markup", "Local Citations", "Search Console"],
+  },
+  {
+    slug: "/resources/clinic-and-hospital-ivr-appointment-guide/",
+    pillar: "Healthcare & Cloud IVR",
+    title: "Clinic & Hospital IVR Appointment Routing Guide",
+    description:
+      "How Indian clinics, diagnostic centers, and hospitals use multi-level IVR, virtual numbers, CRM patient callback logs, and WhatsApp confirmations.",
+    readTime: "7 min read",
+    date: "December 2026",
+    keyTopics: ["Healthcare IVR", "Patient Callbacks", "OPD Routing", "WhatsApp Reminders"],
+  },
+  {
     slug: "/resources/1800-toll-free-number-setup-india/",
     pillar: "Cloud Telephony & Toll-Free",
     title: "1800 Toll-Free Number Setup & Cost Guide in India",

@@ -3,10 +3,14 @@ import * as React from "react";
 export function buildBreadcrumbSchema(
   breadcrumbs: Array<{ label: string; href?: string }>
 ) {
+  const validCrumbs = breadcrumbs.filter(
+    (crumb, index) => Boolean(crumb.href) || index === breadcrumbs.length - 1
+  );
+
   return {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    itemListElement: breadcrumbs.map((crumb, index) => ({
+    itemListElement: validCrumbs.map((crumb, index) => ({
       "@type": "ListItem",
       position: index + 1,
       name: crumb.label,

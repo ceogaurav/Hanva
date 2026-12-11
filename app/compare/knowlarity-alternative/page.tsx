@@ -47,7 +47,7 @@ export default function KnowlarityAlternativePage() {
       executiveSummary="Knowlarity (a Gupshup company) is a pioneer in Indian cloud telephony, best known for its SuperReceptionist virtual PBX. However, modern sales teams often find traditional multi-screen interfaces and separate add-on seat pricing less integrated with deal pipelines. Hanva offers a clean, modern SaaS architecture uniting multi-level smart IVRs, progressive outbound dialers, WhatsApp brochure automation, and native inside sales pipelines."
       breadcrumbs={[
         { label: "Home", href: "/" },
-        { label: "Compare" },
+        { label: "Cloud Telephony", href: "/cloud-telephony/" },
         { label: "Knowlarity Alternative" },
       ]}
       whatsappRef="/compare/knowlarity-alternative/"

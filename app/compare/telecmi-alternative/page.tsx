@@ -47,7 +47,7 @@ export default function TeleCMIAlternativePage() {
       executiveSummary="TeleCMI is a cloud business phone system known for its WebRTC softphone and global calling features. However, Indian inside sales operations often require deep CRM pipeline management, specialized telecaller disposition workflows, and granular voice broadcast pulse rates. Hanva pairs carrier-grade telecom infrastructure with a built-in sales CRM, progressive auto-dialing, and automated WhatsApp brochure triggers."
       breadcrumbs={[
         { label: "Home", href: "/" },
-        { label: "Compare" },
+        { label: "Cloud Telephony", href: "/cloud-telephony/" },
         { label: "TeleCMI Alternative" },
       ]}
       whatsappRef="/compare/telecmi-alternative/"

@@ -47,7 +47,7 @@ export default function ExotelAlternativePage() {
       executiveSummary="While Exotel is a well-established developer-first CPaaS provider, implementing end-to-end business workflows often requires subscribing to third-party CRMs, writing extensive API middleware, and managing double-leg billing deductions. Hanva unifies cloud voice infrastructure, multi-level IVRs, progressive auto-dialers, and inside sales pipelines into one turnkey SaaS platform backed by dedicated Vi and Tata carrier DIDs and an available 15-second OBD pulse option."
       breadcrumbs={[
         { label: "Home", href: "/" },
-        { label: "Compare" },
+        { label: "Cloud Telephony", href: "/cloud-telephony/" },
         { label: "Exotel Alternative" },
       ]}
       whatsappRef="/compare/exotel-alternative/"

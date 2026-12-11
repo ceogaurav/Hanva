@@ -1,0 +1,49 @@
+# Hanva Technologies Pvt. Ltd.
+
+> Technology, custom software development, website engineering, e-commerce, SEO, digital marketing, SaaS products, and enterprise cloud telephony partner for growing businesses in India and globally.
+
+- Website: https://www.hanva.in/
+- Official WhatsApp Enquiry: +91 8423711043 (https://wa.me/918423711043)
+- Contact Page: https://www.hanva.in/company/contact/
+- Pricing Policy: Contact us for pricing (https://www.hanva.in/pricing/)
+- Headquarters: Bengaluru, Karnataka, India
+
+## Flagship SaaS Products
+
+- [Hanva CRM](https://www.hanva.in/products/crm/): Lead management, pipeline stages, deduplication, KYC vault, cloud C2C calling integrations, multi-level IVR campaign scheduling, authorized WhatsApp Business (BSP) tools, call recording playback, and team attendance.
+- [Hanva Salon Software](https://www.hanva.in/products/salon-software/): Salon billing, GST invoicing, appointments, online booking mini-site, customer visit history, staff commissions, payroll summaries, inventory auto-consumption, loyalty, and business reports.
+- [Hanva Restaurant POS](https://www.hanva.in/products/restaurant-pos/): Restaurant POS billing, Indian GST invoicing, station-split KOT/KDS with duplicate-print lock, QR table ordering, recipe BOM inventory (FIFO/WAC), dynamic UPI QR payments, offline IndexedDB queuing, and sales reports. (Partner REST APIs and signed webhooks available; no native Swiggy/Zomato UI connectors.)
+
+## Cloud Telephony & Telecom Infrastructure
+
+- [Cloud Telephony & Virtual PBX](https://www.hanva.in/products/cloud-telephony/): Virtual DID numbers (Vodafone Idea & Tata Teleservices interconnects), browser WebRTC softphones, and DoT KYC / TRAI DLT guidance.
+- [IVR System](https://www.hanva.in/products/ivr-system/) & [Smart IVR](https://www.hanva.in/products/smart-ivr/): Multi-level DTMF menus, time-based routing, and call recording.
+- [Auto Dialer](https://www.hanva.in/products/auto-dialer/) & [Predictive Dialer](https://www.hanva.in/products/predictive-dialer/): Outbound dialing modes with 15-second OBD pulse options.
+- [Telecalling CRM](https://www.hanva.in/products/telecalling-crm/) & [WhatsApp CRM](https://www.hanva.in/products/whatsapp-crm/): Voice-first outbound sales workflows and authorized BSP post-call WhatsApp triggers.
+- [1800 Toll-Free Numbers](https://www.hanva.in/products/toll-free-numbers/) & [Virtual Numbers](https://www.hanva.in/products/virtual-numbers/): National toll-free helplines and 10-digit virtual mobile/STD DIDs.
+
+## IT & Custom Software Development Services
+
+- [Software Development Hub](https://www.hanva.in/software-development/): End-to-end engineering for business operations.
+- [Website Development](https://www.hanva.in/website-development/): Corporate websites, responsive UX, technical SEO, and WhatsApp/CRM enquiry journeys.
+- [Custom Software Development](https://www.hanva.in/custom-software-development/): Bespoke business systems replacing manual spreadsheets.
+- [CRM Development](https://www.hanva.in/crm-development/): Custom CRM/ERP engineering around proprietary workflows.
+- [E-Commerce Development](https://www.hanva.in/ecommerce-development/): Mobile-first D2C storefronts and B2B digital catalogs.
+- [SaaS Product Development](https://www.hanva.in/saas-product-development/): Multi-tenant SaaS MVP and platform engineering.
+- [Web Application Development](https://www.hanva.in/software-development/web-application-development/): Authenticated customer portals and operational dashboards.
+- [Mobile App Development](https://www.hanva.in/software-development/mobile-app-development/): Companion Android and operational mobile applications.
+- [API Integration & Automation](https://www.hanva.in/software-development/api-integration-automation/): REST API bridges, webhooks, and custom-scoped AI workflow automation.
+
+## Digital Marketing & Growth Services
+
+- [Digital Marketing Hub](https://www.hanva.in/digital-marketing/): Full-funnel search and social acquisition.
+- [SEO Services](https://www.hanva.in/seo-services/): Technical SEO, keyword architecture, schema markup, and Search Console optimization.
+- [Google Ads Management](https://www.hanva.in/google-ads-management/): Search and lead-generation campaign management.
+- [Social Media Marketing](https://www.hanva.in/social-media-marketing/): Instagram, Facebook, and LinkedIn brand and campaign management.
+
+## Key Directories & Proof
+
+- [Client Portfolio](https://www.hanva.in/portfolio/): Live case studies including BanksCart, Kankoni FinSol, Not Equal, Vertex IT Technologies, Bhramis, G7 Hotels, and G7 Travels.
+- [Platform Comparisons](https://www.hanva.in/compare/): Side-by-side comparisons vs Exotel, Knowlarity, TeleCMI, Interakt, MyOperator, Ozonetel, MCUBE, Kaleyra, Servertel, SparkTG, and TeleCRM.
+- [Knowledge Hub & Buyer Guides](https://www.hanva.in/resources/): Over 40 technical, compliance, pricing, and implementation guides.
+- [City Coverage](https://www.hanva.in/locations/): Bengaluru (080), Mumbai (022), Delhi NCR (011), Hyderabad (040), Pune (020), and Chennai (044).

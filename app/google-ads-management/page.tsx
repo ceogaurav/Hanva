@@ -94,6 +94,14 @@ export default function GoogleAdsManagementPage() {
           answer: "No. Ad auctions, competition, and buyer intent vary by market and budget. We commit to rigorous keyword filtering, strong landing-page UX, and transparent reporting.",
         },
         {
+          question: "Can you build or optimize dedicated landing pages for Google Ads?",
+          answer: "Yes. Because our web engineering team works alongside our performance marketers, we can create fast, message-matched landing pages with clean WhatsApp and form conversion tracking.",
+        },
+        {
+          question: "How do you reduce wasted spend on irrelevant searches?",
+          answer: "We structure tightly themed ad groups, use exact/phrase match strategies where appropriate, maintain negative keyword lists, and review search term reports regularly.",
+        },
+        {
           question: "How is Google Ads management priced?",
           answer: "Contact us for pricing tailored to campaign count, geographic reach, and landing-page support requirements.",
         },

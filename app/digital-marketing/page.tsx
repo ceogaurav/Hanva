@@ -45,6 +45,16 @@ const marketingFaqs: FAQItem[] = [
       "No ethical digital marketing agency can guarantee exact Google rankings or fixed cost-per-lead figures. We focus on technical soundness, commercial intent alignment, clean tracking, and transparent reporting.",
   },
   {
+    question: "How do you connect digital marketing campaigns to WhatsApp and CRM?",
+    answer:
+      "We configure UTM-tagged landing pages, click-to-WhatsApp enquiry journeys, and validated lead forms so businesses can attribute enquiries cleanly by campaign and channel.",
+  },
+  {
+    question: "Can we combine website development with SEO and Google Ads?",
+    answer:
+      "Yes. Many clients pair a conversion-ready website build with ongoing technical SEO and Google Search campaigns under one coordinated engineering and marketing team.",
+  },
+  {
     question: "How is digital marketing pricing structured?",
     answer:
       "Contact us for pricing and a tailored campaign proposal based on your target market (India or international), service scope, and monthly priorities.",

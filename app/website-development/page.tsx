@@ -122,6 +122,14 @@ export default function WebsiteDevelopmentPage() {
           question: "Can we connect our website enquiry forms to WhatsApp and CRM?",
           answer: "Yes. We implement structured WhatsApp enquiry handoffs alongside validated form endpoints compatible with Hanva CRM.",
         },
+        {
+          question: "What types of websites does Hanva Technologies Pvt. Ltd. build?",
+          answer: "We build corporate B2B websites, service-business lead-generation sites, product showcase sites, and custom e-commerce or client portal web applications.",
+        },
+        {
+          question: "Will our website be mobile-friendly and fast on Indian networks?",
+          answer: "Yes. Every site is engineered responsive-first with compressed WebP assets, clean semantic HTML, and lightweight client bundles for strong mobile performance.",
+        },
       ]}
     />
   );

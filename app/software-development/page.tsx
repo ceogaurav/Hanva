@@ -45,6 +45,16 @@ const devFaqs: FAQItem[] = [
       "AI capabilities (such as workflow automation, document parsing, or intelligent assistants) are scoped and engineered specifically for your business requirements and data boundaries rather than sold as one-size-fits-all packaged claims.",
   },
   {
+    question: "What technology stack and architecture does Hanva Technologies Pvt. Ltd. use?",
+    answer:
+      "We build modern web applications, APIs, and SaaS platforms using TypeScript, Next.js, React, Node.js/NestJS, PostgreSQL, and clean REST/webhook layers tailored to your maintainability and security requirements.",
+  },
+  {
+    question: "Can you integrate custom software with our existing website, CRM, or cloud telephony?",
+    answer:
+      "Yes. We regularly connect website lead forms, custom ERP/CRM portals, payment gateways, authorized WhatsApp Business APIs, and cloud telephony webhooks into unified workflows.",
+  },
+  {
     question: "How is custom software development priced?",
     answer:
       "Contact us for pricing and project scoping. Every custom build is estimated based on functional requirements, integration complexity, and delivery milestones.",

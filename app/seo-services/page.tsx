@@ -131,6 +131,14 @@ export default function SeoServicesPage() {
           answer: "Yes. Because Hanva is an engineering team as well as a digital marketing partner, we can implement canonicals, schema, sitemaps, and responsive fixes directly when working on your codebase.",
         },
         {
+          question: "What does an SEO engagement with Hanva Technologies Pvt. Ltd. include?",
+          answer: "Engagements cover technical SEO audits, Search Console indexing/canonical fixes, keyword-to-URL mapping, high-intent landing page optimization, Schema.org JSON-LD, and internal linking architecture.",
+        },
+        {
+          question: "Do you support Local SEO and multi-city service pages?",
+          answer: "Yes. We optimize Google Business Profile alignment and build authentic, helpful city/location landing pages without thin doorway duplication.",
+        },
+        {
           question: "How are SEO services priced?",
           answer: "Contact us for pricing tailored to your website size, industry competitiveness, and monthly technical/content scope.",
         },

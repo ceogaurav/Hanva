@@ -144,6 +144,14 @@ export default function InsuranceIndustryPage() {
           question: "Can policyholders request automated renewal callbacks via missed call?",
           answer: "Yes. Hanva supports missed-call automation: when a policyholder gives a missed call to your designated virtual number, the system automatically registers the request and schedules a priority callback for the renewal team.",
         },
+        {
+          question: "What makes Hanva effective insurance call center software?",
+          answer: "Hanva unifies 1800 toll-free helplines, multi-level IVR (Renewals, Claims, New Policies), progressive auto-dialers for renewal lists, encrypted call recordings, and authorized WhatsApp policy follow-ups.",
+        },
+        {
+          question: "How is Hanva Insurance Telephony & CRM priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) based on your advisor seats, toll-free/virtual DIDs, and campaign volume.",
+        },
       ]}
       schemaData={insuranceSchema}
     />

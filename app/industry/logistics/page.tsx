@@ -144,6 +144,14 @@ export default function LogisticsIndustryPage() {
           question: "Can customers reschedule deliveries via WhatsApp?",
           answer: "Yes. Using interactive WhatsApp templates with quick-reply buttons ('Deliver Today', 'Reschedule to Tomorrow', 'Change Address'), recipients can confirm or update their delivery preferences directly, which updates your logistics management system.",
         },
+        {
+          question: "Can logistics hubs route inbound tracking calls via IVR?",
+          answer: "Yes. Multi-level IVR menus route shipment tracking enquiries, pickup requests, and regional hub support calls to the right dispatch desk without busy tones.",
+        },
+        {
+          question: "How is Hanva Logistics Telephony priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) based on your virtual number pool, concurrent channels, and API integration scope.",
+        },
       ]}
       schemaData={logisticsSchema}
     />

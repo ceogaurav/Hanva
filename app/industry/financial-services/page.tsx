@@ -144,6 +144,14 @@ export default function FinancialServicesIndustryPage() {
           question: "Can we track loan payouts and agent commission tiers?",
           answer: "Yes. The CRM includes loan disbursement reporting and agent leaderboard scorecards, allowing sales directors to audit volume disbursed per executive and calculate performance incentives.",
         },
+        {
+          question: "Can DSA and lending teams verify KYC documents inside Hanva CRM?",
+          answer: "Yes. Hanva CRM includes a built-in KYC vault and role-based access controls so relationship managers can upload and track borrower verification steps securely.",
+        },
+        {
+          question: "How is Hanva Financial Services CRM & Telephony priced?",
+          answer: "Contact us for pricing via WhatsApp (+91 8423711043) based on your calling seats, virtual numbers, and WhatsApp BSP requirements.",
+        },
       ]}
       schemaData={financialServicesSchema}
     />

@@ -2,9 +2,9 @@ import * as React from "react";
 import { LocationLayout } from "@/components/shared/location-layout";
 
 export const metadata = {
-  title: "SaaS, Dialers & 011 Telephony Delhi NCR",
+  title: "Cloud Telephony, Dialers & SaaS in Delhi NCR (011)",
   description:
-    "Remote SaaS onboarding, digital marketing, e-commerce engineering, and 011 virtual cloud telephony for Delhi, Gurugram, and Noida businesses.",
+    "Cloud telephony, 011 virtual numbers, auto-dialers, Hanva CRM, Restaurant POS, and digital marketing delivered remotely for Delhi, Gurugram & Noida businesses.",
   alternates: {
     canonical: "https://www.hanva.in/locations/delhi-ncr/",
   },
@@ -13,14 +13,14 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in/locations/delhi-ncr/",
     siteName: "Hanva Technologies",
-    title: "SaaS, Dialers & 011 Telephony Delhi NCR",
+    title: "Cloud Telephony, Dialers & SaaS in Delhi NCR (011)",
     description:
       "Remote CRM, Restaurant POS, Salon Software, Google Ads/SEO, and 011 cloud telephony across Delhi NCR.",
     images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Hanva Delhi NCR Remote Coverage" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "SaaS, Dialers & 011 Telephony Delhi NCR",
+    title: "Cloud Telephony, Dialers & SaaS in Delhi NCR (011)",
     description:
       "Remote SaaS, digital marketing, and 011 cloud telephony solutions for Delhi NCR.",
     images: ["https://www.hanva.in/og-image.png"],

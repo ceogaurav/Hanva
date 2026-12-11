@@ -2,9 +2,9 @@ import * as React from "react";
 import { LocationLayout } from "@/components/shared/location-layout";
 
 export const metadata = {
-  title: "BFSI CRM, SaaS & 022 Telephony Mumbai",
+  title: "Cloud Telephony, CRM & SaaS in Mumbai (022)",
   description:
-    "Remote SaaS, digital marketing, software engineering, and 022 cloud telephony for Mumbai and MMR BFSI desks, real estate teams, salons, and restaurants.",
+    "Cloud telephony, 022 virtual numbers, Hanva CRM, Salon & Restaurant POS SaaS, and custom software delivered remotely for Mumbai & MMR businesses.",
   alternates: {
     canonical: "https://www.hanva.in/locations/mumbai/",
   },
@@ -13,14 +13,14 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in/locations/mumbai/",
     siteName: "Hanva Technologies",
-    title: "BFSI CRM, SaaS & 022 Telephony Mumbai",
+    title: "Cloud Telephony, CRM & SaaS in Mumbai (022)",
     description:
       "Remote cloud CRM, SaaS products, digital marketing, and 022 telephony solutions for Mumbai enterprises.",
     images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Hanva Mumbai Remote Coverage" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "BFSI CRM, SaaS & 022 Telephony Mumbai",
+    title: "Cloud Telephony, CRM & SaaS in Mumbai (022)",
     description:
       "Remote SaaS, IT services, and 022 cloud telephony coverage for Mumbai.",
     images: ["https://www.hanva.in/og-image.png"],

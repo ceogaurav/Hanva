@@ -276,6 +276,11 @@ export function Footer() {
                   MyOperator Alternative
                 </Link>
               </li>
+              <li>
+                <Link href="/compare/ozonetel-alternative/" className="hover:text-white transition-colors">
+                  Ozonetel Alternative
+                </Link>
+              </li>
               <li className="pt-2">
                 <div className="text-[11px] font-semibold text-white uppercase tracking-wider">
                   Knowledge Hub & Guides

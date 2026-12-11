@@ -2,9 +2,9 @@ import * as React from "react";
 import { LocationLayout } from "@/components/shared/location-layout";
 
 export const metadata = {
-  title: "CRM, Software Dev & 044 Cloud Chennai",
+  title: "Cloud Telephony, CRM & Software in Chennai (044)",
   description:
-    "Remote SaaS, custom CRM/ERP engineering, digital marketing, Salon & POS software, and 044 cloud telephony delivered remotely for Chennai OMR and Guindy businesses.",
+    "Cloud telephony, 044 virtual numbers, Hanva CRM, Salon & Restaurant POS SaaS, and custom software development delivered remotely for Chennai businesses.",
   alternates: {
     canonical: "https://www.hanva.in/locations/chennai/",
   },
@@ -13,14 +13,14 @@ export const metadata = {
     locale: "en_IN",
     url: "https://www.hanva.in/locations/chennai/",
     siteName: "Hanva Technologies",
-    title: "CRM, Software Dev & 044 Cloud Chennai",
+    title: "Cloud Telephony, CRM & Software in Chennai (044)",
     description:
       "Remote SaaS, custom CRM/ERP engineering, digital marketing, and 044 cloud telephony for Chennai enterprises.",
     images: [{ url: "https://www.hanva.in/og-image.png", width: 1200, height: 630, alt: "Hanva Chennai Remote Coverage" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "CRM, Software Dev & 044 Cloud Chennai",
+    title: "Cloud Telephony, CRM & Software in Chennai (044)",
     description:
       "Remote SaaS software, custom engineering, and 044 telephony solutions for Chennai.",
     images: ["https://www.hanva.in/og-image.png"],

@@ -68,6 +68,9 @@ export const metadata: Metadata = {
       "Websites, custom software, SEO, digital marketing, SaaS platforms, and cloud telephony.",
     images: ["https://www.hanva.in/og-image.png"],
   },
+  other: {
+    "business-profile-verification": "mDs5T-V1GSLwLB2xq1wPE-BOw0X515mL6mJr6zNSiTY",
+  },
 };
 
 export default function RootLayout({

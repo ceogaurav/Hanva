@@ -69,7 +69,7 @@ export const metadata: Metadata = {
     images: ["https://www.hanva.in/og-image.png"],
   },
   other: {
-    "business-profile-verification": "mDs5T-V1GSLwLB2xq1wPE-BOw0X515mL6mJr6zNSiTY",
+    "business-profile-verification": "mDs5T-V1GSLwLB2xq1wPE-BOw0X515mL6mJr6zNSItY",
   },
 };
 

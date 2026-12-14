@@ -72,7 +72,7 @@ function mapTeamSizeFromSeats(seats: number): string {
   return "50+ Multi-Team Enterprise";
 }
 
-function deriveSearchParamContext(searchParams: ReturnType<typeof useSearchParams>) {
+function deriveSearchParamContext(searchParams: URLSearchParams | ReturnType<typeof useSearchParams> | null) {
   const updates: Partial<ContactEnquiryPayload> = {};
   const notesParts: string[] = [];
   const badges: string[] = [];
@@ -145,9 +145,28 @@ function deriveSearchParamContext(searchParams: ReturnType<typeof useSearchParam
   };
 }
 
-function ContactPageContent() {
+function subscribeToHash(callback: () => void) {
+  window.addEventListener("hashchange", callback);
+  return () => window.removeEventListener("hashchange", callback);
+}
+
+function getHashSnapshot() {
+  return window.location.hash;
+}
+
+function getServerHashSnapshot() {
+  return "";
+}
+
+function ContactPageContent({ hashString }: { hashString: string }) {
   const searchParams = useSearchParams();
-  const initialContext = React.useMemo(() => deriveSearchParamContext(searchParams), [searchParams]);
+  const initialContext = React.useMemo(() => {
+    const rawHash = hashString.replace(/^#/, "");
+    if (rawHash && rawHash.includes("=")) {
+      return deriveSearchParamContext(new URLSearchParams(rawHash));
+    }
+    return deriveSearchParamContext(searchParams);
+  }, [hashString, searchParams]);
 
   const [handoffInitiated, setHandoffInitiated] = React.useState(false);
   const [popupBlocked, setPopupBlocked] = React.useState(false);
@@ -939,9 +958,14 @@ function ContactFallbackShell() {
 }
 
 export default function ContactPage() {
+  const hashString = React.useSyncExternalStore(
+    subscribeToHash,
+    getHashSnapshot,
+    getServerHashSnapshot
+  );
   return (
     <React.Suspense fallback={<ContactFallbackShell />}>
-      <ContactPageContent />
+      <ContactPageContent key={hashString} hashString={hashString} />
     </React.Suspense>
   );
 }

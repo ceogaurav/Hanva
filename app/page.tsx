@@ -271,7 +271,7 @@ export default function HomePage() {
               <TrackedCtaObserver ctaLocation="hero" ctaType="homepage_hero_cta">
                 <div className="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3 pt-1">
                   <Button asChild variant="primary" size="lg" className="h-auto min-h-[48px] py-3 px-6 font-semibold shadow-sm">
-                    <TrackedDemoLink href="/company/contact/?product=website-development" ctaLocation="home_hero" ctaLabelKey="start_your_project" productSlug="website-development">
+                    <TrackedDemoLink href="/company/contact/#product=website-development" ctaLocation="home_hero" ctaLabelKey="start_your_project" productSlug="website-development">
                       <span>Start Your Project</span>
                       <ArrowRight className="ml-2 h-4 w-4 shrink-0" aria-hidden="true" />
                     </TrackedDemoLink>
@@ -958,7 +958,7 @@ export default function HomePage() {
                 </TrackedWhatsAppLink>
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-transparent border-slate-600 text-white hover:bg-slate-800 hover:text-white">
-                <TrackedDemoLink href="/company/contact/?product=website-development" ctaLocation="footer" ctaLabelKey="start_your_project" productSlug="website-development">
+                <TrackedDemoLink href="/company/contact/#product=website-development" ctaLocation="footer" ctaLabelKey="start_your_project" productSlug="website-development">
                   <span>Request Consultation</span>
                 </TrackedDemoLink>
               </Button>

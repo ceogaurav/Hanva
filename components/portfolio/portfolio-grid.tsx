@@ -180,7 +180,7 @@ export function PortfolioGrid() {
 
             <div className="px-5 pb-5 pt-3 border-t border-slate-200/70">
               <Link
-                href="/company/contact/?product=website-development&industry=Real+Estate"
+                href="/company/contact/#product=website-development&industry=Real+Estate"
                 className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-600 hover:underline"
               >
                 <span>Enquire About Real Estate Websites</span>

@@ -74,7 +74,7 @@ export function ProductLayout({
   schemaData,
 }: ProductLayoutProps) {
   const productSlug = whatsappRef.replace(/^\/products\/|\/$/g, "") || "cloud-telephony";
-  const contactHref = `/company/contact/?product=${encodeURIComponent(productSlug)}`;
+  const contactHref = `/company/contact/#product=${encodeURIComponent(productSlug)}`;
   const whatsappUrl = `${CONTACT_CONFIG.whatsappBaseUrl}?text=${encodeURIComponent(
     `Hello Hanva Team, I am interested in learning more about ${title}. Reference: ${whatsappRef}`
   )}`;

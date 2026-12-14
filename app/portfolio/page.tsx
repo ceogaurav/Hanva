@@ -111,7 +111,7 @@ export default function PortfolioPage() {
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 pt-1">
             <Button asChild variant="primary" size="lg">
               <TrackedDemoLink
-                href="/company/contact/?product=website-development"
+                href="/company/contact/#product=website-development"
                 ctaLocation="hero"
                 ctaLabelKey="start_your_project"
                 productSlug="website-development"

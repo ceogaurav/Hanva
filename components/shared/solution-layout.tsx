@@ -85,8 +85,8 @@ export function SolutionLayout({
   const isIndustry = whatsappRef.startsWith("/industry/");
   const slug = whatsappRef.replace(/^\/(?:industry|solutions)\/|\/$/g, "") || "general";
   const contactHref = isIndustry
-    ? `/company/contact/?industry=${encodeURIComponent(slug)}&product=auto-dialer`
-    : `/company/contact/?product=cloud-telephony`;
+    ? `/company/contact/#industry=${encodeURIComponent(slug)}&product=auto-dialer`
+    : `/company/contact/#product=cloud-telephony`;
 
   return (
     <div className="pt-10 pb-28 lg:py-14 bg-white min-h-screen">

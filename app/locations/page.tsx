@@ -171,7 +171,7 @@ export default function LocationsHubPage() {
           <div className="space-y-2 pt-2">
             <div className="flex flex-wrap items-center gap-3">
               <Button asChild variant="primary" size="lg" className="w-full sm:w-auto whitespace-normal h-auto min-h-[48px] py-2.5 px-5">
-                <TrackedDemoLink href="/company/contact/?product=cloud-telephony" ctaLocation="locations_hub_hero" ctaLabelKey="consult_telephony_architect">
+                <TrackedDemoLink href="/company/contact/#product=cloud-telephony" ctaLocation="locations_hub_hero" ctaLabelKey="consult_telephony_architect">
                   <span>Consult Telephony Architect</span>
                   <ArrowRight className="ml-2 h-4 w-4 shrink-0 inline" aria-hidden="true" />
                 </TrackedDemoLink>
@@ -303,7 +303,7 @@ export default function LocationsHubPage() {
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <Button asChild variant="primary" size="lg" className="w-full sm:w-auto">
-              <TrackedDemoLink href="/company/contact/?product=virtual-numbers" ctaLocation="locations_hub_bottom" ctaLabelKey="request_multi_city_dids">
+              <TrackedDemoLink href="/company/contact/#product=virtual-numbers" ctaLocation="locations_hub_bottom" ctaLabelKey="request_multi_city_dids">
                 <span>Request DID Availability</span>
                 <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
               </TrackedDemoLink>

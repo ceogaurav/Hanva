@@ -296,7 +296,7 @@ export default function DltComplianceGuidePage() {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
             <Button asChild variant="primary" size="lg">
               <TrackedDemoLink
-              href="/company/contact/?product=smart-ivr&intent=dlt-compliance"
+              href="/company/contact/#product=smart-ivr&intent=dlt-compliance"
               ctaLocation="dlt_compliance_guide_bottom"
               ctaLabelKey="request_compliance_assistance"
               productSlug="smart-ivr"

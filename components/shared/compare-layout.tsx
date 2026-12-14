@@ -61,7 +61,7 @@ export function CompareLayout({
     `Hello Hanva Team, I am evaluating an alternative to ${competitorName} and would like an objective comparison proposal. Reference: ${whatsappRef}`
   )}`;
 
-  const contactHref = `/company/contact/?product=cloud-telephony&source=${encodeURIComponent(competitorName)}`;
+  const contactHref = `/company/contact/#product=cloud-telephony&source=${encodeURIComponent(competitorName)}`;
 
   return (
     <div className="pt-10 pb-28 lg:py-14 bg-white min-h-screen">

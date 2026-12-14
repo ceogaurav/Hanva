@@ -95,7 +95,7 @@ export function LocationLayout({
   const whatsappUrl = `${CONTACT_CONFIG.whatsappBaseUrl}?text=${encodeURIComponent(
     `Hello Hanva Team, I would like to enquire about Hanva SaaS products, IT services, and cloud solutions in ${cityName}. Reference: ${whatsappRef}`
   )}`;
-  const contactHref = `/company/contact/?city=${encodeURIComponent(cityName)}&product=cloud-telephony`;
+  const contactHref = `/company/contact/#city=${encodeURIComponent(cityName)}&product=cloud-telephony`;
 
   const faqSchema =
     faqs && faqs.length > 0

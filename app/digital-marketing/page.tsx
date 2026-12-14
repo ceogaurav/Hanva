@@ -143,7 +143,7 @@ export default function DigitalMarketingHubPage() {
               </TrackedWhatsAppLink>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href="/company/contact/?product=digital-marketing">
+              <Link href="/company/contact/#product=digital-marketing">
                 <span>Request Campaign Consultation</span>
                 <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
               </Link>

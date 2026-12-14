@@ -200,7 +200,7 @@ export default function HanvaSalonSoftwarePage() {
                 </TrackedWhatsAppLink>
               </Button>
               <Button asChild variant="outline" size="lg" className="h-auto min-h-[48px] py-2.5 px-5 whitespace-normal text-center">
-                <TrackedDemoLink href="/company/contact/?product=salon-software" ctaLocation="salon_hero" productSlug="salon-software">
+                <TrackedDemoLink href="/company/contact/#product=salon-software" ctaLocation="salon_hero" productSlug="salon-software">
                   <span>Contact Us for Pricing</span>
                   <ArrowRight className="ml-2 h-4 w-4 shrink-0" aria-hidden="true" />
                 </TrackedDemoLink>

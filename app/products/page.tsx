@@ -352,7 +352,7 @@ export default function ProductsPage() {
                   <Link href="/products/cloud-telephony/" className="font-semibold text-blue-600 hover:underline">
                     View Details &rarr;
                   </Link>
-                  <Link href="/company/contact/?product=cloud-telephony" className="font-semibold text-slate-700 hover:text-blue-600">
+                  <Link href="/company/contact/#product=cloud-telephony" className="font-semibold text-slate-700 hover:text-blue-600">
                     Request Demo
                   </Link>
                 </div>
@@ -406,7 +406,7 @@ export default function ProductsPage() {
                   <Link href="/products/call-center-software/" className="font-semibold text-blue-600 hover:underline">
                     View Details &rarr;
                   </Link>
-                  <Link href="/company/contact/?product=call-center-software" className="font-semibold text-slate-700 hover:text-blue-600">
+                  <Link href="/company/contact/#product=call-center-software" className="font-semibold text-slate-700 hover:text-blue-600">
                     Request Demo
                   </Link>
                 </div>

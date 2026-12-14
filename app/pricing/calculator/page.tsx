@@ -85,7 +85,7 @@ export default function CalculatorPage() {
   }, ${safeCalls.toLocaleString()} calls/mo @ avg ${safeDuration}s duration, illustrative total ~₹${hanvaTotalEstimated.toLocaleString()}/mo + GST). Please share a formal customized quotation.`;
   const whatsappUrl = `${CONTACT_CONFIG.whatsappBaseUrl}?text=${encodeURIComponent(whatsappQuery)}`;
 
-  const contactProposalHref = `/company/contact/?product=auto-dialer&calcCalls=${safeCalls}&calcDur=${safeDuration}&calcSeats=${safeSeats}&calcMode=${
+  const contactProposalHref = `/company/contact/#product=auto-dialer&calcCalls=${safeCalls}&calcDur=${safeDuration}&calcSeats=${safeSeats}&calcMode=${
     includeCrmSeats ? "telecalling" : "obd"
   }`;
 

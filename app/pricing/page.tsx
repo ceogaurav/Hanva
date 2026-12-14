@@ -172,7 +172,7 @@ export default function PricingPage() {
             <CardFooter className="pt-4 border-t border-slate-100">
               <Button asChild variant="outline" className="w-full">
                 <TrackedDemoLink
-                href="/company/contact/?plan=starter&product=cloud-telephony"
+                href="/company/contact/#plan=starter&product=cloud-telephony"
                 ctaLocation="pricing_starter_card"
                 ctaLabelKey="request_starter_quotation"
                 className="w-full"
@@ -213,7 +213,7 @@ export default function PricingPage() {
             <CardFooter className="pt-4 border-t border-slate-100">
               <Button asChild variant="primary" className="w-full">
                 <TrackedDemoLink
-                href="/company/contact/?plan=growth-pro&product=auto-dialer"
+                href="/company/contact/#plan=growth-pro&product=auto-dialer"
                 ctaLocation="pricing_growth_card"
                 ctaLabelKey="request_pro_quotation"
                 className="w-full"
@@ -249,7 +249,7 @@ export default function PricingPage() {
             <CardFooter className="pt-4 border-t border-slate-100">
               <Button asChild variant="outline" className="w-full">
                 <TrackedDemoLink
-                href="/company/contact/?plan=enterprise&product=enterprise"
+                href="/company/contact/#plan=enterprise&product=enterprise"
                 ctaLocation="pricing_enterprise_card"
                 ctaLabelKey="contact_enterprise_sales"
                 className="w-full"
@@ -356,7 +356,7 @@ export default function PricingPage() {
             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-2">
               <Button asChild variant="primary" size="lg" className="w-full sm:w-auto">
                 <TrackedDemoLink
-                href="/company/contact/?plan=custom"
+                href="/company/contact/#plan=custom"
                 ctaLocation="pricing_bottom_banner"
                 ctaLabelKey="request_custom_quotation"
                

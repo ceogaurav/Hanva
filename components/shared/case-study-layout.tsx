@@ -495,7 +495,7 @@ export function CaseStudyLayout({ project }: CaseStudyLayoutProps) {
               </Button>
               <Button asChild variant="outline" size="lg" className="bg-transparent border-slate-600 text-white hover:bg-slate-800 hover:text-white">
                 <TrackedDemoLink
-                  href="/company/contact/?product=website-development"
+                  href="/company/contact/#product=website-development"
                   ctaLocation="footer"
                   ctaLabelKey="start_similar_project"
                   productSlug="website-development"

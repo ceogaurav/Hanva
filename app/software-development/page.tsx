@@ -192,7 +192,7 @@ export default function SoftwareDevelopmentHubPage() {
               </TrackedWhatsAppLink>
             </Button>
             <Button asChild variant="outline" size="lg">
-              <Link href="/company/contact/?product=software-development">
+              <Link href="/company/contact/#product=software-development">
                 <span>Request Technical Scoping</span>
                 <ArrowRight className="ml-2 h-4 w-4" aria-hidden="true" />
               </Link>

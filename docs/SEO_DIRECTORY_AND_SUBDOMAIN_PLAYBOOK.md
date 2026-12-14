@@ -70,6 +70,27 @@ Disallow: /
    - `https://www.hanva.in/resources/custom-website-vs-template-for-indian-smbs/`
    - `https://www.hanva.in/resources/seo-checklist-for-indian-service-businesses/`
    - `https://www.hanva.in/resources/clinic-and-hospital-ivr-appointment-guide/`
+4. Also request indexing for the `20` existing URLs currently marked **Discovered – currently not indexed** (`hanva-7/Table.csv`):
+   - `https://www.hanva.in/website-development/`
+   - `https://www.hanva.in/custom-software-development/`
+   - `https://www.hanva.in/ecommerce-development/`
+   - `https://www.hanva.in/seo-services/`
+   - `https://www.hanva.in/google-ads-management/`
+   - `https://www.hanva.in/social-media-marketing/`
+   - `https://www.hanva.in/cloud-telephony/`
+   - `https://www.hanva.in/crm-development/`
+   - `https://www.hanva.in/saas-product-development/`
+   - `https://www.hanva.in/industry/`
+   - `https://www.hanva.in/locations/delhi-ncr/`
+   - `https://www.hanva.in/portfolio/bankscart/`
+   - `https://www.hanva.in/portfolio/bhramis/`
+   - `https://www.hanva.in/portfolio/g7-hotels/`
+   - `https://www.hanva.in/portfolio/g7-travels/`
+   - `https://www.hanva.in/portfolio/kankoni-finsol/`
+   - `https://www.hanva.in/portfolio/notequal/`
+   - `https://www.hanva.in/portfolio/vertex-it-technologies/`
+   - `https://www.hanva.in/resources/restaurant-billing-software-guide/`
+   - `https://www.hanva.in/resources/software-development-cost-factors/`
 
 ---
 

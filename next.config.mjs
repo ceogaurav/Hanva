@@ -130,6 +130,8 @@ const nextConfig = {
       { source: '/portfolio/asset-management-risk-modelling-ai/', destination: '/portfolio/', permanent: true },
       { source: '/portfolio/enterprise-crm-migration-consolidation', destination: '/portfolio/', permanent: true },
       { source: '/portfolio/enterprise-crm-migration-consolidation/', destination: '/portfolio/', permanent: true },
+      { source: '/portfolio/telecom-infrastructure-monitoring-system', destination: '/portfolio/', permanent: true },
+      { source: '/portfolio/telecom-infrastructure-monitoring-system/', destination: '/portfolio/', permanent: true },
     ];
   },
   async headers() {

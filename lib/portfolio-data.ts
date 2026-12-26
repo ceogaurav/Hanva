@@ -472,52 +472,53 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
     slug: "g7-travels",
     name: "G7 Travels",
     categoryFilter: "Travel",
-    industryLabel: "Travel / Tourism",
+    industryLabel: "Travel / Car Rental & Tourism",
+    liveUrl: "https://www.g7travels.in/",
     displayDomain: "g7travels.in",
-    liveStatus: "deployment_paused",
-    liveStatusNote:
-      "Note: g7travels.in currently returns an inactive hosting response (HTTP 402 DEPLOYMENT_DISABLED). Outbound link and live screenshot capture are held until client hosting is reactivated.",
+    liveStatus: "live",
     shortDescription:
-      "Travel and tourism web platform structured for tour discovery, itinerary showcase, and direct WhatsApp booking enquiries (live hosting currently paused).",
+      "Car rental and taxi booking website in Tirupati featuring vehicle fleet selection, per-km transparent rates, direct WhatsApp quotes, and Tirupati travel guides.",
     clientIntroduction:
-      "G7 Travels is a travel and tourism brand delivering structured trip planning, tour packages, and travel inquiry coordination.",
+      "G7 Travels (g7travels.in) is a Tirupati-based car rental and taxi service offering local and outstation cabs, Renigunta/Tirupati airport transfers, tempo travellers, buses, and Tirumala pilgrimage tour packages.",
     projectOverview:
-      "Hanva Technologies designed the travel-focused website experience to simplify package browsing and direct enquiry handoff. While external hosting for g7travels.in is currently paused, the case study documents the verified digital strategy and architecture.",
+      "Hanva Technologies built a conversion-focused travel platform designed to simplify fleet comparison, quick vehicle inquiries via WhatsApp, and local sightseeing discovery across Tirupati and surrounding pilgrimage destinations.",
     businessRequirements: [
-      "Present travel services and tour categories clearly so prospective travelers can compare options quickly.",
-      "Provide low-friction WhatsApp and enquiry pathways tailored for custom travel itineraries.",
-      "Build responsive mobile browsing suitable for travelers researching trips on smartphones.",
+      "Present a clear vehicle fleet selector (Etios, Dzire, Ertiga, Innova, Innova Crysta, Tempo Travellers, and 22–50 seat buses) with passenger, luggage, and per-km rate details.",
+      "Provide instant WhatsApp estimate handoff alongside tabbed booking tools (Quick Book, Advanced, Track Ride, History, Compare).",
+      "Build destination-focused Tirupati and Tirumala travel guides to capture organic pilgrimage and sightseeing search intent.",
     ],
     challengesAddressed: [
-      "Structuring diverse travel destinations and itinerary inquiries cleanly without cluttering mobile layouts.",
-      "Designing a fast-loading layout ready for commercial travel keyword discovery once active on production hosting.",
+      "Organizing diverse vehicle options, service areas, and 11+ Tirupati travel guides cleanly within one intuitive navigation structure.",
+      "Keeping enquiry initiation friction-free so pilgrims and tourists can request instant cab estimates via WhatsApp.",
     ],
     websiteStrategy:
-      "Focused on clear itinerary discovery cards, clean destination navigation, and direct consultant enquiry pathways rather than complex multi-step registration barriers.",
+      "Centered the hero on a tabbed Quick Vehicle Inquiry module with direct WhatsApp estimate CTAs, backed by feature highlight cards, service-area coverage, and local SEO travel guides.",
     designAndDevApproach: [
-      "Built responsive desktop and mobile travel layout structures centered on quick trip enquiry initiation.",
-      "Organized destination/service sections with clean visual hierarchy and straightforward navigation.",
+      "Implemented responsive Next.js layouts featuring top navigation across Home, Book Ride, Rental Cars, Services, and a dropdown of 11 Tirupati Guides.",
+      "Built the Quick Vehicle Inquiry card displaying passenger capacity, luggage space, AC features, per-km pricing, and one-click WhatsApp quote action.",
+      "Added structured sections for Advanced Features (Schedule Rides, Multiple Stops, Promo Codes, Real-time Tracking, Ride History, Compare Vehicles, Loyalty Rewards) and Service Areas covering Tirupati City, Tirumala, Chandragiri, Sricity, Srikalahasti, Renigunta Airport, and Tirupati Railway Station.",
     ],
     seoWorkPerformed: [
-      "Prepared descriptive URL, heading, and metadata templates structured around travel and tour enquiry search intent.",
-      "Designed clean internal linking pathways between travel categories and direct enquiry screens.",
+      "Targeted local commercial intent metadata and headings around car rental and taxi service in Tirupati.",
+      "Structured 11 dedicated Tirupati travel and temple guide links (Tirumala Darshan, Footpath Guide, Talakona Waterfalls, Srikalahasti, Kanipakam & Vellore, Chandragiri Fort, Room Booking, and TTD Sevas).",
+      "Organized clean internal linking connecting destination guides, rental fleet options, and booking enquiry paths.",
     ],
     deliverables: [
-      "Travel & Tourism Website UI & Responsive Layouts",
-      "Package Discovery & Itinerary Structuring",
-      "Direct Travel Enquiry & WhatsApp Handoff Flows",
-      "Foundational On-Page Travel SEO Setup",
+      "Travel & Car Rental Website Design & Next.js Build",
+      "Interactive Quick Vehicle Inquiry & WhatsApp Quote Flow",
+      "Fleet Showcase, Advanced Features & Service Areas Sections",
+      "11+ Tirupati Travel Guide Navigation & Local SEO Structure",
     ],
     relatedServiceLinks: [
       {
         label: "Website Development Services",
         href: "/website-development/",
-        description: "Fast, responsive websites for travel agencies, tour operators, and hospitality.",
+        description: "Fast, responsive websites for travel agencies, cab operators, and hospitality.",
       },
       {
         label: "SEO Services India",
         href: "/seo-services/",
-        description: "Destination and service-intent search architecture.",
+        description: "Destination and local service-intent search architecture.",
       },
       {
         label: "Cloud Telephony & IVR",
@@ -525,8 +526,14 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
         description: "Route and track inbound travel inquiry calls cleanly.",
       },
     ],
+    screenshots: {
+      desktop: "/images/portfolio/g7-travels-desktop.webp",
+      section: "/images/portfolio/g7-travels-section.webp",
+      desktopAlt: "G7 Travels desktop homepage showing Tirupati car rental hero and Quick Vehicle Inquiry fleet selector",
+      sectionAlt: "G7 Travels advanced booking features and service areas section",
+    },
     authorizationNotice:
-      "No synthetic screenshot or fabricated metrics have been published. Live visual preview will be added once client hosting on g7travels.in is reactivated and client screenshot authorization is confirmed.",
+      "Public website screenshots captured for portfolio showcase reference. Official client brand logo usage, booking metrics, and written testimonials remain subject to formal client authorization.",
   },
 ];
 

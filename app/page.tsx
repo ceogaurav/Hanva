@@ -604,9 +604,18 @@ export default function HomePage() {
             <div>
               <strong>Also in our portfolio:</strong>{" "}
               <Link href="/portfolio/g7-travels/" className="text-blue-600 font-semibold hover:underline">
-                G7 Travels (Travel &amp; Tourism Case Study)
+                G7 Travels (Car Rental &amp; Taxi Service — Live)
               </Link>{" "}
-              and an upcoming Real Estate website release (currently in pre-hosting client approval).
+              (
+              <a
+                href="https://www.g7travels.in/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-slate-600 hover:text-slate-900 underline"
+              >
+                g7travels.in
+              </a>
+              ) and an upcoming Real Estate website release (currently in pre-hosting client approval).
             </div>
             <Link href="/portfolio/" className="font-semibold text-blue-600 hover:underline shrink-0">
               See Full Portfolio Directory &rarr;

@@ -317,7 +317,11 @@ export function CaseStudyLayout({ project }: CaseStudyLayoutProps) {
 
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
               {project.screenshots.section && (
-                <figure className="lg:col-span-8 rounded-2xl border border-slate-700 bg-slate-800 overflow-hidden shadow-xl">
+                <figure
+                  className={`${
+                    project.screenshots.mobile ? "lg:col-span-8" : "lg:col-span-12"
+                  } rounded-2xl border border-slate-700 bg-slate-800 overflow-hidden shadow-xl`}
+                >
                   <div className="flex items-center justify-between px-4 py-2.5 bg-slate-950 text-xs text-slate-300 font-mono border-b border-slate-800">
                     <span className="flex items-center gap-2">
                       <Monitor className="h-3.5 w-3.5 text-blue-400" aria-hidden="true" />
